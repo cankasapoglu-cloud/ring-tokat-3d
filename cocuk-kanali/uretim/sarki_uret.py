@@ -2,7 +2,7 @@
 """Şarkı üretimi (genel): ElevenLabs Music ile üretim. Sözler bölüm bölüm ve süreleriyle verilir (composition_plan, music_v2_5),
 böylece model sözleri değiştiremez ve şarkı uzayıp boşluk bırakamaz. Yanıttaki sözcük zamanları da kaydedilir.
 
-Kullanım: python3 sarki_uret.py <şarkı klasörü> <çıktı adı> <stil kümesi: tr | en | en+ (sozler.json içindeki ek_stil eklenir)> [tohum]
+Kullanım: python3 sarki_uret.py <şarkı klasörü> <çıktı adı> <stil kümesi: tr | en | ing (İngilizce şarkı) | en+ (sozler.json içindeki ek_stil eklenir)> [tohum]
   <klasör>/sozler.json okunur; çıktı: <ad>.mp3, <ad>.json (plan + sözcük zamanları), <ad>.plan.json (gönderilen istek)
 API anahtarı ağ geçidinde eklenir (başlıktaki değer yer tutucudur)."""
 import json, os, subprocess, sys
@@ -16,6 +16,9 @@ STILLER = {
     "en": (["upbeat Turkish children's song", "fast, 130 BPM", "energetic joyful female lead vocal, native Turkish singer", "clear natural Turkish pronunciation",
             "ukulele, hand claps, tambourine, bouncy bass, live drums", "glockenspiel", "kids choir on the chorus", "sing-along, danceable, bouncy",
             "great production quality"], ["lullaby", "slow", "ballad", "foreign accent"]),
+    "ing": (["upbeat English children's song", "130 BPM", "joyful warm female lead vocal, native English singer", "clear natural English pronunciation",
+             "ukulele, hand claps, sleigh bells, bouncy bass, live drums", "glockenspiel", "kids choir on the chorus", "sing-along, danceable, bouncy",
+             "great production quality"], ["lullaby", "slow", "ballad", "foreign accent"]),
 }
 EK = STIL.endswith("+"); STIL = STIL.rstrip("+")
 poz, neg = STILLER[STIL]
@@ -24,7 +27,7 @@ chunks = [{"text": "[Instrumental Intro]", "duration_ms": S.get("giris_ms", 4000
 for b in S["bolumler"]:
     chunks.append({"text": f"[{b['etiket']}]\n" + "\n".join(b["satirlar"]), "duration_ms": b["sure_ms"],
                    "positive_styles": poz[:4] + b.get("stiller_" + STIL, []), "negative_styles": neg})
-chunks.append({"text": "[Instrumental Outro]", "duration_ms": S.get("bitis_ms", 3000), "positive_styles": [("kısa, neşeli bitiş, son vuruş" if STIL == "tr" else "short happy ending, final hit")], "negative_styles": neg})
+chunks.append({"text": "[Instrumental Outro]", "duration_ms": S.get("bitis_ms", 3000), "positive_styles": [("kısa, neşeli bitiş, son vuruş" if STIL == "tr" else "short happy ending, final hit")] + S.get("bitis_stil", []), "negative_styles": neg})
 istek = {"model_id": S.get("model", "music_v2_5"), "composition_plan": {"chunks": chunks}, "with_timestamps": True}
 if TOHUM is not None: istek["seed"] = TOHUM
 P = os.path.join(D, AD); json.dump(istek, open(P + ".plan.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)

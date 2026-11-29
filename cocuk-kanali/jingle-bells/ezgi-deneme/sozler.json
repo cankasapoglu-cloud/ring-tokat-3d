@@ -1,0 +1,17 @@
+{
+ "baslik": "Jingle Bells ezgi denemesi",
+ "model": "music_v2_5",
+ "giris_ms": 3000,
+ "bitis_ms": 3000,
+ "ek_stil": ["the traditional melody of the 1857 public-domain Christmas song Jingle Bells by James Lord Pierpont, sung exactly as the well-known tune", "festive winter Christmas song", "sleigh bells throughout"],
+ "bolumler": [
+  {"ad": "Kıta", "etiket": "Verse", "sure_ms": 29540, "satirlar": [
+   "Dashing through the snow", "In a one-horse open sleigh", "O'er the fields we go", "Laughing all the way",
+   "Bells on bobtail ring", "Making spirits bright", "What fun it is to ride and sing", "A sleighing song tonight!"],
+   "stiller_ing": ["the familiar Jingle Bells verse melody", "sleigh bells"]},
+  {"ad": "Nakarat", "etiket": "Chorus", "sure_ms": 29540, "satirlar": [
+   "Jingle bells, jingle bells, jingle all the way!", "Oh what fun it is to ride in a one-horse open sleigh, hey!",
+   "Jingle bells, jingle bells, jingle all the way!", "Oh what fun it is to ride in a one-horse open sleigh!"],
+   "stiller_ing": ["the famous Jingle Bells chorus melody", "kids choir singing along", "sleigh bells"]}
+ ]
+}
