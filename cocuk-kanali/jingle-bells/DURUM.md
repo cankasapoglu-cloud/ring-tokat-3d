@@ -71,3 +71,13 @@
 - Yeni dosya: `cocuk-kanali/jingle-bells/d1-turkce/nakarat_tr_30sn_v2.mp3`. (1. sürüm: `nakarat_tr_30sn.mp3`)
 - Scribe: "…Kar yağıyor, lap lap lap lap, kızakla gidelim. Hey! … Yeni bir yıla hep beraber neşeyle girelim." ("kızakla" artık doğru; "lapa lapa" hâlâ bulanık)
 - Ses kesilmesi ölçüsü: 1,0/sn (özgün Türkçe kayıt 0,3/sn, d1 0,1/sn) → "ç" ünsüzlerinin doğal sessizliği dahil, hâlâ d1'den kesik. Titreme ölçüm aracıyla güvenilir ölçülemedi.
+
+## Türkçe nakarat 3. sürüm: "aynı ses" (ana oturumun ek kuralı, 29.11.2026)
+- ElevenLabs Instant Voice Clone oluşturuldu: "d1-sarkici" (voice_id E034Ddp6fGEnm4jeYMYz), d1'in ayrılmış vokalinden 56 sn.
+- Voice Changer (eleven_multilingual_sts_v2) iki yarıya uygulandı. Tını değişti ama PERDE KORUNMADI (−3,6 ve −1,8 yarım ses kayma, dalgalı) →
+  klon çıktısının tınısı (WORLD spektrumu) tutulup perde yeniden d1 ezgisine oturtuldu (A1: %78, A2: %50 kare ±0,5 yarım ses içinde).
+- Sözler: Voice Changer Türkçe telaffuzu bozdu. Klon çıktısı tek başına Scribe'da: "…çalsın. Aaayyyaklııı kayıyor lapala bak bakla gibiliim. Hey!" /
+  "…Yeni yıl vakit beraber şeyle girelim." Karışımda Scribe döküm yapamadı (döngüye girdi). → 2. sürüme göre söz anlaşılırlığı DÜŞTÜ.
+- Sözler değiştirilmedi (hece sayıları zaten tutuyor; nota bölme/birleştirme gerekmedi).
+- Dosya: `cocuk-kanali/jingle-bells/d1-turkce/nakarat_tr_30sn_v3_klon.mp3`
+- Bu adımda: 436 kredi. Oturum toplamı: 4.571 kredi (483.024 → 478.453).

@@ -26,7 +26,8 @@ A0, A1 = c(80), c(112)
 if sys.argv[1] == "tr":
     D = K + "/d1-turkce"; parca = []
     hedef_rms = np.sqrt(np.mean(kes(dvok, A0, A1) ** 2))
-    for ad in ("vokal_A1.wav", "vokal_A2.wav"):
+    EK = os.environ.get("VOKAL_EK", "")          # ör. "_klon": vokal_A1_klon.wav
+    for ad in ("vokal_A1" + EK + ".wav", "vokal_A2" + EK + ".wav"):
         v = oku2(D + "/" + ad)[:n]; seg = kes(v, A0, A1); seg = seg * hedef_rms / (np.sqrt(np.mean(seg ** 2)) + 1e-9)
         parca.append(kes(ins, A0, A1) + reverb(seg))
     y = ekle([kes(ins, c(72), A0)] + parca + [kes(ins, c(136), None)])
