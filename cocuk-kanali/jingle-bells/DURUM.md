@@ -43,3 +43,23 @@
 - Ölçüm aracı (%43) ile kulak aynı yönde; ölçümün %50 dolayı ve altı "bilinen ezgi değil" diye okunmalı.
 - `ezgi-deneme/d1.mp3` (İngilizce): "Daha güzel ama yine orijinal melodiden uzak." → KULLANILMAZ.
 - Sonuç: ElevenLabs Music ile bilinen ezgi tutturulamadı (ölçümde %56 bile "uzak" çıktı). Brifteki durma kuralı gereği üretim durdu; yol seçimi kanal sahibinde.
+
+## d1 tabanlı yol (kanal sahibinin kararı, 29.11.2026)
+- Notadan çalınan altyapı (karaoke/nakarat_ornek.mp3, FluidSynth) REDDEDİLDİ: "eski polifonik telefon zil sesi gibi". d1 beğenildi.
+- d1 ayrıştırıldı (UVR-MDX-NET-Voc_FT). Çalgı kanalında İngilizce söz kalıntısı yok (Scribe: yalnız müzik).
+- d1'in kusurları: (1) son nakarat satırı yarım ("Oh what fun it is to ride" ile bitiyor, 62,9 sn); (2) son satırların sözcük zamanları bozuk;
+  (3) kıtanın 7-8. satırı Scribe'a iki ayrı dökümde "ride and sideboard / ride and sigh in a one-horse open sleigh" diye geliyor → model büyük olasılıkla
+  "and sing / A sleighing song tonight" yerine yanlış söz söylemiş. KULAKLA KONTROL EDİLMELİ.
+- Çözüm: nakaratın ilk yarısı (vuruş 80-112, 8 ölçü, "Jingle bells … hey!") iki kez kullanılıyor; kesimler ölçü başında.
+
+### Dosyalar
+- Türkçe 30 sn örnek: `cocuk-kanali/jingle-bells/d1-turkce/nakarat_tr_30sn.mp3` (34,9 sn: 2 ölçü giriş + Türkçe nakarat 4 satır + bitiş)
+  - Türkçe vokal (v1, çalgısız ElevenLabs kaydı) `uretim/vokal_aktar.py` ile hece hece d1'in hece zamanlarına ve d1 şarkıcısının KENDİ perde eğrisine
+    aktarıldı (düz nota yerine; titreşim ve kayışlar korunur). Söz uyarlaması gerekmedi: satır hece sayıları birebir tutuyor (11/15/11/14);
+    4. satırda d1'in "hey" hecesi sessiz.
+  - Scribe dökümü: "Çan çan çan … çalsın her yerde. Kar yağıyor. Lap lap lap lap. Sakla gidelim. Hey! … Yeni bir yıla hep beraber neşeyle girelim."
+    → "lapa lapa" ve "kızakla" makineye bulanık geliyor; kulakla bakılmalı.
+- İngilizce tam sürüm: `cocuk-kanali/jingle-bells/en/jingle-bells-en-tam.mp3` (1 dk 53 sn): giriş + kıta, nakarat ×2, çalgı arası (kıtanın çalgısı, 8 ölçü),
+  nakarat ×2, bitiş. Scribe sırası doğru; yalnız kıta 7-8. satır kusuru (yukarıda) d1'den geliyor.
+- Kurgu betiği: `uretim/d1_kurgu.py` (tr | en).
+- Harcanan (bu adım): 63 kredi (Scribe). Oturum toplamı: 4.135 kredi (483.024 → 478.889).
