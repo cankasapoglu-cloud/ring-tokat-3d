@@ -1,0 +1,60 @@
+{
+ "model_id": "music_v2_5",
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]",
+    "duration_ms": 3000,
+    "positive_styles": [
+     "coşkulu Türkçe çocuk şarkısı",
+     "hızlı tempo, dakikada 130 vuruş",
+     "neşeli ve enerjik kadın vokal",
+     "net ve doğal Türkçe telaffuz",
+     "ukulele, alkış, tef, zıplayan bas, canlı davul",
+     "glockenspiel",
+     "nakaratta çocuk korosu",
+     "zıplatan, dans ettiren, birlikte söylenen",
+     "yüksek prodüksiyon kalitesi",
+     "the traditional melody of the 1857 public-domain Christmas song Jingle Bells by James Lord Pierpont, sung exactly as the well-known tune, with new Turkish lyrics",
+     "festive winter New Year song",
+     "sleigh bells throughout"
+    ],
+    "negative_styles": [
+     "ninni",
+     "yavaş",
+     "hüzünlü"
+    ]
+   },
+   {
+    "text": "[Verse]\nBembeyaz karda\nKızakla kayıyoruz\nOrmandan geçip\nKahkahalarla\nÇanlar çalıyor\nYıldızlar parlar\nNe güzel şarkı söylemek\nBu karlı gecede",
+    "duration_ms": 29540,
+    "positive_styles": [
+     "coşkulu Türkçe çocuk şarkısı",
+     "hızlı tempo, dakikada 130 vuruş",
+     "neşeli ve enerjik kadın vokal",
+     "net ve doğal Türkçe telaffuz",
+     "the familiar Jingle Bells verse melody",
+     "sleigh bells"
+    ],
+    "negative_styles": [
+     "ninni",
+     "yavaş",
+     "hüzünlü"
+    ]
+   },
+   {
+    "text": "[Instrumental Outro]",
+    "duration_ms": 3000,
+    "positive_styles": [
+     "kısa, neşeli bitiş, son vuruş"
+    ],
+    "negative_styles": [
+     "ninni",
+     "yavaş",
+     "hüzünlü"
+    ]
+   }
+  ]
+ },
+ "with_timestamps": true
+}

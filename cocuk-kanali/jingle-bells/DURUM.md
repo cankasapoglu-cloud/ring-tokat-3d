@@ -9,3 +9,13 @@
 - Brifteki durma kuralı gereği şarkı adı çıkarılarak (uydurma ezgiye yol açacak şekilde) yeniden denenmedi; kare ve klip üretilmedi.
 - Harcanan: 979 ElevenLabs kredisi (483.024 → 482.045 kalan).
 - Söz düzeltmesi uygulandı: 1. kıta "Çanlar çınlıyor" → "Çanlar çalıyor".
+
+## Teşhis (29.11.2026, kullanıcının onayıyla)
+- A: yalnız nakarat, stilde şarkı adı → REDDEDİLDİ (copyrighted_material_detected)
+- B: yalnız kıta, stilde şarkı adı → REDDEDİLDİ
+- C: kıta + nakarat, stilde şarkı adı YOK → kabul edildi (teshis/C_tam_adsiz/t1.mp3)
+- Sonuç: ret, "Jingle Bells" adının Türkçe sözlerle birlikte geçmesinden; sözlerin kendisi tek başına takılmıyor.
+- C'nin ezgisi: Gemini (yönlendirmesiz soru) "Jingle Bells" dedi (güvenilmez). Ayrılmış vokalde hece perdesi ölçümü:
+  TR adsız %48, EN adlı %56 isabet; sözcük zamanı kaymaları yüzünden ikisi de kesin değil. `uretim/ezgi_ara.py` (zamansız arama)
+  tekrar eden notaları birleştirdiği için ayırt edici çıkmadı. Karar için kulakla dinlenmeli.
+- Toplam harcanan: 1.958 kredi (483.024 → 481.066).

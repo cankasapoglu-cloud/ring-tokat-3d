@@ -1,0 +1,45 @@
+{
+ "baslik": "Jingle Bells Türkçe ezgi denemesi",
+ "model": "music_v2_5",
+ "giris_ms": 3000,
+ "bitis_ms": 3000,
+ "ek_stil": [
+  "festive winter New Year children's song",
+  "sleigh bells throughout"
+ ],
+ "bolumler": [
+  {
+   "ad": "Kıta 1",
+   "etiket": "Verse",
+   "sure_ms": 29540,
+   "satirlar": [
+    "Bembeyaz karda",
+    "Kızakla kayıyoruz",
+    "Ormandan geçip",
+    "Kahkahalarla",
+    "Çanlar çalıyor",
+    "Yıldızlar parlar",
+    "Ne güzel şarkı söylemek",
+    "Bu karlı gecede"
+   ],
+   "stiller_tr": [
+    "kızak çanları"
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "sure_ms": 29540,
+   "satirlar": [
+    "Çan çan çan, çan çan çan, çalsın her yerde",
+    "Kar yağıyor lapa lapa, kızakla gidelim, hey!",
+    "Çan çan çan, çan çan çan, çalsın her yerde",
+    "Yeni yıla hep beraber neşeyle girelim"
+   ],
+   "stiller_tr": [
+    "çocuk korosu eşlik eder",
+    "kızak çanları"
+   ]
+  }
+ ]
+}
