@@ -37,3 +37,7 @@
 - Düz istem (`/v1/music`) ile 2 deneme: ikisi de REDDEDİLDİ (bad_prompt / copyrighted_material_detected).
 - Süzgeç ilk kabul ettiği isteği artık geri çeviriyor. Elde tek İngilizce kayıt var: `cocuk-kanali/jingle-bells/ezgi-deneme/d1.mp3`.
 - Toplam harcanan (bütün oturum): 2.936 kredi (483.024 → 480.088). Retler kredi harcamadı.
+
+## Kulak kararı (kanal sahibi, 29.11.2026)
+- `teshis/G_duz_istem/t1.mp3` (Türkçe, düz istem): "Sözler tamam, ana müzik ezgisi ritmi alakasız." → KULLANILMAZ.
+- Ölçüm aracı (%43) ile kulak aynı yönde; ölçümün %50 dolayı ve altı "bilinen ezgi değil" diye okunmalı.
