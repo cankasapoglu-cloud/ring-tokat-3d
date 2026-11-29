@@ -63,3 +63,11 @@
   nakarat ×2, bitiş. Scribe sırası doğru; yalnız kıta 7-8. satır kusuru (yukarıda) d1'den geliyor.
 - Kurgu betiği: `uretim/d1_kurgu.py` (tr | en).
 - Harcanan (bu adım): 63 kredi (Scribe). Oturum toplamı: 4.135 kredi (483.024 → 478.889).
+
+## Türkçe nakarat 2. sürüm (kulak geri bildirimi: "kekeme biri titreye titreye söylüyor gibi")
+- `uretim/vokal_aktar.py` 2. sürüm: hece hece ayrı esnetme yerine sürekli zaman bükme (kesirli kare, spektrumda doğrusal ara değer);
+  her hece sonunda ses kesme kaldırıldı (yalnız hedefte ≥40 ms gerçek boşlukta); perde eğrisinde oktav/ölçüm sıçramaları ayıklandı,
+  eğri yumuşatıldı, d1 şarkıcısının titreşim derinliği %50'ye indirildi.
+- Yeni dosya: `cocuk-kanali/jingle-bells/d1-turkce/nakarat_tr_30sn_v2.mp3`. (1. sürüm: `nakarat_tr_30sn.mp3`)
+- Scribe: "…Kar yağıyor, lap lap lap lap, kızakla gidelim. Hey! … Yeni bir yıla hep beraber neşeyle girelim." ("kızakla" artık doğru; "lapa lapa" hâlâ bulanık)
+- Ses kesilmesi ölçüsü: 1,0/sn (özgün Türkçe kayıt 0,3/sn, d1 0,1/sn) → "ç" ünsüzlerinin doğal sessizliği dahil, hâlâ d1'den kesik. Titreme ölçüm aracıyla güvenilir ölçülemedi.
