@@ -41,3 +41,5 @@
 ## Kulak kararı (kanal sahibi, 29.11.2026)
 - `teshis/G_duz_istem/t1.mp3` (Türkçe, düz istem): "Sözler tamam, ana müzik ezgisi ritmi alakasız." → KULLANILMAZ.
 - Ölçüm aracı (%43) ile kulak aynı yönde; ölçümün %50 dolayı ve altı "bilinen ezgi değil" diye okunmalı.
+- `ezgi-deneme/d1.mp3` (İngilizce): "Daha güzel ama yine orijinal melodiden uzak." → KULLANILMAZ.
+- Sonuç: ElevenLabs Music ile bilinen ezgi tutturulamadı (ölçümde %56 bile "uzak" çıktı). Brifteki durma kuralı gereği üretim durdu; yol seçimi kanal sahibinde.
