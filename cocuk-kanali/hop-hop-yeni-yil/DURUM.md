@@ -25,3 +25,18 @@ Her kimlikte `"dogal": true` (canlı kayıt satırı; robotik/autotune/aşırı 
 - Kalite denetimi: 15 kare + 15 klip denetlendi (1 kare mum feneri nedeniyle yeniden üretildi); Noel Baba/geyik/dinî öğe yok; havai fişek yalnız camın ardında.
   Bilinen küçük kusur: finalde konfeti sahnesi 2,8 sn uzatılıyor (yavaş yakınlaşma sürüyor).
 - MUZIK_KAYDI.md'ye eklendi: 20, swing, 150 BPM, erkek solist + çocuk korosu.
+
+## Kare kare tarama düzeltmeleri (29.11.2026, ana oturumun bulguları) — paket 19 ve 20 yeniden kuruldu
+Paket 20 (Hop Hop Yeni Yıl):
+1. Geri sayım: her sayı tek, büyük (380 px), ekranın ortasında; sesteki sayıyla aynı anda belirir, bir sonraki gelince silinir. Zamanlar ayrılmış vokalin
+   Scribe dökümünden: 10 98,76 · 9 99,56 · 8 100,36 · 7 101,98 (şarkıcı "yedi"yi iki kez söylüyor; 7 ikisinde de ekranda) · 6 103,66 · 5 105,92 · 4 106,74 ·
+   3 107,66 · 2 108,40 · 1 109,16 → "MUTLU YILLAR!" 110,82 (ortada, büyük) + konfeti sahnesi. Köprünün sayı satırlarında alt yazı yok (çift yazı olmasın).
+2. Yazım: "Sağa" tam boyda ğ ile çiziliyor; ğ/ı/ş/ç/ö/ü Fredoka latin-ext ile basılıyor. Harflerin içindeki küçük koyu lekeler (`uretim/yazi_temizle.py`) silindi.
+3. Okunurluk: bütün söz satırları aynı puntoda (120 px), uzun satırlar iki satıra bölünür; arkalarında yarı saydam koyu şerit.
+4. 00:46-00:47 köpeğin tutarsız göründüğü klip başı atlandı (`klip_bas` 2,0 sn).
+5. Son kare simsiyah değil: 1,6 sn kararma, son kare yarı karanlık.
+Ayrıca: karaoke kelime geçişlerinde bir karelik boşluk (titreme) giderildi.
+Paket 19 (Jingle Bells EN): 00:22-00:28 çalgı arası ikiye bölündü (Pıtır arka planı + çan/kızak yakın plan); başlık ilk kareden tam görünür
+(solarak gelmez); "bells; jingle" görünümü leke temizliğiyle düzeldi (metin zaten virgüllü); kapanış kartı koyu şeritli ve ~3,5 sn tam görünür;
+finalde son sahne donması giderildi (son satır dans planı, kart el sallama planında).
+Kredi: bu düzeltmelerde yalnız Scribe (birkaç kredi).

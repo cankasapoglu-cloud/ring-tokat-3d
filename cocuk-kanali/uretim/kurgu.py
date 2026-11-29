@@ -20,7 +20,7 @@ satirlar, i = [], 0
 for b in S["bolumler"]:
     for j, satir in enumerate(b["satirlar"]):
         n = len(satir.split()); bas, bit = W[i]["start_ms"] / 1000, W[i + n - 1]["end_ms"] / 1000; i += n
-        satirlar.append({"metin": satir, "bas": bas, "bit": bit, "sahne": b["sahneler"][j], "yazi": (b.get("yazi") or [None] * 99)[j], "efekt": (b.get("efekt") or [None] * 99)[j],
+        satirlar.append({"metin": satir, "bas": bas, "bit": bit, "sahne": b["sahneler"][j], "yazi": (b.get("yazi") or [None] * 99)[j], "efekt": (b.get("efekt") or [None] * 99)[j], "klip_bas": (b.get("klip_bas") or [None] * 99)[j],
                          "soz": [w["start_ms"] / 1000 for w in W[i - n:i]]})
 assert i == len(W), (i, len(W))
 for k, s_ in enumerate(satirlar): s_["sira"] = k
@@ -42,13 +42,14 @@ if S.get("vurus_hizala"):                                  # sahne geçişleri �
 # ---- sahne ve yazı listesi -------------------------------------------------------------------------------------------
 BAS = [0, 1.5, 0.6, 1.0]; EFEKT = ["duz", "yaklas", "uzaklas", "yaklas"]; kullanim = {}
 sahne = [("kare:" + S.get("baslik_karesi", satirlar[0]["sahne"]), 0.0, kes[0], 0, "yaklas")]
-yazi = [("baslik", 0.4, max(1.2, kes[0] - 0.3), None)]
+yazi = [("baslik", 0.0, max(1.2, kes[0] - 0.3), None)]
 for k, s in enumerate(satirlar):
     u = kullanim.get(s["sahne"], 0); kullanim[s["sahne"]] = u + 1
     sure = kes[k + 1] - kes[k]
     if s["efekt"] == "kare": sahne.append(("kare:" + s["sahne"], kes[k], kes[k + 1], 0, "duz"))          # duran kare (üstüne etiket konacak)
     elif s["efekt"] == "kare+": sahne.append(("kare:" + s["sahne"], kes[k], kes[k + 1], 0, "yaklas" if u % 2 == 0 else "uzaklas"))   # duran kare, yavaş yakınlaşma (klipsiz sahne)
     elif s["efekt"] == "duz": sahne.append((s["sahne"], kes[k], kes[k + 1], 0, "duz"))                    # klip, yakınlaştırmasız (etiketler yerinde kalsın)
+    elif s.get("klip_bas") is not None: sahne.append((s["sahne"], kes[k], kes[k + 1], s["klip_bas"], EFEKT[u % 4]))     # klibin başı atlanır (tutarsız ilk saniyeler)
     else: sahne.append((s["sahne"], kes[k], kes[k + 1], BAS[u % 4] if sure <= KLIP_SN - BAS[u % 4] + 0.6 else 0, EFEKT[u % 4]))
     if isinstance(s["yazi"], str): yazi.append((s["yazi"], s["bas"] - 0.1, s["bas"] + 1.6, None))
     elif s["yazi"]:   # [[sıra, anahtar(, x, y)], ...]  sıra: 0,1,2.. = o sözcük söylenirken; -1 = satır başında; 0-1 arası kesir = satırın o oranında
@@ -65,6 +66,8 @@ if S.get("soz_yazisi"):                                  # her şarkı satırı 
             for n in range(len(s_["soz"]) + 1):
                 if an[n + 1] > an[n]: yazi.append((f"k_{s_['sira']}_{n}", an[n], an[n + 1], "sabit"))
         else: yazi.append((f"satir_{s_['sira']}", s_["bas"] - 0.12, bitis, None))
+for z in S.get("zamanli", []):                            # [anahtar, başla, bitir, x, y]: sesteki zamana bağlı tek yazı (ör. geri sayım rakamları)
+    yazi.append((z[0], z[1], z[2], (z[3], z[4])))
 son_yazi = "kapanis" if os.path.exists(os.path.join(D, "yazi", "kapanis.png")) else "baslik"
 yazi.append((son_yazi, max([s_["bit"] for s_ in satirlar if not s_.get("ara")][-1] + 0.3, SON - 3.4), SON, None))
 
@@ -93,12 +96,14 @@ for k, (ad, t0, t1, konum) in enumerate(yazi):
     yol, sol, ust = kirpik[ad]
     sabit = konum == "sabit"; konum = None if sabit else konum
     x, y = (konum[0] - 960 + sol, konum[1] - 190 + ust) if konum else (sol, (S.get("baslik_y", -40) if ad == "baslik" else 700) + ust)
-    gir, cik = (0.0, 0.0) if sabit else ((0.12, 0.12) if konum else (0.25, 0.25))
-    t0 = max(0.0, t0); sure = max(0.05, t1 - t0)              # yazı girdisi yalnız ekranda kaldığı süre kadar (çok yazılı kurguda hız)
-    girdi += ["-loop", "1", "-framerate", str(FPS), "-t", f"{sure:.3f}", "-i", yol]
-    filtre.append(f"[{n + k}:v]format=rgba" + (f",fade=in:st=0:d={gir}:alpha=1,fade=out:st={max(0, sure - cik):.3f}:d={cik}:alpha=1" if gir else "") + f",setpts=PTS-STARTPTS+{t0:.3f}/TB[y{k}]")
+    gir, cik = (0.0, 0.0) if sabit else ((0.08, 0.08) if konum else (0.25, 0.25))
+    if t0 <= 0.01: gir = 0.0                                   # videonun ilk karesindeki yazı (başlık) solarak gelmez; resimle birlikte açılır
+    t0 = max(0.0, t0); sure = max(0.05, t1 - t0)
+    girdi += ["-loop", "1", "-framerate", str(FPS), "-t", f"{sure + 0.2:.3f}", "-i", yol]   # +0,2 sn: geçişte bir karelik boşluk (titreme) olmasın; görünürlüğü enable keser
+    solma = (f",fade=in:st=0:d={gir}:alpha=1" if gir else "") + (f",fade=out:st={max(0, sure - cik):.3f}:d={cik}:alpha=1" if cik else "")   # yazı girdisi yalnız ekranda kaldığı süre kadar
+    filtre.append(f"[{n + k}:v]format=rgba{solma},setpts=PTS-STARTPTS+{t0:.3f}/TB[y{k}]")
     filtre.append(f"[{son}][y{k}]overlay={x}:{y}:eof_action=pass:enable='between(t,{t0:.3f},{t1:.3f})'[o{k}]"); son = f"o{k}"
-filtre.append(f"[{son}]fade=in:st=0:d=0.4,fade=out:st={SON - 1.0:.2f}:d=1.0[v]")
+filtre.append(f"[{son}]fade=in:st=0:d=0.3,fade=out:st={SON - 0.8:.2f}:d=1.6[v]")         # son kare yarı kararmış (simsiyah değil)
 # ---- ses: -14 LUFS dolayına getir -------------------------------------------------------------------------------------
 olc = subprocess.run(["ffmpeg", "-v", "info", "-i", SES, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
 I = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", olc)[-1]); kazanc = max(-8.0, min(4.0, -14.2 - I))

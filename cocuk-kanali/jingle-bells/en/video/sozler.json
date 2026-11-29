@@ -8,59 +8,87 @@
  "yazilar": {
   "satir_0": [
    "Dashing through the snow",
-   "beyaz"
+   "beyaz",
+   0,
+   120
   ],
   "satir_1": [
    "In a one-horse open sleigh",
-   "beyaz"
+   "beyaz",
+   0,
+   120
   ],
   "satir_2": [
    "O'er the fields we go",
-   "beyaz"
+   "beyaz",
+   0,
+   120
   ],
   "satir_3": [
    "Laughing all the way",
-   "beyaz"
+   "beyaz",
+   0,
+   120
   ],
   "satir_4": [
    "Bells on bobtail ring",
-   "beyaz"
+   "beyaz",
+   0,
+   120
   ],
   "satir_5": [
    "Making spirits bright",
-   "beyaz"
+   "beyaz",
+   0,
+   120
   ],
   "satir_6": [
    "Jingle bells, jingle bells, jingle all the way!",
-   "beyaz"
+   "beyaz",
+   0,
+   120
   ],
   "satir_7": [
    "Oh what fun it is to ride in a one-horse open sleigh, hey!",
-   "beyaz"
+   "beyaz",
+   0,
+   120
   ],
   "satir_8": [
    "Jingle bells, jingle bells, jingle all the way!",
-   "beyaz"
+   "beyaz",
+   0,
+   120
   ],
   "satir_9": [
    "Oh what fun it is to ride in a one-horse open sleigh, hey!",
-   "beyaz"
+   "beyaz",
+   0,
+   120
   ],
   "satir_10": [
    "Jingle bells, jingle bells, jingle all the way!",
-   "beyaz"
+   "beyaz",
+   0,
+   120
   ],
   "satir_11": [
    "Oh what fun it is to ride in a one-horse open sleigh, hey!",
-   "beyaz"
+   "beyaz",
+   0,
+   120
   ],
   "satir_12": [
    "Jingle bells, jingle bells, jingle all the way!",
-   "beyaz"
+   "beyaz",
+   0,
+   120
   ],
   "satir_13": [
    "Oh what fun it is to ride in a one-horse open sleigh, hey!",
-   "beyaz"
+   "beyaz",
+   0,
+   120
   ],
   "kapanis": [
    "Merry Christmas & Happy New Year! / DuDeK Stüdyo",
@@ -133,7 +161,7 @@
    ],
    "sahneler": [
     "e_zil_yakin",
-    "e_final"
+    "e_dans"
    ]
   }
  ],
@@ -141,7 +169,8 @@
   {
    "satir": 5,
    "sahneler": [
-    "e_kasaba"
+    "e_kasaba",
+    "e_canlar"
    ]
   },
   {
@@ -149,6 +178,12 @@
    "sahneler": [
     "e_agac",
     "e_kar"
+   ]
+  },
+  {
+   "satir": 13,
+   "sahneler": [
+    "e_final"
    ]
   }
  ]
