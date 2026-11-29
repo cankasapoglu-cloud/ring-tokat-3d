@@ -1,0 +1,232 @@
+{
+ "model_id": "music_v2_5",
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]",
+    "duration_ms": 3000,
+    "positive_styles": [
+     "calypso reggae groove with steel drums",
+     "108 BPM, 4/4 time, major key",
+     "child lead vocal",
+     "clear natural Turkish pronunciation",
+     "natural live band recording, real human singers, warm and organic, dynamic, not over-compressed",
+     "signature instrument: steel drums and ukulele",
+     "Turkish children's song",
+     "native Turkish singer",
+     "great production quality",
+     "catchy 2-bar steel drum hook",
+     "warm, joyful, hummable melody for 5-7 year olds"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Chorus]\nBir dilek tuttum, gözlerimi kapadım\nYıldızlara usulca fısıldadım\nHerkes gülsün, kimse üşümesin\nYeni yıl hepimize iyi gelsin",
+    "duration_ms": 17778,
+    "positive_styles": [
+     "calypso reggae groove with steel drums",
+     "108 BPM, 4/4 time, major key",
+     "child lead vocal",
+     "clear natural Turkish pronunciation",
+     "vocals enter immediately on beat one, no extra intro",
+     "warm melodic sing-along chorus, easy for children to hum",
+     "kids choir joins softly"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Verse 1]\nPencereden baktım, kar yağıyor\nSokak lambaları göz kırpıyor\nKardan adam kapıda bekliyor\nYeni yıl geliyor, biliyor",
+    "duration_ms": 17778,
+    "positive_styles": [
+     "calypso reggae groove with steel drums",
+     "108 BPM, 4/4 time, major key",
+     "child lead vocal",
+     "clear natural Turkish pronunciation",
+     "gentle storytelling verse, child lead singer",
+     "natural live band feel"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Chorus]\nBir dilek tuttum, gözlerimi kapadım\nYıldızlara usulca fısıldadım\nHerkes gülsün, kimse üşümesin\nYeni yıl hepimize iyi gelsin",
+    "duration_ms": 17778,
+    "positive_styles": [
+     "calypso reggae groove with steel drums",
+     "108 BPM, 4/4 time, major key",
+     "child lead vocal",
+     "clear natural Turkish pronunciation",
+     "warm melodic sing-along chorus, easy for children to hum",
+     "kids choir joins softly"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Verse 2]\nAnnem kurabiye yaptı tarçınlı\nBabam masayı kurdu ışıklı\nKardeşim gülüyor, şarkı söylüyor\nBu gece evimiz sıcacık",
+    "duration_ms": 17778,
+    "positive_styles": [
+     "calypso reggae groove with steel drums",
+     "108 BPM, 4/4 time, major key",
+     "child lead vocal",
+     "clear natural Turkish pronunciation",
+     "gentle storytelling verse, child lead singer",
+     "natural live band feel"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Chorus]\nBir dilek tuttum, gözlerimi kapadım\nYıldızlara usulca fısıldadım\nHerkes gülsün, kimse üşümesin\nYeni yıl hepimize iyi gelsin",
+    "duration_ms": 17778,
+    "positive_styles": [
+     "calypso reggae groove with steel drums",
+     "108 BPM, 4/4 time, major key",
+     "child lead vocal",
+     "clear natural Turkish pronunciation",
+     "warm melodic sing-along chorus, easy for children to hum",
+     "kids choir joins softly"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Bridge - countdown]\nHaydi sayalım!\nOn, dokuz, sekiz, yedi\nAltı, beş, dört, üç\nİki, bir...\nMutlu yıllar!",
+    "duration_ms": 17778,
+    "positive_styles": [
+     "calypso reggae groove with steel drums",
+     "108 BPM, 4/4 time, major key",
+     "child lead vocal",
+     "clear natural Turkish pronunciation",
+     "everyone counts down together clearly and excitedly, children's choir and lead singer in unison",
+     "big joyful release on Mutlu yıllar"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Verse 3]\nArkadaşlarım kapıda el sallar\nYeni yılda yeni oyunlar var\nHep birlikte büyüyeceğiz\nSeneye yine buluşacağız",
+    "duration_ms": 17778,
+    "positive_styles": [
+     "calypso reggae groove with steel drums",
+     "108 BPM, 4/4 time, major key",
+     "child lead vocal",
+     "clear natural Turkish pronunciation",
+     "gentle storytelling verse, child lead singer",
+     "natural live band feel"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Final Chorus]\nBir dilek tuttum, gözlerimi kapadım\nYıldızlara usulca fısıldadım\nHerkes gülsün, kimse üşümesin\nYeni yıl hepimize iyi gelsin",
+    "duration_ms": 17778,
+    "positive_styles": [
+     "calypso reggae groove with steel drums",
+     "108 BPM, 4/4 time, major key",
+     "child lead vocal",
+     "clear natural Turkish pronunciation",
+     "final chorus, fuller and brighter, everyone singing"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Instrumental Outro]",
+    "duration_ms": 4000,
+    "positive_styles": [
+     "short happy ending, final hit",
+     "calypso reggae groove with steel drums",
+     "108 BPM, 4/4 time, major key",
+     "warm happy ending"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   }
+  ]
+ },
+ "with_timestamps": true,
+ "seed": 41
+}
