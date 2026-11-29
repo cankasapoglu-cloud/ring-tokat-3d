@@ -37,7 +37,9 @@ def ozellik(ses, vokal=None, ad=None):
     if os.path.exists(onb):
         z = np.load(onb, allow_pickle=True); return {k: z[k].item() if z[k].shape == () else z[k] for k in z.files}
     y, _ = librosa.load(ses, sr=SR); tempo, vur = librosa.beat.beat_track(y=y, sr=SR, hop_length=HOP, start_bpm=120)
-    vur_t = librosa.frames_to_time(vur, sr=SR, hop_length=HOP); tempo = float(np.atleast_1d(tempo)[0])
+    tempo = float(np.atleast_1d(tempo)[0])
+    if tempo > 150: vur, tempo = vur[::2], tempo / 2                       # iki kat ölçülen tempo (ör. vals): vuruşları yarıya indir
+    vur_t = librosa.frames_to_time(vur, sr=SR, hop_length=HOP)
     kr = librosa.feature.chroma_cqt(y=y, sr=SR, hop_length=HOP); ort = kr.mean(1)
     puan = [(np.corrcoef(np.roll(MAJ, k), ort)[0, 1], k, "majör") for k in range(12)] + [(np.corrcoef(np.roll(MIN, k), ort)[0, 1], k, "minör") for k in range(12)]
     _, ton, mod = max(puan)
@@ -99,22 +101,28 @@ if __name__ == "__main__":
             k = ozellik(kopya(w), ad="kopya"); ayni.append(ezgi_uzaklik(F[s], k))
         print("KALİBRASYON aynı ezgi (aynı şarkı, %8 hızlı, +2 yarım ses):", [f"{d:.2f}/{p:.0%}" for d, p in ayni])
     if kip == "paket":
-        ad = {s: a for s, a, _ in S}; ciftler = []
+        ad = {s: a for s, a, _ in S}; ciftler = []; ham = {}
         for i, (s1, _, _) in enumerate(S):
             for s2, _, _ in S[i + 1:]:
-                d, p = ezgi_uzaklik(F[s1], F[s2]); ciftler.append((d, p, armoni(F[s1], F[s2]), s1, s2))
-        dd = np.array([c[0] for c in ciftler]); print(f"farklı şarkı çiftleri ({len(ciftler)}): ezgi uzaklığı ortanca {np.nanmedian(dd):.2f}, en küçük {np.nanmin(dd):.2f}, en büyük {np.nanmax(dd):.2f}")
+                d, p = ezgi_uzaklik(F[s1], F[s2]); ham[(s1, s2)] = ham[(s2, s1)] = d; ciftler.append((d, p, armoni(F[s1], F[s2]), s1, s2))
+        # "her şeye yakın" (genel kalıplı) şarkıların etkisini dengelemek: r = şarkının en yakın 5 şarkıya ortalama uzaklığı
+        r = {a: float(np.mean(sorted(ham[(a, b)] for b, _, _ in S if b != a)[:5])) for a, _, _ in S}
+        ciftler = [(d - (r[a] + r[b]) / 2, p, h, a, b, d) for d, p, h, a, b in ciftler]
+        dd = np.array([c[5] for c in ciftler]); print(f"farklı şarkı çiftleri ({len(ciftler)}): ham ezgi uzaklığı ortanca {np.nanmedian(dd):.2f}, en küçük {np.nanmin(dd):.2f}, en büyük {np.nanmax(dd):.2f}")
+        print("genel kalıp payı r (en yakın 5 şarkıya ortalama uzaklık; küçük = her şeye benzeyen):", ", ".join(f"{s:02d}:{r[s]:.2f}" for s, _, _ in S))
         print("\nŞARKILAR"); [print(f"  {F[s]['ad']:46s} tempo {F[s]['tempo']:5.1f}  ton {F[s]['ton']:10s} vokal perde {F[s]['perde_hz']:4.0f} Hz") for s, _, _ in S]
-        print("\nEN BENZER 10 ÇİFT (ezgi uzaklığı küçükten büyüğe; yarım ses)")
-        for d, p, h, s1, s2 in sorted(ciftler)[:10]: print(f"  {d:.2f}  eşleşen pencere %{p * 100:4.1f}  armoni {h:.2f}   {F[s1]['ad']}  <->  {F[s2]['ad']}")
-        json.dump({"ciftler": [{"a": F[s1]["ad"], "b": F[s2]["ad"], "ezgi_uzaklik": d, "eslesen_pencere": p, "armoni": h} for d, p, h, s1, s2 in sorted(ciftler)],
+        print("\nEN BENZER 10 ÇİFT (dengelenmiş uzaklık; negatif = iki şarkının genel kalıbından da yakın)")
+        for d, p, h, s1, s2, dh in sorted(ciftler)[:10]: print(f"  {d:+.2f} (ham {dh:.2f})  eşleşen pencere %{p * 100:4.1f}  armoni {h:.2f}   {F[s1]['ad']}  <->  {F[s2]['ad']}")
+        json.dump({"r": {F[s]["ad"]: r[s] for s, _, _ in S},
+                   "ciftler": [{"a": F[s1]["ad"], "b": F[s2]["ad"], "dengeli": d, "ezgi_uzaklik": dh, "eslesen_pencere": p, "armoni": h} for d, p, h, s1, s2, dh in sorted(ciftler)],
                    "sarkilar": [{"ad": F[s]["ad"], "tempo": F[s]["tempo"], "ton": F[s]["ton"], "perde_hz": F[s]["perde_hz"]} for s, _, _ in S]},
                   open(os.path.join(ONB, "paket_rapor.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
     if kip == "yeni":
         ses = sys.argv[2]; vok = sys.argv[sys.argv.index("--vokal") + 1] if "--vokal" in sys.argv else None
         Y = ozellik(ses, vok, ad=os.path.basename(ses)); rap = json.load(open(os.path.join(ONB, "paket_rapor.json"), encoding="utf8"))
-        esik = np.percentile([c["ezgi_uzaklik"] for c in rap["ciftler"]], 10)                 # yayınlanmış çiftlerin en benzer %10'u
-        sonuc = sorted((ezgi_uzaklik(Y, F[s]) + (F[s]["ad"],) for s, _, _ in S), key=lambda x: x[0])
-        print(f"{Y['ad']}: tempo {Y['tempo']:.0f}, ton {Y['ton']}; eşik (yayınlanmış çiftlerin en benzer %10'u) {esik:.2f}")
-        for d, p, a in sonuc[:5]: print(f"  {d:.2f}  eşleşen pencere %{p * 100:4.1f}  {a}" + ("   <-- FAZLA BENZER" if d <= esik else ""))
+        esik = np.percentile([c["dengeli"] for c in rap["ciftler"]], 10)                      # yayınlanmış çiftlerin en benzer %10'u (dengelenmiş)
+        ham = [(ezgi_uzaklik(Y, F[s]), F[s]["ad"]) for s, _, _ in S]; rY = float(np.mean(sorted(h[0][0] for h in ham)[:5]))
+        sonuc = sorted(((d - (rY + rap["r"][a]) / 2, d, p, a) for (d, p), a in ham))
+        print(f"{Y['ad']}: tempo {Y['tempo']:.0f}, ton {Y['ton']}; genel kalıp payı {rY:.2f}; eşik (dengelenmiş, yayınlanmış çiftlerin en benzer %10'u) {esik:+.2f}")
+        for d, dh, p, a in sonuc[:5]: print(f"  {d:+.2f} (ham {dh:.2f})  eşleşen pencere %{p * 100:4.1f}  {a}" + ("   <-- FAZLA BENZER" if d <= esik else ""))
         sys.exit(2 if sonuc[0][0] <= esik else 0)

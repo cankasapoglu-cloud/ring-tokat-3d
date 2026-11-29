@@ -1,0 +1,100 @@
+{
+ "baslik": "Yılbaşı Geri Sayım Şarkısı (Pıtır Yeni Yılı Bekliyor)",
+ "baslik_yazi": "Beş, Dört, Üç, İki, Bir!",
+ "model": "music_v2_5",
+ "muzik": {
+  "tur": "vals",
+  "tempo": 88,
+  "ton": "majör",
+  "olcu": "3/4",
+  "solist": "çocuk",
+  "imza_calgi": "music box and glockenspiel",
+  "kanca": "sayma: yeni yıla geri sayım (5-4-3-2-1)"
+ },
+ "giris_ms": 4000,
+ "bitis_ms": 4000,
+ "ek_stil": [
+  "sparkling snowy New Year night waltz",
+  "kids choir shouting the countdown"
+ ],
+ "bitis_stil": [
+  "joyful kids cheering"
+ ],
+ "bolumler": [
+  {
+   "ad": "Kıta 1",
+   "etiket": "Verse 1",
+   "sure_ms": 14400,
+   "satirlar": [
+    "Kar taneleri dans ediyor",
+    "Pencerede ışıklar yanıyor",
+    "Pıtır kırmızı atkısını taktı",
+    "Yeni yıl geliyor, hazır mısın?"
+   ],
+   "stiller_en": [
+    "gentle swaying verse",
+    "celesta melody"
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "sure_ms": 14400,
+   "satirlar": [
+    "Beş, dört, üç, iki, bir!",
+    "Mutlu yıllar, mutlu yıllar!",
+    "El ele verip hep birlikte",
+    "Neşeyle dönelim, la la la!"
+   ],
+   "stiller_en": [
+    "kids choir shouting the countdown five four three two one",
+    "big joyful chorus"
+   ]
+  },
+  {
+   "ad": "Kıta 2",
+   "etiket": "Verse 2",
+   "sure_ms": 14400,
+   "satirlar": [
+    "Çam ağacında yıldız parlıyor",
+    "Kurabiyeler mis gibi kokuyor",
+    "Hediyeleri paylaşalım",
+    "Dostlarla gülelim, ha ha ha!"
+   ],
+   "stiller_en": [
+    "gentle swaying verse",
+    "sleigh bells"
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "sure_ms": 14400,
+   "satirlar": [
+    "Beş, dört, üç, iki, bir!",
+    "Mutlu yıllar, mutlu yıllar!",
+    "El ele verip hep birlikte",
+    "Neşeyle dönelim, la la la!"
+   ],
+   "stiller_en": [
+    "kids choir shouting the countdown five four three two one",
+    "big joyful chorus"
+   ]
+  },
+  {
+   "ad": "Son nakarat",
+   "etiket": "Final Chorus",
+   "sure_ms": 14400,
+   "satirlar": [
+    "Beş, dört, üç, iki, bir!",
+    "Mutlu yıllar, mutlu yıllar!",
+    "Hoş geldin, hoş geldin",
+    "Merhaba yeni yıl!"
+   ],
+   "stiller_en": [
+    "final chorus, bigger and brighter",
+    "kids cheering"
+   ]
+  }
+ ]
+}
