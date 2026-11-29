@@ -7,8 +7,9 @@ Kullanım: python3 sarki_uret.py <şarkı klasörü> <çıktı adı> <stil küme
 
 MÜZİK KİMLİĞİ (29.11.2026'dan itibaren her yeni şarkıda ZORUNLU; bkz. cocuk-kanali/MUZIK_KAYDI.md):
   sozler.json içinde "muzik": {"tur": "vals", "tempo": 96, "ton": "majör", "olcu": "3/4", "solist": "erkek", "imza_calgi": "akordeon", "kanca": "soru-cevap"}
-  tur: marş | vals | 6/8 salınım | kalipso | country | rock'n'roll | ninni | türk halk-pop | denizci | disko | bossa | bando | a cappella koro
-  solist: kadın | erkek | çocuk | düet | koro      tempo: 80-150      ton: majör | minör      olcu: 2/4 | 3/4 | 4/4 | 6/8
+  tur: marş | vals | 6/8 salınım | kalipso | country | rock'n'roll | ninni | türk halk-pop | denizci | disko | bossa | bando | a cappella koro | türk pop parti | funk-disko | swing
+  solist: kadın | erkek | çocuk | düet | koro | kadın+çocuk korosu | çocuk-erkek düet | erkek+çocuk korosu
+  "dogal": true -> canlı kayıt hissi satırları eklenir, "robotic/autotune/over-compressed" olumsuz stillere girer.      tempo: 80-150      ton: majör | minör      olcu: 2/4 | 3/4 | 4/4 | 6/8
   Stil kümesi (tr/en/ing) artık yalnız dil, telaffuz ve kalite satırlarını taşır; tür, tempo, solist ve çalgı "muzik" alanından gelir.
   Üretimden önce muzik_kaydi.json'daki son 5 şarkıyla tekrar yasağı denetlenir (aynı tür+solist yok, tempo farkı >= 15 BPM). --zorla denetimi atlar. --kuru: yalnız planı yazar, istek göndermez (kredi harcamaz).
   "muzik" alanı olmayan eski klasörler eski sabit stille çalışır (yalnız yeniden üretim için).
@@ -37,8 +38,10 @@ DIL = {"tr": ["Turkish children's song", "native Turkish singer", "clear natural
        "ing": ["English children's song", "native English singer", "clear natural English pronunciation", "great production quality"]}
 TUR = {"marş": "cheerful children's march", "vals": "gentle children's waltz", "6/8 salınım": "swinging 6/8 sing-along", "kalipso": "calypso reggae groove with steel drums",
        "country": "country bluegrass romp", "rock'n'roll": "1950s rock'n'roll", "ninni": "soft tender lullaby", "türk halk-pop": "Turkish folk-pop",
-       "denizci": "sea shanty", "disko": "kids disco", "bossa": "bossa nova", "bando": "marching brass band", "a cappella koro": "a cappella children's choir"}
-SOLIST = {"kadın": "warm female lead vocal", "erkek": "friendly male lead vocal", "çocuk": "child lead vocal", "düet": "male and female duet vocals", "koro": "children's choir lead"}
+       "denizci": "sea shanty", "disko": "kids disco", "bossa": "bossa nova", "bando": "marching brass band", "a cappella koro": "a cappella children's choir",
+       "türk pop parti": "Turkish pop party song, Turkish New Year's Eve party vibe", "funk-disko": "funk disco party groove", "swing": "swing big band"}
+SOLIST = {"kadın": "warm female lead vocal", "erkek": "friendly male lead vocal", "çocuk": "child lead vocal", "düet": "male and female duet vocals", "koro": "children's choir lead",
+          "kadın+çocuk korosu": "joyful female lead vocal with children's choir", "çocuk-erkek düet": "child and adult male duet vocals", "erkek+çocuk korosu": "classy cheerful male crooner lead with children's choir"}
 M = S.get("muzik")
 if M and STIL in DIL:
     for alan in ("tur", "tempo", "ton", "olcu", "solist", "imza_calgi"): assert alan in M, "muzik alanında eksik: " + alan
@@ -52,6 +55,9 @@ if M and STIL in DIL:
     poz = [TUR[M["tur"]], f"{int(M['tempo'])} BPM, {M['olcu']} time, {'major' if M['ton'] == 'majör' else 'minor'} key", SOLIST[M["solist"]], DIL[STIL][2],
            f"signature instrument: {M['imza_calgi']}", DIL[STIL][0], DIL[STIL][1], DIL[STIL][3]]
     neg = ["foreign accent", "off-key"] + ([] if M["tur"] == "ninni" else ["lullaby"])
+    if M.get("dogal"):
+        poz = poz[:4] + ["natural live band recording, real human singers, warm and organic, dynamic, not over-compressed"] + poz[4:]
+        neg += ["robotic voice", "autotune", "over-compressed", "harsh bright mix", "synthetic vocals"]
     print("müzik kimliği:", json.dumps(M, ensure_ascii=False))
 else:
     if STIL in DIL: print("UYARI: sozler.json'da 'muzik' alanı yok; eski sabit stil kullanılıyor (yalnız eski şarkıları yeniden üretmek için).")
