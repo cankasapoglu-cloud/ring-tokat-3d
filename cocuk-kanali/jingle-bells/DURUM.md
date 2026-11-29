@@ -91,3 +91,29 @@
   çocuk "hey!" sesi = d1'in kendi "hey!" hecesinin +5/+8/+12 yarım ses kopyaları; nakarat girişinden bir vuruş önce ve d1'in "hey!"lerinin üstünde.
 - Karışım: vokal +1,5 dB önde; 9 kHz rafta +3 dB, 3,2 kHz'te +1,5 dB; sıkıştırma 2,5:1 (-18 dB); -14,2 LUFS.
 - d1'den gelen kıta 7-8. satır söz kusuru bu sürümde de var.
+
+## Ezgi tekrarı: yayındaki 17 şarkının benzerlik raporu (29.11.2026; yerel ölçüm, kredi yok)
+Yöntem: `uretim/benzerlik_denetle.py paket` (ayrılmış vokalin perdesi, yarım vuruş ızgarası, 8 vuruşluk pencereler, tempo ve tondan bağımsız). 12 numara (derleme) hariç.
+- Kalibrasyon: aynı şarkının %8 hızlı, +2 yarım ses kopyası → uzaklık 0,05-0,26, pencerelerin %87-93'ü eşleşiyor ("aynı ezgi" böyle görünür).
+- Farklı şarkı çiftleri (136): ortanca 1,31, en küçük 0,81, en büyük 2,56. Hiçbir çift "aynı ezgi" düzeyinde değil; ama aşağıdakiler ezgi kalıbı olarak çok yakın
+  (8 vuruşluk parçaların yarısından fazlası 1 yarım sesten az farkla eşleşiyor) ve armonileri de neredeyse aynı (0,92-0,96).
+
+| Uzaklık | Eşleşen parça | Armoni | Çift |
+|---|---|---|---|
+| 0,81 | %70 | 0,92 | 01 El Yıkama ↔ 15 Tren |
+| 0,84 | %71 | 0,95 | 11 Gezegenler ↔ 15 Tren |
+| 0,84 | %69 | 0,94 | 01 El Yıkama ↔ 11 Gezegenler |
+| 0,85 | %67 | 0,93 | 01 El Yıkama ↔ 09 Meyve ve Sebzeler |
+| 0,92 | %56 | 0,93 | 15 Tren ↔ 18 Oyuncakları Toplama |
+| 0,94 | %57 | 0,93 | 09 Meyve ve Sebzeler ↔ 11 Gezegenler |
+| 0,96 | %55 | 0,92 | 09 Meyve ve Sebzeler ↔ 15 Tren |
+| 0,96 | %55 | 0,92 | 15 Tren ↔ 16 Günaydın |
+| 1,00 | %51 | 0,96 | 10 Sayılar ↔ 16 Günaydın |
+| 1,00 | %51 | 0,94 | 15 Tren ↔ 17 Orman Hayvanları |
+
+- Küme: **01 El Yıkama, 09 Meyve ve Sebzeler, 11 Gezegenler, 15 Tren** birbirine en yakın dörtlü; 15 Tren listede 6 kez geçiyor.
+  Yenilenecekse önce 15 Tren, sonra 11 Gezegenler ya da 09 Meyve ve Sebzeler (01 El Yıkama ilk ve en çok izlenen olabilir; karar kanal sahibinde).
+- Tempo: 17 şarkının 11'i ölçümde 129 BPM; hepsi kadın solistli. İzleyici eleştirisini ölçüm de doğruluyor.
+- Sınır: ölçü "ezgi kalıbı" benzerliğini ölçer (adım adım inip çıkan çocuk ezgileri doğal olarak yakın çıkar); "aynı şarkı" yargısı için kulakla dinlenmeli.
+- Tam liste: `cocuk-kanali/dinleme/onbellek/benzerlik/paket_rapor.json`; müzik kaydı: `cocuk-kanali/MUZIK_KAYDI.md`, `cocuk-kanali/muzik_kaydi.json`.
+- Tekrar yasağı denendi (`--kuru`): vals/erkek/96 BPM geçti; 125 BPM "Diş Fırçalama 129 BPM, fark en az 15" diye durdu.

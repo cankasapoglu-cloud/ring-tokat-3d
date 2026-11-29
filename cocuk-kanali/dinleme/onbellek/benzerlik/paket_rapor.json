@@ -1,0 +1,1060 @@
+{
+ "ciftler": [
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "15 Tren Şarkısı",
+   "ezgi_uzaklik": 0.8056547619047622,
+   "eslesen_pencere": 0.7031432254895942,
+   "armoni": 0.9162360429763794
+  },
+  {
+   "a": "11 Gezegenler Şarkısı",
+   "b": "15 Tren Şarkısı",
+   "ezgi_uzaklik": 0.8353571428571482,
+   "eslesen_pencere": 0.7077036165833579,
+   "armoni": 0.9467329382896423
+  },
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "11 Gezegenler Şarkısı",
+   "ezgi_uzaklik": 0.8441666666666704,
+   "eslesen_pencere": 0.6894158473105841,
+   "armoni": 0.938734769821167
+  },
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "09 Meyve ve Sebzeler Şarkısı",
+   "ezgi_uzaklik": 0.8486111111111074,
+   "eslesen_pencere": 0.6689708141321045,
+   "armoni": 0.9302797317504883
+  },
+  {
+   "a": "15 Tren Şarkısı",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 0.9191666666666618,
+   "eslesen_pencere": 0.5550615695106613,
+   "armoni": 0.9305140972137451
+  },
+  {
+   "a": "09 Meyve ve Sebzeler Şarkısı",
+   "b": "11 Gezegenler Şarkısı",
+   "ezgi_uzaklik": 0.9436680506992992,
+   "eslesen_pencere": 0.571675155631013,
+   "armoni": 0.9253880977630615
+  },
+  {
+   "a": "09 Meyve ve Sebzeler Şarkısı",
+   "b": "15 Tren Şarkısı",
+   "ezgi_uzaklik": 0.9569444444444483,
+   "eslesen_pencere": 0.5510452333753829,
+   "armoni": 0.9200048446655273
+  },
+  {
+   "a": "15 Tren Şarkısı",
+   "b": "16 Günaydın Şarkısı",
+   "ezgi_uzaklik": 0.9609375000000011,
+   "eslesen_pencere": 0.5448098216973873,
+   "armoni": 0.921600341796875
+  },
+  {
+   "a": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "b": "16 Günaydın Şarkısı",
+   "ezgi_uzaklik": 0.9953571428571406,
+   "eslesen_pencere": 0.5118956717437608,
+   "armoni": 0.9592504501342773
+  },
+  {
+   "a": "15 Tren Şarkısı",
+   "b": "17 Orman Hayvanları Şarkısı",
+   "ezgi_uzaklik": 1.0037740384615377,
+   "eslesen_pencere": 0.5099382534548662,
+   "armoni": 0.936814546585083
+  },
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "04 Otobüs Şarkısı",
+   "ezgi_uzaklik": 1.0381250000000017,
+   "eslesen_pencere": 0.4285714285714286,
+   "armoni": 0.9501758813858032
+  },
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "16 Günaydın Şarkısı",
+   "ezgi_uzaklik": 1.0425000000000004,
+   "eslesen_pencere": 0.4263999473580312,
+   "armoni": 0.9450154304504395
+  },
+  {
+   "a": "11 Gezegenler Şarkısı",
+   "b": "16 Günaydın Şarkısı",
+   "ezgi_uzaklik": 1.0472115384615388,
+   "eslesen_pencere": 0.44905452253387956,
+   "armoni": 0.940538763999939
+  },
+  {
+   "a": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "b": "15 Tren Şarkısı",
+   "ezgi_uzaklik": 1.0537587412587412,
+   "eslesen_pencere": 0.4460650144351543,
+   "armoni": 0.9231052398681641
+  },
+  {
+   "a": "13 İtfaiye Şarkısı",
+   "b": "15 Tren Şarkısı",
+   "ezgi_uzaklik": 1.0644209956709996,
+   "eslesen_pencere": 0.43339433635137736,
+   "armoni": 0.9417544603347778
+  },
+  {
+   "a": "04 Otobüs Şarkısı",
+   "b": "11 Gezegenler Şarkısı",
+   "ezgi_uzaklik": 1.0821193910256435,
+   "eslesen_pencere": 0.3329091960670908,
+   "armoni": 0.9517694711685181
+  },
+  {
+   "a": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 1.0836538461538363,
+   "eslesen_pencere": 0.4953441793457254,
+   "armoni": 0.9798226952552795
+  },
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "07 Parmak Ailesi Şarkısı",
+   "ezgi_uzaklik": 1.0866666666666638,
+   "eslesen_pencere": 0.44174575424575424,
+   "armoni": 0.9018235802650452
+  },
+  {
+   "a": "09 Meyve ve Sebzeler Şarkısı",
+   "b": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "ezgi_uzaklik": 1.0920758928571404,
+   "eslesen_pencere": 0.3371220321858988,
+   "armoni": 0.9149211645126343
+  },
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "13 İtfaiye Şarkısı",
+   "ezgi_uzaklik": 1.0929687499999976,
+   "eslesen_pencere": 0.4507704938739422,
+   "armoni": 0.9599306583404541
+  },
+  {
+   "a": "04 Otobüs Şarkısı",
+   "b": "15 Tren Şarkısı",
+   "ezgi_uzaklik": 1.0944047619047588,
+   "eslesen_pencere": 0.3514334827183989,
+   "armoni": 0.9379099607467651
+  },
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "ezgi_uzaklik": 1.0991987179487182,
+   "eslesen_pencere": 0.38509477100081124,
+   "armoni": 0.9535168409347534
+  },
+  {
+   "a": "04 Otobüs Şarkısı",
+   "b": "09 Meyve ve Sebzeler Şarkısı",
+   "ezgi_uzaklik": 1.1000000000000008,
+   "eslesen_pencere": 0.3535980148883375,
+   "armoni": 0.9245548248291016
+  },
+  {
+   "a": "09 Meyve ve Sebzeler Şarkısı",
+   "b": "16 Günaydın Şarkısı",
+   "ezgi_uzaklik": 1.1056944444444445,
+   "eslesen_pencere": 0.3301139656171528,
+   "armoni": 0.9177227020263672
+  },
+  {
+   "a": "04 Otobüs Şarkısı",
+   "b": "16 Günaydın Şarkısı",
+   "ezgi_uzaklik": 1.1080871212121157,
+   "eslesen_pencere": 0.33574060669869055,
+   "armoni": 0.9549468755722046
+  },
+  {
+   "a": "14 Diş Fırçalama Şarkısı",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 1.1114136904761922,
+   "eslesen_pencere": 0.43118728184991273,
+   "armoni": 0.9674414396286011
+  },
+  {
+   "a": "11 Gezegenler Şarkısı",
+   "b": "17 Orman Hayvanları Şarkısı",
+   "ezgi_uzaklik": 1.1223489010989034,
+   "eslesen_pencere": 0.35789473684210527,
+   "armoni": 0.9598618149757385
+  },
+  {
+   "a": "16 Günaydın Şarkısı",
+   "b": "17 Orman Hayvanları Şarkısı",
+   "ezgi_uzaklik": 1.1319711538461603,
+   "eslesen_pencere": 0.3797352663094863,
+   "armoni": 0.9359529614448547
+  },
+  {
+   "a": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "b": "11 Gezegenler Şarkısı",
+   "ezgi_uzaklik": 1.1389610389610374,
+   "eslesen_pencere": 0.30047686329918755,
+   "armoni": 0.9536678194999695
+  },
+  {
+   "a": "09 Meyve ve Sebzeler Şarkısı",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 1.1577564102564089,
+   "eslesen_pencere": 0.37559815346506786,
+   "armoni": 0.9043807983398438
+  },
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "ezgi_uzaklik": 1.1656060606060574,
+   "eslesen_pencere": 0.3392479080552475,
+   "armoni": 0.9360426664352417
+  },
+  {
+   "a": "09 Meyve ve Sebzeler Şarkısı",
+   "b": "13 İtfaiye Şarkısı",
+   "ezgi_uzaklik": 1.1656770833333336,
+   "eslesen_pencere": 0.3264738598442714,
+   "armoni": 0.9486342072486877
+  },
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "17 Orman Hayvanları Şarkısı",
+   "ezgi_uzaklik": 1.1710443722943737,
+   "eslesen_pencere": 0.3836321573163678,
+   "armoni": 0.9404975175857544
+  },
+  {
+   "a": "09 Meyve ve Sebzeler Şarkısı",
+   "b": "17 Orman Hayvanları Şarkısı",
+   "ezgi_uzaklik": 1.1759523809523804,
+   "eslesen_pencere": 0.30614035087719293,
+   "armoni": 0.9599591493606567
+  },
+  {
+   "a": "11 Gezegenler Şarkısı",
+   "b": "13 İtfaiye Şarkısı",
+   "ezgi_uzaklik": 1.1804761904761922,
+   "eslesen_pencere": 0.33269812462189957,
+   "armoni": 0.9640164375305176
+  },
+  {
+   "a": "16 Günaydın Şarkısı",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 1.1865384615384662,
+   "eslesen_pencere": 0.44179703420384364,
+   "armoni": 0.9532955288887024
+  },
+  {
+   "a": "11 Gezegenler Şarkısı",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 1.1885256410256433,
+   "eslesen_pencere": 0.35410581427390464,
+   "armoni": 0.9586938619613647
+  },
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "02 Kedi Ailesi Şarkısı",
+   "ezgi_uzaklik": 1.1928125,
+   "eslesen_pencere": 0.2631698198708508,
+   "armoni": 0.8223652839660645
+  },
+  {
+   "a": "14 Diş Fırçalama Şarkısı",
+   "b": "15 Tren Şarkısı",
+   "ezgi_uzaklik": 1.1992897727272762,
+   "eslesen_pencere": 0.3087901536312849,
+   "armoni": 0.9406867027282715
+  },
+  {
+   "a": "14 Diş Fırçalama Şarkısı",
+   "b": "17 Orman Hayvanları Şarkısı",
+   "ezgi_uzaklik": 1.2004487179487195,
+   "eslesen_pencere": 0.32738486842105263,
+   "armoni": 0.9529056549072266
+  },
+  {
+   "a": "08 Banyo Şarkısı",
+   "b": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "ezgi_uzaklik": 1.206363636363637,
+   "eslesen_pencere": 0.20788797746292154,
+   "armoni": 0.9258813858032227
+  },
+  {
+   "a": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "b": "17 Orman Hayvanları Şarkısı",
+   "ezgi_uzaklik": 1.210233516483517,
+   "eslesen_pencere": 0.31218650653479335,
+   "armoni": 0.9442043304443359
+  },
+  {
+   "a": "13 İtfaiye Şarkısı",
+   "b": "16 Günaydın Şarkısı",
+   "ezgi_uzaklik": 1.212499999999994,
+   "eslesen_pencere": 0.2581733085553032,
+   "armoni": 0.9541064500808716
+  },
+  {
+   "a": "02 Kedi Ailesi Şarkısı",
+   "b": "16 Günaydın Şarkısı",
+   "ezgi_uzaklik": 1.216051136363638,
+   "eslesen_pencere": 0.1998888820297549,
+   "armoni": 0.8025606870651245
+  },
+  {
+   "a": "17 Orman Hayvanları Şarkısı",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 1.2311979166666664,
+   "eslesen_pencere": 0.4014191237255442,
+   "armoni": 0.9419525861740112
+  },
+  {
+   "a": "02 Kedi Ailesi Şarkısı",
+   "b": "15 Tren Şarkısı",
+   "ezgi_uzaklik": 1.2343749999999996,
+   "eslesen_pencere": 0.19976386569141277,
+   "armoni": 0.827608585357666
+  },
+  {
+   "a": "08 Banyo Şarkısı",
+   "b": "16 Günaydın Şarkısı",
+   "ezgi_uzaklik": 1.2356837606837603,
+   "eslesen_pencere": 0.26454498410586236,
+   "armoni": 0.9225360751152039
+  },
+  {
+   "a": "11 Gezegenler Şarkısı",
+   "b": "14 Diş Fırçalama Şarkısı",
+   "ezgi_uzaklik": 1.2361071047008518,
+   "eslesen_pencere": 0.2984100877192982,
+   "armoni": 0.9627150297164917
+  },
+  {
+   "a": "13 İtfaiye Şarkısı",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 1.2362379807692347,
+   "eslesen_pencere": 0.3269844135523861,
+   "armoni": 0.9615846872329712
+  },
+  {
+   "a": "13 İtfaiye Şarkısı",
+   "b": "17 Orman Hayvanları Şarkısı",
+   "ezgi_uzaklik": 1.2388020833333309,
+   "eslesen_pencere": 0.2323956442831216,
+   "armoni": 0.9642621874809265
+  },
+  {
+   "a": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "b": "15 Tren Şarkısı",
+   "ezgi_uzaklik": 1.244062499999997,
+   "eslesen_pencere": 0.2606990928194352,
+   "armoni": 0.928461492061615
+  },
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "06 Renkler Şarkısı",
+   "ezgi_uzaklik": 1.2465909090909115,
+   "eslesen_pencere": 0.2188246536072623,
+   "armoni": 0.9168624877929688
+  },
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 1.248317307692307,
+   "eslesen_pencere": 0.35541683447442607,
+   "armoni": 0.9482474327087402
+  },
+  {
+   "a": "02 Kedi Ailesi Şarkısı",
+   "b": "11 Gezegenler Şarkısı",
+   "ezgi_uzaklik": 1.250000000000002,
+   "eslesen_pencere": 0.15539880629408573,
+   "armoni": 0.805986762046814
+  },
+  {
+   "a": "07 Parmak Ailesi Şarkısı",
+   "b": "11 Gezegenler Şarkısı",
+   "ezgi_uzaklik": 1.2512987012987016,
+   "eslesen_pencere": 0.285944976076555,
+   "armoni": 0.8997801542282104
+  },
+  {
+   "a": "09 Meyve ve Sebzeler Şarkısı",
+   "b": "14 Diş Fırçalama Şarkısı",
+   "ezgi_uzaklik": 1.2556250000000015,
+   "eslesen_pencere": 0.2361391129032258,
+   "armoni": 0.918671727180481
+  },
+  {
+   "a": "04 Otobüs Şarkısı",
+   "b": "17 Orman Hayvanları Şarkısı",
+   "ezgi_uzaklik": 1.2569991987179485,
+   "eslesen_pencere": 0.23770965876229033,
+   "armoni": 0.9424546957015991
+  },
+  {
+   "a": "02 Kedi Ailesi Şarkısı",
+   "b": "09 Meyve ve Sebzeler Şarkısı",
+   "ezgi_uzaklik": 1.263437500000002,
+   "eslesen_pencere": 0.12235339762775746,
+   "armoni": 0.7906976342201233
+  },
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "08 Banyo Şarkısı",
+   "ezgi_uzaklik": 1.2637500000000048,
+   "eslesen_pencere": 0.32058065391398727,
+   "armoni": 0.9312664270401001
+  },
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "14 Diş Fırçalama Şarkısı",
+   "ezgi_uzaklik": 1.2658333333333351,
+   "eslesen_pencere": 0.258871336996337,
+   "armoni": 0.9426663517951965
+  },
+  {
+   "a": "14 Diş Fırçalama Şarkısı",
+   "b": "16 Günaydın Şarkısı",
+   "ezgi_uzaklik": 1.2714962121212148,
+   "eslesen_pencere": 0.2765250748502994,
+   "armoni": 0.9533324241638184
+  },
+  {
+   "a": "04 Otobüs Şarkısı",
+   "b": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "ezgi_uzaklik": 1.279375000000001,
+   "eslesen_pencere": 0.18799321483885242,
+   "armoni": 0.9672194123268127
+  },
+  {
+   "a": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "b": "14 Diş Fırçalama Şarkısı",
+   "ezgi_uzaklik": 1.2813936063936093,
+   "eslesen_pencere": 0.2826656879194631,
+   "armoni": 0.9684882164001465
+  },
+  {
+   "a": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "b": "11 Gezegenler Şarkısı",
+   "ezgi_uzaklik": 1.2827953296703292,
+   "eslesen_pencere": 0.21648961854176726,
+   "armoni": 0.9436618089675903
+  },
+  {
+   "a": "07 Parmak Ailesi Şarkısı",
+   "b": "15 Tren Şarkısı",
+   "ezgi_uzaklik": 1.2841666666666702,
+   "eslesen_pencere": 0.3524949212798375,
+   "armoni": 0.8745388984680176
+  },
+  {
+   "a": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "b": "13 İtfaiye Şarkısı",
+   "ezgi_uzaklik": 1.2953598484848519,
+   "eslesen_pencere": 0.1839851886137468,
+   "armoni": 0.9682132005691528
+  },
+  {
+   "a": "08 Banyo Şarkısı",
+   "b": "11 Gezegenler Şarkısı",
+   "ezgi_uzaklik": 1.3000000000000012,
+   "eslesen_pencere": 0.26364522417153996,
+   "armoni": 0.9377458095550537
+  },
+  {
+   "a": "08 Banyo Şarkısı",
+   "b": "15 Tren Şarkısı",
+   "ezgi_uzaklik": 1.304861111111112,
+   "eslesen_pencere": 0.2982619490999379,
+   "armoni": 0.9314278364181519
+  },
+  {
+   "a": "04 Otobüs Şarkısı",
+   "b": "13 İtfaiye Şarkısı",
+   "ezgi_uzaklik": 1.3238731060606048,
+   "eslesen_pencere": 0.1260262725779967,
+   "armoni": 0.9673799276351929
+  },
+  {
+   "a": "06 Renkler Şarkısı",
+   "b": "11 Gezegenler Şarkısı",
+   "ezgi_uzaklik": 1.3337499999999964,
+   "eslesen_pencere": 0.20602593440122044,
+   "armoni": 0.9204005002975464
+  },
+  {
+   "a": "08 Banyo Şarkısı",
+   "b": "09 Meyve ve Sebzeler Şarkısı",
+   "ezgi_uzaklik": 1.3352083333333344,
+   "eslesen_pencere": 0.16975308641975306,
+   "armoni": 0.956896185874939
+  },
+  {
+   "a": "07 Parmak Ailesi Şarkısı",
+   "b": "16 Günaydın Şarkısı",
+   "ezgi_uzaklik": 1.3383854166666662,
+   "eslesen_pencere": 0.1968562874251497,
+   "armoni": 0.8952637910842896
+  },
+  {
+   "a": "04 Otobüs Şarkısı",
+   "b": "08 Banyo Şarkısı",
+   "ezgi_uzaklik": 1.3394871794871823,
+   "eslesen_pencere": 0.20458553791887124,
+   "armoni": 0.9354376196861267
+  },
+  {
+   "a": "04 Otobüs Şarkısı",
+   "b": "14 Diş Fırçalama Şarkısı",
+   "ezgi_uzaklik": 1.3457451923076924,
+   "eslesen_pencere": 0.15201465201465203,
+   "armoni": 0.9639019966125488
+  },
+  {
+   "a": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "b": "09 Meyve ve Sebzeler Şarkısı",
+   "ezgi_uzaklik": 1.362857142857138,
+   "eslesen_pencere": 0.2120943079806649,
+   "armoni": 0.9279442429542542
+  },
+  {
+   "a": "07 Parmak Ailesi Şarkısı",
+   "b": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "ezgi_uzaklik": 1.3634943181818138,
+   "eslesen_pencere": 0.19779591214154973,
+   "armoni": 0.8907776474952698
+  },
+  {
+   "a": "02 Kedi Ailesi Şarkısı",
+   "b": "14 Diş Fırçalama Şarkısı",
+   "ezgi_uzaklik": 1.3639285714285747,
+   "eslesen_pencere": 0.10851589347079038,
+   "armoni": 0.8063061833381653
+  },
+  {
+   "a": "13 İtfaiye Şarkısı",
+   "b": "14 Diş Fırçalama Şarkısı",
+   "ezgi_uzaklik": 1.3651041666666686,
+   "eslesen_pencere": 0.2188397988505747,
+   "armoni": 0.9659118056297302
+  },
+  {
+   "a": "02 Kedi Ailesi Şarkısı",
+   "b": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "ezgi_uzaklik": 1.3718750000000033,
+   "eslesen_pencere": 0.13280979727392236,
+   "armoni": 0.8221712112426758
+  },
+  {
+   "a": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "b": "16 Günaydın Şarkısı",
+   "ezgi_uzaklik": 1.3732142857142846,
+   "eslesen_pencere": 0.08759545129923639,
+   "armoni": 0.9309390783309937
+  },
+  {
+   "a": "02 Kedi Ailesi Şarkısı",
+   "b": "04 Otobüs Şarkısı",
+   "ezgi_uzaklik": 1.4023437499999996,
+   "eslesen_pencere": 0.018551036592273706,
+   "armoni": 0.8178404569625854
+  },
+  {
+   "a": "06 Renkler Şarkısı",
+   "b": "15 Tren Şarkısı",
+   "ezgi_uzaklik": 1.4046874999999979,
+   "eslesen_pencere": 0.22164197230993443,
+   "armoni": 0.9155909419059753
+  },
+  {
+   "a": "06 Renkler Şarkısı",
+   "b": "09 Meyve ve Sebzeler Şarkısı",
+   "ezgi_uzaklik": 1.4125223214285734,
+   "eslesen_pencere": 0.21248246844319776,
+   "armoni": 0.8952741622924805
+  },
+  {
+   "a": "04 Otobüs Şarkısı",
+   "b": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "ezgi_uzaklik": 1.4146720467032994,
+   "eslesen_pencere": 0.017416070168363745,
+   "armoni": 0.9469351768493652
+  },
+  {
+   "a": "07 Parmak Ailesi Şarkısı",
+   "b": "09 Meyve ve Sebzeler Şarkısı",
+   "ezgi_uzaklik": 1.4168898809523789,
+   "eslesen_pencere": 0.26185239491691104,
+   "armoni": 0.9378203749656677
+  },
+  {
+   "a": "02 Kedi Ailesi Şarkısı",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 1.437500000000001,
+   "eslesen_pencere": 0.10341663518108707,
+   "armoni": 0.828203558921814
+  },
+  {
+   "a": "04 Otobüs Şarkısı",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 1.4558621066433588,
+   "eslesen_pencere": 0.1470858983947989,
+   "armoni": 0.9657613039016724
+  },
+  {
+   "a": "08 Banyo Şarkısı",
+   "b": "17 Orman Hayvanları Şarkısı",
+   "ezgi_uzaklik": 1.4619444444444427,
+   "eslesen_pencere": 0.1284275503573749,
+   "armoni": 0.9663621187210083
+  },
+  {
+   "a": "08 Banyo Şarkısı",
+   "b": "13 İtfaiye Şarkısı",
+   "ezgi_uzaklik": 1.479861111111113,
+   "eslesen_pencere": 0.0801404853128991,
+   "armoni": 0.9537822604179382
+  },
+  {
+   "a": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "b": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "ezgi_uzaklik": 1.4822115384615366,
+   "eslesen_pencere": 0.07360999938427437,
+   "armoni": 0.9423251152038574
+  },
+  {
+   "a": "02 Kedi Ailesi Şarkısı",
+   "b": "17 Orman Hayvanları Şarkısı",
+   "ezgi_uzaklik": 1.4857886904761906,
+   "eslesen_pencere": 0.03629951166576234,
+   "armoni": 0.7927162051200867
+  },
+  {
+   "a": "04 Otobüs Şarkısı",
+   "b": "07 Parmak Ailesi Şarkısı",
+   "ezgi_uzaklik": 1.4892318618881109,
+   "eslesen_pencere": 0.13848651348651347,
+   "armoni": 0.8929829597473145
+  },
+  {
+   "a": "06 Renkler Şarkısı",
+   "b": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "ezgi_uzaklik": 1.5062499999999976,
+   "eslesen_pencere": 0.06200758681062153,
+   "armoni": 0.9251378774642944
+  },
+  {
+   "a": "06 Renkler Şarkısı",
+   "b": "16 Günaydın Şarkısı",
+   "ezgi_uzaklik": 1.5073863636363605,
+   "eslesen_pencere": 0.13234400763690013,
+   "armoni": 0.9041155576705933
+  },
+  {
+   "a": "02 Kedi Ailesi Şarkısı",
+   "b": "13 İtfaiye Şarkısı",
+   "ezgi_uzaklik": 1.5086309523809598,
+   "eslesen_pencere": 0.008028202393648536,
+   "armoni": 0.8342406749725342
+  },
+  {
+   "a": "04 Otobüs Şarkısı",
+   "b": "06 Renkler Şarkısı",
+   "ezgi_uzaklik": 1.5137784090909077,
+   "eslesen_pencere": 0.04921165790731008,
+   "armoni": 0.916323721408844
+  },
+  {
+   "a": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "b": "13 İtfaiye Şarkısı",
+   "ezgi_uzaklik": 1.5217708333333357,
+   "eslesen_pencere": 0.071127280396499,
+   "armoni": 0.959199845790863
+  },
+  {
+   "a": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "b": "07 Parmak Ailesi Şarkısı",
+   "ezgi_uzaklik": 1.5287499999999965,
+   "eslesen_pencere": 0.05593202668890743,
+   "armoni": 0.901793897151947
+  },
+  {
+   "a": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "b": "17 Orman Hayvanları Şarkısı",
+   "ezgi_uzaklik": 1.5422275641025673,
+   "eslesen_pencere": 0.12873008208594883,
+   "armoni": 0.954636812210083
+  },
+  {
+   "a": "06 Renkler Şarkısı",
+   "b": "08 Banyo Şarkısı",
+   "ezgi_uzaklik": 1.5812500000000003,
+   "eslesen_pencere": 0.1156736446591519,
+   "armoni": 0.9103119373321533
+  },
+  {
+   "a": "06 Renkler Şarkısı",
+   "b": "13 İtfaiye Şarkısı",
+   "ezgi_uzaklik": 1.5867897727272755,
+   "eslesen_pencere": 0.05909545227386307,
+   "armoni": 0.9377286434173584
+  },
+  {
+   "a": "06 Renkler Şarkısı",
+   "b": "17 Orman Hayvanları Şarkısı",
+   "ezgi_uzaklik": 1.6016666666666661,
+   "eslesen_pencere": 0.06056445461479787,
+   "armoni": 0.9200469851493835
+  },
+  {
+   "a": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "b": "14 Diş Fırçalama Şarkısı",
+   "ezgi_uzaklik": 1.6063095238095222,
+   "eslesen_pencere": 0.026782301223241593,
+   "armoni": 0.947232723236084
+  },
+  {
+   "a": "07 Parmak Ailesi Şarkısı",
+   "b": "13 İtfaiye Şarkısı",
+   "ezgi_uzaklik": 1.6098586309523792,
+   "eslesen_pencere": 0.06563479623824452,
+   "armoni": 0.9197322130203247
+  },
+  {
+   "a": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 1.616741071428573,
+   "eslesen_pencere": 0.10478409145492099,
+   "armoni": 0.9400677680969238
+  },
+  {
+   "a": "02 Kedi Ailesi Şarkısı",
+   "b": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "ezgi_uzaklik": 1.6189583333333326,
+   "eslesen_pencere": 0.038967180554241934,
+   "armoni": 0.8377796411514282
+  },
+  {
+   "a": "08 Banyo Şarkısı",
+   "b": "14 Diş Fırçalama Şarkısı",
+   "ezgi_uzaklik": 1.635000000000003,
+   "eslesen_pencere": 0.10927854938271606,
+   "armoni": 0.934480607509613
+  },
+  {
+   "a": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "b": "06 Renkler Şarkısı",
+   "ezgi_uzaklik": 1.6458333333333317,
+   "eslesen_pencere": 0.03935646855471347,
+   "armoni": 0.932051420211792
+  },
+  {
+   "a": "07 Parmak Ailesi Şarkısı",
+   "b": "08 Banyo Şarkısı",
+   "ezgi_uzaklik": 1.6587500000000013,
+   "eslesen_pencere": 0.1701739618406285,
+   "armoni": 0.926976203918457
+  },
+  {
+   "a": "06 Renkler Şarkısı",
+   "b": "14 Diş Fırçalama Şarkısı",
+   "ezgi_uzaklik": 1.6883333333333386,
+   "eslesen_pencere": 0.02547554347826087,
+   "armoni": 0.9197354912757874
+  },
+  {
+   "a": "02 Kedi Ailesi Şarkısı",
+   "b": "07 Parmak Ailesi Şarkısı",
+   "ezgi_uzaklik": 1.6935606060606059,
+   "eslesen_pencere": 0.0,
+   "armoni": 0.7258895635604858
+  },
+  {
+   "a": "07 Parmak Ailesi Şarkısı",
+   "b": "14 Diş Fırçalama Şarkısı",
+   "ezgi_uzaklik": 1.720297619047613,
+   "eslesen_pencere": 0.06368371212121213,
+   "armoni": 0.8895964622497559
+  },
+  {
+   "a": "02 Kedi Ailesi Şarkısı",
+   "b": "06 Renkler Şarkısı",
+   "ezgi_uzaklik": 1.7281249999999995,
+   "eslesen_pencere": 0.03817421186314059,
+   "armoni": 0.8544198870658875
+  },
+  {
+   "a": "02 Kedi Ailesi Şarkısı",
+   "b": "08 Banyo Şarkısı",
+   "ezgi_uzaklik": 1.7281250000000004,
+   "eslesen_pencere": 0.0484281532391498,
+   "armoni": 0.8030110597610474
+  },
+  {
+   "a": "07 Parmak Ailesi Şarkısı",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 1.7339804292929266,
+   "eslesen_pencere": 0.02183484055211804,
+   "armoni": 0.8757044076919556
+  },
+  {
+   "a": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "b": "08 Banyo Şarkısı",
+   "ezgi_uzaklik": 1.734062499999999,
+   "eslesen_pencere": 0.13954015177256768,
+   "armoni": 0.9421837329864502
+  },
+  {
+   "a": "07 Parmak Ailesi Şarkısı",
+   "b": "17 Orman Hayvanları Şarkısı",
+   "ezgi_uzaklik": 1.743802083333334,
+   "eslesen_pencere": 0.1125,
+   "armoni": 0.9414542317390442
+  },
+  {
+   "a": "06 Renkler Şarkısı",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 1.7977272727272742,
+   "eslesen_pencere": 0.048524167235753854,
+   "armoni": 0.9281328916549683
+  },
+  {
+   "a": "08 Banyo Şarkısı",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 1.8033333333333355,
+   "eslesen_pencere": 0.05442440695494796,
+   "armoni": 0.9249365925788879
+  },
+  {
+   "a": "06 Renkler Şarkısı",
+   "b": "07 Parmak Ailesi Şarkısı",
+   "ezgi_uzaklik": 1.8036979166666685,
+   "eslesen_pencere": 0.14418642951251648,
+   "armoni": 0.866249680519104
+  },
+  {
+   "a": "03 Ali Baba'nın Çiftliği",
+   "b": "08 Banyo Şarkısı",
+   "ezgi_uzaklik": 1.989772727272733,
+   "eslesen_pencere": 0.030310770540655597,
+   "armoni": 0.8964685201644897
+  },
+  {
+   "a": "03 Ali Baba'nın Çiftliği",
+   "b": "16 Günaydın Şarkısı",
+   "ezgi_uzaklik": 2.0083333333333364,
+   "eslesen_pencere": 0.10716498038405947,
+   "armoni": 0.8765666484832764
+  },
+  {
+   "a": "01 El Yıkama Şarkısı",
+   "b": "03 Ali Baba'nın Çiftliği",
+   "ezgi_uzaklik": 2.027524038461538,
+   "eslesen_pencere": 0.017885562713148923,
+   "armoni": 0.8711538314819336
+  },
+  {
+   "a": "03 Ali Baba'nın Çiftliği",
+   "b": "11 Gezegenler Şarkısı",
+   "ezgi_uzaklik": 2.113333333333336,
+   "eslesen_pencere": 0.05272232304900182,
+   "armoni": 0.8857871294021606
+  },
+  {
+   "a": "03 Ali Baba'nın Çiftliği",
+   "b": "04 Otobüs Şarkısı",
+   "ezgi_uzaklik": 2.17301682692308,
+   "eslesen_pencere": 0.0,
+   "armoni": 0.8686015605926514
+  },
+  {
+   "a": "03 Ali Baba'nın Çiftliği",
+   "b": "07 Parmak Ailesi Şarkısı",
+   "ezgi_uzaklik": 2.1962500000000054,
+   "eslesen_pencere": 0.026371473354231977,
+   "armoni": 0.8442290425300598
+  },
+  {
+   "a": "03 Ali Baba'nın Çiftliği",
+   "b": "09 Meyve ve Sebzeler Şarkısı",
+   "ezgi_uzaklik": 2.213661858974361,
+   "eslesen_pencere": 0.03413051538746756,
+   "armoni": 0.8893725872039795
+  },
+  {
+   "a": "03 Ali Baba'nın Çiftliği",
+   "b": "15 Tren Şarkısı",
+   "ezgi_uzaklik": 2.2337500000000023,
+   "eslesen_pencere": 0.012483143902908882,
+   "armoni": 0.8763121962547302
+  },
+  {
+   "a": "03 Ali Baba'nın Çiftliği",
+   "b": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "ezgi_uzaklik": 2.251923076923078,
+   "eslesen_pencere": 0.04436473038648461,
+   "armoni": 0.8675798177719116
+  },
+  {
+   "a": "03 Ali Baba'nın Çiftliği",
+   "b": "17 Orman Hayvanları Şarkısı",
+   "ezgi_uzaklik": 2.3147275641025633,
+   "eslesen_pencere": 0.012976406533575317,
+   "armoni": 0.8963800668716431
+  },
+  {
+   "a": "02 Kedi Ailesi Şarkısı",
+   "b": "03 Ali Baba'nın Çiftliği",
+   "ezgi_uzaklik": 2.3703125000000034,
+   "eslesen_pencere": 0.015499466761464627,
+   "armoni": 0.8427257537841797
+  },
+  {
+   "a": "03 Ali Baba'nın Çiftliği",
+   "b": "18 Oyuncakları Toplama Şarkısı",
+   "ezgi_uzaklik": 2.3840144230769287,
+   "eslesen_pencere": 0.04092796533670338,
+   "armoni": 0.8625961542129517
+  },
+  {
+   "a": "03 Ali Baba'nın Çiftliği",
+   "b": "13 İtfaiye Şarkısı",
+   "ezgi_uzaklik": 2.42033216783217,
+   "eslesen_pencere": 0.01954022988505747,
+   "armoni": 0.9010630249977112
+  },
+  {
+   "a": "03 Ali Baba'nın Çiftliği",
+   "b": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "ezgi_uzaklik": 2.442187500000001,
+   "eslesen_pencere": 0.0,
+   "armoni": 0.9195539951324463
+  },
+  {
+   "a": "03 Ali Baba'nın Çiftliği",
+   "b": "06 Renkler Şarkısı",
+   "ezgi_uzaklik": 2.4445804195804266,
+   "eslesen_pencere": 0.0,
+   "armoni": 0.8959929943084717
+  },
+  {
+   "a": "03 Ali Baba'nın Çiftliği",
+   "b": "14 Diş Fırçalama Şarkısı",
+   "ezgi_uzaklik": 2.556534090909096,
+   "eslesen_pencere": 0.02934626436781609,
+   "armoni": 0.8724614381790161
+  }
+ ],
+ "sarkilar": [
+  {
+   "ad": "01 El Yıkama Şarkısı",
+   "tempo": 117.45383522727273,
+   "ton": "Re majör",
+   "perde_hz": 372.1377785978373
+  },
+  {
+   "ad": "02 Kedi Ailesi Şarkısı",
+   "tempo": 79.50721153846153,
+   "ton": "Do majör",
+   "perde_hz": 333.4576446322876
+  },
+  {
+   "ad": "03 Ali Baba'nın Çiftliği",
+   "tempo": 105.46875,
+   "ton": "Sol majör",
+   "perde_hz": 391.99543598174927
+  },
+  {
+   "ad": "04 Otobüs Şarkısı",
+   "tempo": 129.19921875,
+   "ton": "Re majör",
+   "perde_hz": 394.26624244125907
+  },
+  {
+   "ad": "05 Beş Küçük Maymun Yatakta Zıplıyor",
+   "tempo": 109.95678191489361,
+   "ton": "Do majör",
+   "perde_hz": 347.2168248290023
+  },
+  {
+   "ad": "06 Renkler Şarkısı",
+   "tempo": 109.95678191489361,
+   "ton": "Do majör",
+   "perde_hz": 290.29174037003673
+  },
+  {
+   "ad": "07 Parmak Ailesi Şarkısı",
+   "tempo": 112.34714673913044,
+   "ton": "Mi minör",
+   "perde_hz": 293.6647679174076
+  },
+  {
+   "ad": "08 Banyo Şarkısı",
+   "tempo": 129.19921875,
+   "ton": "Sol majör",
+   "perde_hz": 420.1303057205833
+  },
+  {
+   "ad": "09 Meyve ve Sebzeler Şarkısı",
+   "tempo": 129.19921875,
+   "ton": "Sol majör",
+   "perde_hz": 394.26624244125907
+  },
+  {
+   "ad": "10 1'den 10'a Kadar Sayılar Şarkısı",
+   "tempo": 129.19921875,
+   "ton": "Do majör",
+   "perde_hz": 351.251289996926
+  },
+  {
+   "ad": "11 Gezegenler Şarkısı",
+   "tempo": 129.19921875,
+   "ton": "Do majör",
+   "perde_hz": 329.62755691286986
+  },
+  {
+   "ad": "13 İtfaiye Şarkısı",
+   "tempo": 129.19921875,
+   "ton": "Re majör",
+   "perde_hz": 367.86341164694414
+  },
+  {
+   "ad": "14 Diş Fırçalama Şarkısı",
+   "tempo": 129.19921875,
+   "ton": "Do majör",
+   "perde_hz": 391.99543598174927
+  },
+  {
+   "ad": "15 Tren Şarkısı",
+   "tempo": 129.19921875,
+   "ton": "Do majör",
+   "perde_hz": 401.1578949656154
+  },
+  {
+   "ad": "16 Günaydın Şarkısı",
+   "tempo": 129.19921875,
+   "ton": "Mi majör",
+   "perde_hz": 432.4410633599105
+  },
+  {
+   "ad": "17 Orman Hayvanları Şarkısı",
+   "tempo": 129.19921875,
+   "ton": "Sol majör",
+   "perde_hz": 331.5370699244067
+  },
+  {
+   "ad": "18 Oyuncakları Toplama Şarkısı",
+   "tempo": 129.19921875,
+   "ton": "Re majör",
+   "perde_hz": 452.89298412313644
+  }
+ ]
+}
