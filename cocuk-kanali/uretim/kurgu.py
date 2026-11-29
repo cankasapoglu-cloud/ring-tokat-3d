@@ -31,6 +31,13 @@ for a in sorted(S.get("aralar", []), key=lambda a: -a["satir"]):
     for n, ad in reversed(list(enumerate(a["sahneler"]))):
         satirlar.insert(i0 + 1, {"metin": "", "bas": t0 + n * adim, "bit": t0 + n * adim, "sahne": ad, "yazi": None, "efekt": None, "soz": [], "ara": True})
 kes = [max(0.0, s["bas"] - (0 if s.get("ara") else 0.25)) for s in satirlar] + [SON]
+if S.get("vurus_hizala"):                                  # sahne geçişleri şarkının vuruşuna: satır başından önceki en yakın vuruş (en çok 0,6 sn önce)
+    import librosa, numpy as np
+    _y, _sr = librosa.load(SES, sr=22050); _, _v = librosa.beat.beat_track(y=_y, sr=_sr, units="time")
+    for k, s_ in enumerate(satirlar):
+        aday = [b for b in _v if s_["bas"] - 0.6 <= b <= s_["bas"] - 0.02]
+        if aday and k > 0: kes[k] = float(aday[-1])
+    for k in range(1, len(kes) - 1): kes[k] = max(kes[k], kes[k - 1] + 0.5)
 
 # ---- sahne ve yazı listesi -------------------------------------------------------------------------------------------
 BAS = [0, 1.5, 0.6, 1.0]; EFEKT = ["duz", "yaklas", "uzaklas", "yaklas"]; kullanim = {}
@@ -52,7 +59,12 @@ for k, s in enumerate(satirlar):
 if S.get("soz_yazisi"):                                  # her şarkı satırı ekranda (yazi/satir_<sıra>.png), satır başında belirir
     for k, s_ in enumerate(satirlar):
         if s_.get("ara") or isinstance(s_["yazi"], list): continue      # sözcük sözcük yazı (ör. geri sayım rakamları) olan satıra satır yazısı konmaz
-        yazi.append((f"satir_{s_['sira']}", s_["bas"] - 0.12, min(kes[k + 1] - 0.05, s_["bit"] + 0.8), None))
+        bitis = min(kes[k + 1] - 0.05, s_["bit"] + 0.8)
+        if S.get("soz_yazisi") == "kelime":         # karaoke: yazi/k_<sıra>_<n>.png = ilk n sözcük vurgulu; her sözcük söylenirken yanar
+            an = [s_["bas"] - 0.12] + [t - 0.03 for t in s_["soz"]] + [bitis]
+            for n in range(len(s_["soz"]) + 1):
+                if an[n + 1] > an[n]: yazi.append((f"k_{s_['sira']}_{n}", an[n], an[n + 1], "sabit"))
+        else: yazi.append((f"satir_{s_['sira']}", s_["bas"] - 0.12, bitis, None))
 son_yazi = "kapanis" if os.path.exists(os.path.join(D, "yazi", "kapanis.png")) else "baslik"
 yazi.append((son_yazi, max([s_["bit"] for s_ in satirlar if not s_.get("ara")][-1] + 0.3, SON - 3.4), SON, None))
 
@@ -79,11 +91,13 @@ for k, (ad, t0, t1, konum) in enumerate(yazi):
     if ad not in kirpik:                                # yazı resmini dolu kısmına kırp (kaplama hızlı olsun)
         im = Image.open(os.path.join(D, "yazi", ad + ".png")); kutu = im.getbbox(); yol = os.path.join(GEC, ad + ".png"); im.crop(kutu).save(yol); kirpik[ad] = (yol, kutu[0], kutu[1])
     yol, sol, ust = kirpik[ad]
+    sabit = konum == "sabit"; konum = None if sabit else konum
     x, y = (konum[0] - 960 + sol, konum[1] - 190 + ust) if konum else (sol, (S.get("baslik_y", -40) if ad == "baslik" else 700) + ust)
-    gir, cik = (0.12, 0.12) if konum else (0.25, 0.25)
-    girdi += ["-loop", "1", "-t", f"{SON}", "-i", yol]
-    filtre.append(f"[{n + k}:v]format=rgba,fade=in:st={t0:.2f}:d={gir}:alpha=1,fade=out:st={t1 - cik:.2f}:d={cik}:alpha=1[y{k}]")
-    filtre.append(f"[{son}][y{k}]overlay={x}:{y}:enable='between(t,{t0:.2f},{t1:.2f})'[o{k}]"); son = f"o{k}"
+    gir, cik = (0.0, 0.0) if sabit else ((0.12, 0.12) if konum else (0.25, 0.25))
+    t0 = max(0.0, t0); sure = max(0.05, t1 - t0)              # yazı girdisi yalnız ekranda kaldığı süre kadar (çok yazılı kurguda hız)
+    girdi += ["-loop", "1", "-framerate", str(FPS), "-t", f"{sure:.3f}", "-i", yol]
+    filtre.append(f"[{n + k}:v]format=rgba" + (f",fade=in:st=0:d={gir}:alpha=1,fade=out:st={max(0, sure - cik):.3f}:d={cik}:alpha=1" if gir else "") + f",setpts=PTS-STARTPTS+{t0:.3f}/TB[y{k}]")
+    filtre.append(f"[{son}][y{k}]overlay={x}:{y}:eof_action=pass:enable='between(t,{t0:.3f},{t1:.3f})'[o{k}]"); son = f"o{k}"
 filtre.append(f"[{son}]fade=in:st=0:d=0.4,fade=out:st={SON - 1.0:.2f}:d=1.0[v]")
 # ---- ses: -14 LUFS dolayına getir -------------------------------------------------------------------------------------
 olc = subprocess.run(["ffmpeg", "-v", "info", "-i", SES, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr

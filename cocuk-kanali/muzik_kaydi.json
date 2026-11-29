@@ -238,6 +238,34 @@
    "imza_calgi": "bouncy ukulele and claps, playful toy piano",
    "kanca": null,
    "motor": "ElevenLabs Music"
+  },
+  {
+   "sira": 19,
+   "ad": "Jingle Bells (New Tune) [İngilizce]",
+   "klasor": "jingle-bells/en/video",
+   "tur": "coşkulu pop (d1 ElevenLabs denemesi)",
+   "tempo": 141,
+   "tempo_kaynak": "d1 129 BPM ölçüldü, ×1,09 hızlandırıldı",
+   "ton": "Re majör civarı (+1 yarım ses)",
+   "solist": "kadın",
+   "solist_kaynak": "d1 stil satırı",
+   "imza_calgi": "ukulele, alkış, kızak çanı",
+   "kanca": "tekrar eden nakarat",
+   "motor": "ElevenLabs Music"
+  },
+  {
+   "sira": 20,
+   "ad": "Hop Hop Yeni Yıl!",
+   "klasor": "hop-hop-yeni-yil/C",
+   "tur": "swing",
+   "tempo": 150,
+   "tempo_kaynak": "muzik kimliği",
+   "ton": "majör",
+   "solist": "erkek+çocuk korosu",
+   "solist_kaynak": "muzik kimliği",
+   "imza_calgi": "walking bass, saxophone, trumpet and finger snaps",
+   "kanca": "hareket komutları (hop, çırp, dön) + geri sayım",
+   "motor": "ElevenLabs Music"
   }
  ]
 }

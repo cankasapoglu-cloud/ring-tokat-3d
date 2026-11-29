@@ -23,8 +23,10 @@ Yayındaki şarkılar 29.11.2026'da geriye dönük dolduruldu. Tempo ve ton öl�
 | 16 | Günaydın Şarkısı | coşkulu pop (sabit stil) | 129 | Mi majör | kadın | bright morning glockenspiel, sunny whistling melody |
 | 17 | Orman Hayvanları Şarkısı | coşkulu pop (sabit stil) | 129 | Sol majör | kadın | playful woodblock and marimba, cheerful flute melody |
 | 18 | Oyuncakları Toplama Şarkısı | coşkulu pop (sabit stil) | 129 | Re majör | kadın | bouncy ukulele and claps, playful toy piano |
+| 19 | Jingle Bells (New Tune) [İngilizce] | coşkulu pop (d1 ElevenLabs denemesi) | 141 | Re majör civarı | kadın | ukulele, alkış, kızak çanı |
+| 20 | Hop Hop Yeni Yıl! | swing | 150 | majör | erkek + çocuk korosu | walking bass, saksofon, trompet, parmak şaklatma |
 
 Gözlem: 17 şarkının 11'i ölçümde aynı tempoda (129 BPM), hepsi kadın solistli ve aynı "coşkulu pop" stilinde. Son 5 şarkı 129 BPM olduğu için
 bir sonraki şarkı 114-144 BPM aralığının dışında olmalı ve sabit stili kullanmamalı.
 
-Yılbaşı şarkıları (Jingle Bells, We Wish You) Suno'da ve geleneksel ezgiyle üretilecek; yayınlanınca buraya eklenir.
+Jingle Bells ve We Wish You a Merry Christmas bilinen ezgiyle üretilemedi (bkz. jingle-bells/DURUM.md); yerine 19 (yeni ezgili İngilizce Jingle Bells) ve 20 (özgün Hop Hop Yeni Yıl!) geldi.

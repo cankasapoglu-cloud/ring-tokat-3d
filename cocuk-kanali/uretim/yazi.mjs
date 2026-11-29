@@ -42,14 +42,17 @@ const ciz = (harfler, boy, dx = 0, enCok = 1760) => s.evaluate(([harfler, boy, d
   });
   return c.toDataURL('image/png').split(',')[1];
 }, [harfler, boy, dx, enCok]);
-const harfle = (metin, renk) => { let n = 0; return [...metin].map(h => h === ' ' ? [' '] : [h, ...(renk === 'renkli' ? PALET[n++ % 5] : RENK[renk])]); };
+// renk "karaoke:N" -> ilk N sözcük altın (söylenmiş), kalanı beyaz; ofset = bu satırdan önceki sözcük sayısı (iki satıra bölünmüş metin için)
+const harfle = (metin, renk, ofset = 0) => {
+  if (renk.startsWith('karaoke:')) { const N = +renk.split(':')[1]; let w = ofset; return [...metin].map(h => { if (h === ' ') { w++; return [' ']; } return [h, ...(w < N ? RENK.altin : RENK.beyaz)]; }); }
+  let n = 0; return [...metin].map(h => h === ' ' ? [' '] : [h, ...(renk === 'renkli' ? PALET[n++ % 5] : RENK[renk])]); };
 // İki satır: metinde " / " varsa ya da 28 harften uzunsa ortadaki boşluktan bölünür, iki satır üst üste çizilir (okunaklı kalsın)
 const iki = async (metin, renk, boy) => {
   let [a, b] = metin.includes(' / ') ? metin.split(' / ') : [metin, ''];
   if (!b && metin.length > 28) { const o = metin.length / 2; let k = -1; for (let i = 0; i < metin.length; i++) if (metin[i] === ' ' && (k < 0 || Math.abs(i - o) < Math.abs(k - o))) k = i; a = metin.slice(0, k); b = metin.slice(k + 1); }
   if (!b) return await ciz(harfle(a, renk), boy || 150, 0);
   const { createCanvas } = { createCanvas: null };
-  const ust = await ciz(harfle(a, renk), boy || 110, 0, 1800); const alt = await ciz(harfle(b, renk), boy || 110, 0, 1800);
+  const ust = await ciz(harfle(a, renk), boy || 110, 0, 1800); const alt = await ciz(harfle(b, renk, a.split(' ').length), boy || 110, 0, 1800);
   return await s.evaluate(async ([u, l]) => {
     const yukle = src => new Promise(r => { const im = new Image(); im.onload = () => r(im); im.src = 'data:image/png;base64,' + src; });
     const [iu, il] = await Promise.all([yukle(u), yukle(l)]); const c = document.createElement('canvas'); c.width = 1920; c.height = 400; const g = c.getContext('2d');
@@ -57,6 +60,6 @@ const iki = async (metin, renk, boy) => {
   }, [ust, alt]);
 };
 for (const [ad, [metin, renk, dx, boy]] of Object.entries(R))
-  fs.writeFileSync(path.join(D, 'yazi', ad + '.png'), Buffer.from(ad.startsWith('satir_') || ad === 'kapanis' ? await iki(metin, renk, boy) : await ciz(harfle(metin, renk), boy || 150, dx || 0), 'base64'));
+  fs.writeFileSync(path.join(D, 'yazi', ad + '.png'), Buffer.from(ad.startsWith('satir_') || ad.startsWith('k_') || ad === 'kapanis' ? await iki(metin, renk, boy) : await ciz(harfle(metin, renk), boy || 150, dx || 0), 'base64'));
 fs.writeFileSync(path.join(D, 'yazi', 'baslik.png'), Buffer.from(await ciz(harfle(AYAR.baslik_yazi, 'renkli'), 170), 'base64'));
 await tarayici.close(); console.log(fs.readdirSync(path.join(D, 'yazi')).join(' '));

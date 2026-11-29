@@ -15,3 +15,13 @@ Her kimlikte `"dogal": true` (canlı kayıt satırı; robotik/autotune/aşırı 
 - "Hop hop hop" / "Çırp çırp çırp" vuruşa oturuyor mu: ölçülmedi, kulakla dinlenmeli.
 - Kredi: 13.068 (7 şarkı + Scribe) / 25.000 sınır. Oturum toplamı: 22.585 (483.024 → 460.439).
 - Şarkı seçilince `muzik_kaydi.json` / `MUZIK_KAYDI.md` kaydına eklenecek; sonra kare ve klip üretimi.
+
+## Seçilen: C (swing) — video hazır (29.11.2026)
+- Yükleme paketi 20: `buyume/yukleme-paketi/20-hop-hop-yeni-yil.mp4` (2:38, 90 MB; kurgu çıktısı 151 MB, crf 24 ile sıkıştırıldı), `-kapak.jpg`, `.txt`, `paket.json`.
+- Ses: C/deneme_3 aynen; konuşmalı giriş yoktu; çalgı girişi bir vuruş başından kesildi → ilk söz 2,77 sn. Sonda 2,5 sn kapanış kartı payı.
+- Söz denetimi (soz_denetle.py): 1. kıtada "Lapa lapa" Scribe'da duyulmadı; geri sayım rakamla döküldü (10…1 sırası doğru, "7" iki kez söylenmiş olabilir); final tam. Sözler değiştirilmedi.
+- Kurgu: nakaratta "hop hop hop" → Pıtır zıplıyor, "çırp çırp çırp" → el çırpıyor, "sağa dön, sola dön" → dönüyor; sahne geçişleri şarkının vuruşuna hizalı;
+  ekranda Türkçe sözler kelime kelime yanıyor (karaoke: söylenen sözcük altın, kalanı beyaz); geri sayımda büyük altın sayılar; kapanış "Mutlu Yıllar! DuDeK Stüdyo".
+- Kalite denetimi: 15 kare + 15 klip denetlendi (1 kare mum feneri nedeniyle yeniden üretildi); Noel Baba/geyik/dinî öğe yok; havai fişek yalnız camın ardında.
+  Bilinen küçük kusur: finalde konfeti sahnesi 2,8 sn uzatılıyor (yavaş yakınlaşma sürüyor).
+- MUZIK_KAYDI.md'ye eklendi: 20, swing, 150 BPM, erkek solist + çocuk korosu.
