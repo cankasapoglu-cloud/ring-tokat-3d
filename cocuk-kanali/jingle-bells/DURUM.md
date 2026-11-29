@@ -19,3 +19,21 @@
   TR adsız %48, EN adlı %56 isabet; sözcük zamanı kaymaları yüzünden ikisi de kesin değil. `uretim/ezgi_ara.py` (zamansız arama)
   tekrar eden notaları birleştirdiği için ayırt edici çıkmadı. Karar için kulakla dinlenmeli.
 - Toplam harcanan: 1.958 kredi (483.024 → 481.066).
+
+## Ek teşhis (ana oturumun kararıyla, 29.11.2026)
+| Deneme | Sonuç |
+|---|---|
+| D: "Çan çan çan" yerine "Din dan don", stilde şarkı adı | REDDEDİLDİ |
+| E: stilde ezgi tarifi "the traditional 1857 sleigh-ride melody known as Jingle Bells, public domain" | REDDEDİLDİ |
+| F: adsız tarif "traditional 1857 American sleigh-ride melody by James Lord Pierpont" | REDDEDİLDİ |
+| G: composition plan yerine düz istem (`/v1/music`, prompt içinde ad + Türkçe sözler) | kabul edildi → `teshis/G_duz_istem/t1.mp3` |
+- G: sözler Scribe dökümünde birebir doğru. Ezgi ölçümü (ayrılmış vokal, Scribe zamanları) %43; nakaratta "çan çan çan" hecelerinde
+  bilinen ezginin tek perdeli tekrarı yerine 0 / −4 gidip gelmesi ölçüldü → büyük olasılıkla bilinen ezgi DEĞİL. Kulakla dinlenmeli.
+- Sonuç: bilinen ezgiye her türlü gönderme (ad, besteci, tarif) + Türkçe sözler composition plan'da reddediliyor. Kabul edilen iki Türkçe şarkı (C, G)
+  ölçümde bilinen ezgiyi tutturmuş görünmüyor.
+
+## İngilizce yeniden denemeler
+- d1'in birebir aynı planı tohum 11, tohum 23 ve tohumsuz olarak 3 kez gönderildi: üçü de REDDEDİLDİ (copyrighted_material_detected).
+- Düz istem (`/v1/music`) ile 2 deneme: ikisi de REDDEDİLDİ (bad_prompt / copyrighted_material_detected).
+- Süzgeç ilk kabul ettiği isteği artık geri çeviriyor. Elde tek İngilizce kayıt var: `cocuk-kanali/jingle-bells/ezgi-deneme/d1.mp3`.
+- Toplam harcanan (bütün oturum): 2.936 kredi (483.024 → 480.088). Retler kredi harcamadı.
