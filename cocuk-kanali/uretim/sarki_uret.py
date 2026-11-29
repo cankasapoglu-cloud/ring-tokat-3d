@@ -16,6 +16,8 @@ STILLER = {
     "en": (["upbeat Turkish children's song", "fast, 130 BPM", "energetic joyful female lead vocal, native Turkish singer", "clear natural Turkish pronunciation",
             "ukulele, hand claps, tambourine, bouncy bass, live drums", "glockenspiel", "kids choir on the chorus", "sing-along, danceable, bouncy",
             "great production quality"], ["lullaby", "slow", "ballad", "foreign accent"]),
+    "vokal": (["Turkish children's song vocal", "cheerful bright young female voice, native Turkish singer", "clear natural Turkish pronunciation", "a cappella, voice only"],
+              ["instruments", "drums", "piano", "guitar", "bass", "reverb", "choir", "lullaby", "foreign accent"]),
     "ing": (["upbeat English children's song", "130 BPM", "joyful warm female lead vocal, native English singer", "clear natural English pronunciation",
              "ukulele, hand claps, sleigh bells, bouncy bass, live drums", "glockenspiel", "kids choir on the chorus", "sing-along, danceable, bouncy",
              "great production quality"], ["lullaby", "slow", "ballad", "foreign accent"]),

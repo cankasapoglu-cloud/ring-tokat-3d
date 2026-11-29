@@ -1,0 +1,13 @@
+{
+ "baslik": "Çan Çan Çan nakarat, çalgısız vokal",
+ "model": "music_v2_5",
+ "giris_ms": 3000,
+ "bitis_ms": 3000,
+ "ek_stil": ["a cappella, solo voice only, no instruments, no percussion, no backing track", "steady even tempo, 124 BPM", "every syllable sung clearly and separately"],
+ "bolumler": [
+  {"ad": "Nakarat", "etiket": "Chorus", "sure_ms": 31000, "satirlar": [
+   "Çan çan çan, çan çan çan, çalsın her yerde", "Kar yağıyor lapa lapa, kızakla gidelim, hey!",
+   "Çan çan çan, çan çan çan, çalsın her yerde", "Yeni yıla hep beraber neşeyle girelim"],
+   "stiller_tr": ["a cappella solo voice, no instruments", "cheerful bright young female voice", "clear Turkish syllables"]}
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "model_id": "music_v2_5",
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]",
+    "duration_ms": 3000,
+    "positive_styles": [
+     "Turkish children's song vocal",
+     "cheerful bright young female voice, native Turkish singer",
+     "clear natural Turkish pronunciation",
+     "a cappella, voice only",
+     "a cappella, solo voice only, no instruments, no percussion, no backing track",
+     "steady even tempo, 124 BPM",
+     "every syllable sung clearly and separately"
+    ],
+    "negative_styles": [
+     "instruments",
+     "drums",
+     "piano",
+     "guitar",
+     "bass",
+     "reverb",
+     "choir",
+     "lullaby",
+     "foreign accent"
+    ]
+   },
+   {
+    "text": "[Chorus]\nÇan çan çan, çan çan çan, çalsın her yerde\nKar yağıyor lapa lapa, kızakla gidelim, hey!\nÇan çan çan, çan çan çan, çalsın her yerde\nYeni yıla hep beraber neşeyle girelim",
+    "duration_ms": 31000,
+    "positive_styles": [
+     "Turkish children's song vocal",
+     "cheerful bright young female voice, native Turkish singer",
+     "clear natural Turkish pronunciation",
+     "a cappella, voice only"
+    ],
+    "negative_styles": [
+     "instruments",
+     "drums",
+     "piano",
+     "guitar",
+     "bass",
+     "reverb",
+     "choir",
+     "lullaby",
+     "foreign accent"
+    ]
+   },
+   {
+    "text": "[Instrumental Outro]",
+    "duration_ms": 3000,
+    "positive_styles": [
+     "short happy ending, final hit"
+    ],
+    "negative_styles": [
+     "instruments",
+     "drums",
+     "piano",
+     "guitar",
+     "bass",
+     "reverb",
+     "choir",
+     "lullaby",
+     "foreign accent"
+    ]
+   }
+  ]
+ },
+ "with_timestamps": true,
+ "seed": 7
+}
