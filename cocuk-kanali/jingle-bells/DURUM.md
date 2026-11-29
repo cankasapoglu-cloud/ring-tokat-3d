@@ -81,3 +81,13 @@
 - Sözler değiştirilmedi (hece sayıları zaten tutuyor; nota bölme/birleştirme gerekmedi).
 - Dosya: `cocuk-kanali/jingle-bells/d1-turkce/nakarat_tr_30sn_v3_klon.mp3`
 - Bu adımda: 436 kredi. Oturum toplamı: 4.571 kredi (483.024 → 478.453).
+
+## İngilizce "canlı" sürüm (geri bildirim: "daha canlı olsun", 29.11.2026; kredi harcanmadı)
+- `cocuk-kanali/jingle-bells/en/jingle-bells-en-tam_canli.mp3`   (1 dk 38 sn, perde özgünle aynı)
+- `cocuk-kanali/jingle-bells/en/jingle-bells-en-tam_canli_b.mp3` (aynısı, +1 yarım ses)
+- Betik: `uretim/canli_karisim.py`. Ayrılmış kanallardan kurgu: giriş+kıta (1 ölçü öncesinden), nakarat×2, çalgı arası (8 ölçü), nakarat×2, bitiş.
+- Tempo ×1,09 (rubberband, formant korumalı, perde değişmez; ölçülen 129 → ~141-144 BPM). İlk söz 1,66. saniyede (önce 7,8).
+- Ritim katmanı (hepsi betikte sentez, dış örnek/lisans yok): el çırpma 2. ve 4. vuruşta; kızak çanı sekizlik (vuruşlarda vurgulu);
+  çocuk "hey!" sesi = d1'in kendi "hey!" hecesinin +5/+8/+12 yarım ses kopyaları; nakarat girişinden bir vuruş önce ve d1'in "hey!"lerinin üstünde.
+- Karışım: vokal +1,5 dB önde; 9 kHz rafta +3 dB, 3,2 kHz'te +1,5 dB; sıkıştırma 2,5:1 (-18 dB); -14,2 LUFS.
+- d1'den gelen kıta 7-8. satır söz kusuru bu sürümde de var.
