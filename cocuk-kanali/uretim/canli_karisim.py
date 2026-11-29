@@ -3,7 +3,8 @@
 sonra perde değişmeden %9 hızlandırma (rubberband). Kredi harcamaz.
 Katmanların hepsi bu betikte sentezlenir (dış örnek yok): el çırpma (süzgeçli gürültü patlamaları), kızak çanı (yüksek kısmi sesler + gürültü),
 çocuk "hey!" sesi (d1'in kendi "hey!" hecesinin +5/+8/+12 yarım ses kopyaları, küçük zaman kaymalarıyla).
-Kullanım: AYRIM=<ayrılmış kanallar klasörü> python3 canli_karisim.py <çıktı.mp3> [tempo=1.09] [yarım ses=0]"""
+Kullanım: AYRIM=<ayrılmış kanallar klasörü> [SUSTUR="29.65-37.35"] python3 canli_karisim.py <çıktı.mp3> [tempo=1.09] [yarım ses=0]
+Yan çıktı: <çıktı>.json = sözcük zamanları (kurgu.py biçimi, çıktının zaman çizelgesinde)."""
 import json, os, re, subprocess, sys, numpy as np, soundfile as sf, librosa
 from scipy.signal import butter, sosfilt
 K = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + "/jingle-bells"; AY = os.environ["AYRIM"]; FS = 48000
@@ -11,16 +12,24 @@ CIK = sys.argv[1]; TEMPO = float(sys.argv[2]) if len(sys.argv) > 2 else 1.09; YS
 def oku(p):
     y, _ = librosa.load(p, sr=FS, mono=False); y = np.atleast_2d(y).T; return np.repeat(y, 2, 1) if y.shape[1] == 1 else y
 ins = oku(AY + "/d1_(Instrumental)_UVR-MDX-NET-Voc_FT.wav"); vok = oku(AY + "/d1_(Vocals)_UVR-MDX-NET-Voc_FT.wav"); n = min(len(ins), len(vok)); ins, vok = ins[:n], vok[:n]
+SUS = [tuple(map(float, a.split("-"))) for a in os.environ.get("SUSTUR", "").split(",") if a]   # kaynak saniye aralıkları: vokal susturulur (ör. yanlış söz)
+for a, b in SUS:
+    i, j = int(a * FS), int(b * FS); k = int(0.08 * FS); vok[i:j] = 0; vok[i - k:i] *= np.linspace(1, 0, k)[:, None]
 B = json.load(open(K + "/ezgi-deneme/d1_vurus.json"))["vurus"]; c = lambda i: B[i] - 0.05; SON = n / FS
 # (başlangıç vuruşu, bitiş vuruşu, vokal var mı); None = dosya sonu
 PARCA = [(12, 80, 1), (80, 112, 1), (80, 112, 1), (16, 48, 0), (80, 112, 1), (80, 112, 1), (136, None, 0)]
-XF = int(0.03 * FS); I_, V_, vurus, t = [], [], [], 0.0; nakarat_bas = []
+XF = int(0.03 * FS); I_, V_, vurus, t = [], [], [], 0.0; nakarat_bas = []; KELIME = []
 for j, (a, b, v) in enumerate(PARCA):
     ta, tb = c(a), (c(b) if b else SON); s0, s1 = int(ta * FS), int(tb * FS)
     I_.append(ins[s0:s1]); V_.append(vok[s0:s1] * v)
     for i in range(a, b if b else len(B)):
         if B[i] < tb: vurus.append((t + B[i] - ta, i % 4))
     if a == 80 and (j == 0 or PARCA[j - 1][0] != 80): nakarat_bas.append(t)
+    if v:                                                    # ekran yazısı için sözcük zamanları (çıktı zaman çizelgesinde, tempo sonrası)
+        for w in json.load(open(K + "/ezgi-deneme/d1.json"))["words_timestamps"]:
+            ws, we = w["start_ms"] / 1000, w["end_ms"] / 1000
+            if ta <= ws < tb and not any(x <= ws < y for x, y in SUS) and we > ws:
+                KELIME.append({"word": w["word"], "start_ms": round((t + ws - ta) / TEMPO * 1000), "end_ms": round((t + min(we, tb) - ta) / TEMPO * 1000)})
     t += tb - ta - XF / FS
 def ekle(ps):
     out = ps[0].copy(); r = np.linspace(0, 1, XF)[:, None]
@@ -66,5 +75,6 @@ I = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", olc)[-1]); sure = float(subprocess
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", g + ".2.wav", "-af", f"volume={-14 - I:.2f}dB,alimiter=limit=0.89:level=disabled,afade=in:d=0.1,afade=out:st={sure - 0.6:.2f}:d=0.6",
                 "-c:a", "libmp3lame", "-b:a", "192k", CIK], check=True)
 os.unlink(g); os.unlink(g + ".2.wav")
+json.dump({"words_timestamps": KELIME}, open(CIK[:-4] + ".json", "w", encoding="utf8"), ensure_ascii=False, indent=0)
 ilk = (7.82 - c(12)) / TEMPO
 print(f"{CIK}: {sure:.1f} sn, ilk söz {ilk:.2f} sn, nakarat girişleri {[round(x / TEMPO, 1) for x in nakarat_bas]}, vuruş {len(vurus)}")

@@ -1,0 +1,534 @@
+{
+"words_timestamps": [
+{
+"word": "Dashing",
+"start_ms": 1660,
+"end_ms": 2449
+},
+{
+"word": "through",
+"start_ms": 2504,
+"end_ms": 2890
+},
+{
+"word": "the",
+"start_ms": 2981,
+"end_ms": 3146
+},
+{
+"word": "snow",
+"start_ms": 3330,
+"end_ms": 3770
+},
+{
+"word": "In",
+"start_ms": 4706,
+"end_ms": 4871
+},
+{
+"word": "a",
+"start_ms": 4908,
+"end_ms": 5000
+},
+{
+"word": "one-horse",
+"start_ms": 5110,
+"end_ms": 5899
+},
+{
+"word": "open",
+"start_ms": 5990,
+"end_ms": 6614
+},
+{
+"word": "sleigh",
+"start_ms": 6724,
+"end_ms": 7330
+},
+{
+"word": "O'er",
+"start_ms": 8523,
+"end_ms": 8834
+},
+{
+"word": "the",
+"start_ms": 8908,
+"end_ms": 9165
+},
+{
+"word": "fields",
+"start_ms": 9293,
+"end_ms": 9715
+},
+{
+"word": "we",
+"start_ms": 9789,
+"end_ms": 10046
+},
+{
+"word": "go",
+"start_ms": 10174,
+"end_ms": 10357
+},
+{
+"word": "Laughing",
+"start_ms": 11807,
+"end_ms": 12688
+},
+{
+"word": "all",
+"start_ms": 12743,
+"end_ms": 13073
+},
+{
+"word": "the",
+"start_ms": 13165,
+"end_ms": 13293
+},
+{
+"word": "way",
+"start_ms": 13513,
+"end_ms": 13990
+},
+{
+"word": "Bells",
+"start_ms": 15238,
+"end_ms": 15679
+},
+{
+"word": "on",
+"start_ms": 15734,
+"end_ms": 16027
+},
+{
+"word": "bobtail",
+"start_ms": 16082,
+"end_ms": 16871
+},
+{
+"word": "ring",
+"start_ms": 16945,
+"end_ms": 17532
+},
+{
+"word": "Making",
+"start_ms": 18596,
+"end_ms": 19367
+},
+{
+"word": "spirits",
+"start_ms": 19458,
+"end_ms": 20229
+},
+{
+"word": "bright",
+"start_ms": 20302,
+"end_ms": 21495
+},
+{
+"word": "Jingle",
+"start_ms": 28798,
+"end_ms": 28801
+},
+{
+"word": "bells,",
+"start_ms": 29614,
+"end_ms": 30367
+},
+{
+"word": "jingle",
+"start_ms": 30477,
+"end_ms": 31192
+},
+{
+"word": "bells,",
+"start_ms": 31302,
+"end_ms": 31834
+},
+{
+"word": "jingle",
+"start_ms": 32146,
+"end_ms": 32899
+},
+{
+"word": "all",
+"start_ms": 33082,
+"end_ms": 33578
+},
+{
+"word": "the",
+"start_ms": 33651,
+"end_ms": 33761
+},
+{
+"word": "way!",
+"start_ms": 33871,
+"end_ms": 34660
+},
+{
+"word": "Oh",
+"start_ms": 35596,
+"end_ms": 35871
+},
+{
+"word": "what",
+"start_ms": 35963,
+"end_ms": 36201
+},
+{
+"word": "fun",
+"start_ms": 36348,
+"end_ms": 37027
+},
+{
+"word": "it",
+"start_ms": 37137,
+"end_ms": 37247
+},
+{
+"word": "is",
+"start_ms": 37339,
+"end_ms": 37596
+},
+{
+"word": "to",
+"start_ms": 37669,
+"end_ms": 37798
+},
+{
+"word": "ride",
+"start_ms": 37926,
+"end_ms": 38532
+},
+{
+"word": "in",
+"start_ms": 38605,
+"end_ms": 38715
+},
+{
+"word": "a",
+"start_ms": 38770,
+"end_ms": 38844
+},
+{
+"word": "one-horse",
+"start_ms": 38972,
+"end_ms": 39743
+},
+{
+"word": "open",
+"start_ms": 39890,
+"end_ms": 40477
+},
+{
+"word": "sleigh,",
+"start_ms": 40587,
+"end_ms": 41339
+},
+{
+"word": "hey!",
+"start_ms": 41890,
+"end_ms": 42183
+},
+{
+"word": "bells,",
+"start_ms": 43093,
+"end_ms": 43845
+},
+{
+"word": "jingle",
+"start_ms": 43955,
+"end_ms": 44671
+},
+{
+"word": "bells,",
+"start_ms": 44781,
+"end_ms": 45313
+},
+{
+"word": "jingle",
+"start_ms": 45625,
+"end_ms": 46377
+},
+{
+"word": "all",
+"start_ms": 46561,
+"end_ms": 47056
+},
+{
+"word": "the",
+"start_ms": 47129,
+"end_ms": 47239
+},
+{
+"word": "way!",
+"start_ms": 47350,
+"end_ms": 48139
+},
+{
+"word": "Oh",
+"start_ms": 49074,
+"end_ms": 49350
+},
+{
+"word": "what",
+"start_ms": 49441,
+"end_ms": 49680
+},
+{
+"word": "fun",
+"start_ms": 49827,
+"end_ms": 50506
+},
+{
+"word": "it",
+"start_ms": 50616,
+"end_ms": 50726
+},
+{
+"word": "is",
+"start_ms": 50817,
+"end_ms": 51074
+},
+{
+"word": "to",
+"start_ms": 51148,
+"end_ms": 51276
+},
+{
+"word": "ride",
+"start_ms": 51405,
+"end_ms": 52010
+},
+{
+"word": "in",
+"start_ms": 52083,
+"end_ms": 52194
+},
+{
+"word": "a",
+"start_ms": 52249,
+"end_ms": 52322
+},
+{
+"word": "one-horse",
+"start_ms": 52450,
+"end_ms": 53221
+},
+{
+"word": "open",
+"start_ms": 53368,
+"end_ms": 53955
+},
+{
+"word": "sleigh,",
+"start_ms": 54065,
+"end_ms": 54817
+},
+{
+"word": "hey!",
+"start_ms": 55368,
+"end_ms": 55661
+},
+{
+"word": "bells,",
+"start_ms": 70113,
+"end_ms": 70866
+},
+{
+"word": "jingle",
+"start_ms": 70976,
+"end_ms": 71691
+},
+{
+"word": "bells,",
+"start_ms": 71801,
+"end_ms": 72333
+},
+{
+"word": "jingle",
+"start_ms": 72645,
+"end_ms": 73398
+},
+{
+"word": "all",
+"start_ms": 73581,
+"end_ms": 74077
+},
+{
+"word": "the",
+"start_ms": 74150,
+"end_ms": 74260
+},
+{
+"word": "way!",
+"start_ms": 74370,
+"end_ms": 75159
+},
+{
+"word": "Oh",
+"start_ms": 76095,
+"end_ms": 76370
+},
+{
+"word": "what",
+"start_ms": 76462,
+"end_ms": 76700
+},
+{
+"word": "fun",
+"start_ms": 76847,
+"end_ms": 77526
+},
+{
+"word": "it",
+"start_ms": 77636,
+"end_ms": 77746
+},
+{
+"word": "is",
+"start_ms": 77838,
+"end_ms": 78095
+},
+{
+"word": "to",
+"start_ms": 78168,
+"end_ms": 78297
+},
+{
+"word": "ride",
+"start_ms": 78425,
+"end_ms": 79031
+},
+{
+"word": "in",
+"start_ms": 79104,
+"end_ms": 79214
+},
+{
+"word": "a",
+"start_ms": 79269,
+"end_ms": 79343
+},
+{
+"word": "one-horse",
+"start_ms": 79471,
+"end_ms": 80242
+},
+{
+"word": "open",
+"start_ms": 80389,
+"end_ms": 80976
+},
+{
+"word": "sleigh,",
+"start_ms": 81086,
+"end_ms": 81838
+},
+{
+"word": "hey!",
+"start_ms": 82389,
+"end_ms": 82682
+},
+{
+"word": "bells,",
+"start_ms": 83592,
+"end_ms": 84344
+},
+{
+"word": "jingle",
+"start_ms": 84454,
+"end_ms": 85170
+},
+{
+"word": "bells,",
+"start_ms": 85280,
+"end_ms": 85812
+},
+{
+"word": "jingle",
+"start_ms": 86124,
+"end_ms": 86876
+},
+{
+"word": "all",
+"start_ms": 87060,
+"end_ms": 87555
+},
+{
+"word": "the",
+"start_ms": 87628,
+"end_ms": 87738
+},
+{
+"word": "way!",
+"start_ms": 87849,
+"end_ms": 88638
+},
+{
+"word": "Oh",
+"start_ms": 89573,
+"end_ms": 89849
+},
+{
+"word": "what",
+"start_ms": 89940,
+"end_ms": 90179
+},
+{
+"word": "fun",
+"start_ms": 90326,
+"end_ms": 91004
+},
+{
+"word": "it",
+"start_ms": 91115,
+"end_ms": 91225
+},
+{
+"word": "is",
+"start_ms": 91316,
+"end_ms": 91573
+},
+{
+"word": "to",
+"start_ms": 91647,
+"end_ms": 91775
+},
+{
+"word": "ride",
+"start_ms": 91904,
+"end_ms": 92509
+},
+{
+"word": "in",
+"start_ms": 92582,
+"end_ms": 92693
+},
+{
+"word": "a",
+"start_ms": 92748,
+"end_ms": 92821
+},
+{
+"word": "one-horse",
+"start_ms": 92949,
+"end_ms": 93720
+},
+{
+"word": "open",
+"start_ms": 93867,
+"end_ms": 94454
+},
+{
+"word": "sleigh,",
+"start_ms": 94564,
+"end_ms": 95316
+},
+{
+"word": "hey!",
+"start_ms": 95867,
+"end_ms": 96160
+}
+]
+}
