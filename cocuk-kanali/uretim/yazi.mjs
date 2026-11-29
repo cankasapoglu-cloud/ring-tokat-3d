@@ -10,7 +10,7 @@ const D = path.resolve(process.argv[2]); const BETIK = path.dirname(fileURLToPat
 const b64 = f => fs.readFileSync(path.join(BETIK, '..', 'uzun-01', 'fonts', f)).toString('base64');
 const AYAR = JSON.parse(fs.readFileSync(path.join(process.argv[2], 'sozler.json'), 'utf8'));
 const R = AYAR.yazilar;   // { anahtar: [metin, renk adı ("renkli" = her harf ayrı renk), yatay kaydırma px (isteğe bağlı), harf boyu px (isteğe bağlı)] }
-const RENK = { kirmizi: ['#E53935', '#FF8A80', '#9A1212'], mavi: ['#1E88E5', '#90CAF9', '#0B3C8A'], yesil: ['#43A047', '#A5D6A7', '#14521A'],
+const RENK = { beyaz: ['#FFFFFF', '#FFFFFF', '#14204A'], altin: ['#FFD54F', '#FFF8E1', '#7A3E00'], kirmizi: ['#E53935', '#FF8A80', '#9A1212'], mavi: ['#1E88E5', '#90CAF9', '#0B3C8A'], yesil: ['#43A047', '#A5D6A7', '#14521A'],
   turuncu: ['#FB8C00', '#FFCC80', '#A84E00'], mor: ['#8E24AA', '#CE93D8', '#43117A'], sari: ['#FBC02D', '#FFF59D', '#8A5A00'],
   pembe: ['#EC407A', '#F8BBD0', '#8E1244'], turkuaz: ['#00ACC1', '#80DEEA', '#00565F'], gri: ['#90A4AE', '#ECEFF1', '#37474F'], lacivert: ['#3949AB', '#9FA8DA', '#1A237E'] };
 const PALET = [RENK.kirmizi, RENK.mavi, RENK.turuncu, RENK.yesil, RENK.mor];
@@ -43,7 +43,20 @@ const ciz = (harfler, boy, dx = 0, enCok = 1760) => s.evaluate(([harfler, boy, d
   return c.toDataURL('image/png').split(',')[1];
 }, [harfler, boy, dx, enCok]);
 const harfle = (metin, renk) => { let n = 0; return [...metin].map(h => h === ' ' ? [' '] : [h, ...(renk === 'renkli' ? PALET[n++ % 5] : RENK[renk])]); };
+// İki satır: metinde " / " varsa ya da 28 harften uzunsa ortadaki boşluktan bölünür, iki satır üst üste çizilir (okunaklı kalsın)
+const iki = async (metin, renk, boy) => {
+  let [a, b] = metin.includes(' / ') ? metin.split(' / ') : [metin, ''];
+  if (!b && metin.length > 28) { const o = metin.length / 2; let k = -1; for (let i = 0; i < metin.length; i++) if (metin[i] === ' ' && (k < 0 || Math.abs(i - o) < Math.abs(k - o))) k = i; a = metin.slice(0, k); b = metin.slice(k + 1); }
+  if (!b) return await ciz(harfle(a, renk), boy || 150, 0);
+  const { createCanvas } = { createCanvas: null };
+  const ust = await ciz(harfle(a, renk), boy || 110, 0, 1800); const alt = await ciz(harfle(b, renk), boy || 110, 0, 1800);
+  return await s.evaluate(async ([u, l]) => {
+    const yukle = src => new Promise(r => { const im = new Image(); im.onload = () => r(im); im.src = 'data:image/png;base64,' + src; });
+    const [iu, il] = await Promise.all([yukle(u), yukle(l)]); const c = document.createElement('canvas'); c.width = 1920; c.height = 400; const g = c.getContext('2d');
+    g.drawImage(iu, 0, -85); g.drawImage(il, 0, 60); return c.toDataURL('image/png').split(',')[1];
+  }, [ust, alt]);
+};
 for (const [ad, [metin, renk, dx, boy]] of Object.entries(R))
-  fs.writeFileSync(path.join(D, 'yazi', ad + '.png'), Buffer.from(await ciz(harfle(metin, renk), boy || 150, dx || 0), 'base64'));
+  fs.writeFileSync(path.join(D, 'yazi', ad + '.png'), Buffer.from(ad.startsWith('satir_') || ad === 'kapanis' ? await iki(metin, renk, boy) : await ciz(harfle(metin, renk), boy || 150, dx || 0), 'base64'));
 fs.writeFileSync(path.join(D, 'yazi', 'baslik.png'), Buffer.from(await ciz(harfle(AYAR.baslik_yazi, 'renkli'), 170), 'base64'));
 await tarayici.close(); console.log(fs.readdirSync(path.join(D, 'yazi')).join(' '));

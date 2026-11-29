@@ -28,8 +28,8 @@ for j, (a, b, v) in enumerate(PARCA):
     if v:                                                    # ekran yazısı için sözcük zamanları (çıktı zaman çizelgesinde, tempo sonrası)
         for w in json.load(open(K + "/ezgi-deneme/d1.json"))["words_timestamps"]:
             ws, we = w["start_ms"] / 1000, w["end_ms"] / 1000
-            if ta <= ws < tb and not any(x <= ws < y for x, y in SUS) and we > ws:
-                KELIME.append({"word": w["word"], "start_ms": round((t + ws - ta) / TEMPO * 1000), "end_ms": round((t + min(we, tb) - ta) / TEMPO * 1000)})
+            if ta - 0.08 <= ws < tb - 0.08 and not any(x <= ws < y for x, y in SUS) and we > ws:
+                KELIME.append({"word": w["word"], "start_ms": round((t + max(ws, ta) - ta) / TEMPO * 1000), "end_ms": round((t + min(we, tb) - ta) / TEMPO * 1000)})
     t += tb - ta - XF / FS
 def ekle(ps):
     out = ps[0].copy(); r = np.linspace(0, 1, XF)[:, None]

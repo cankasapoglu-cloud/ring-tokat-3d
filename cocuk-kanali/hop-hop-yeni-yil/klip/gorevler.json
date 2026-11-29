@@ -1,0 +1,152 @@
+{
+ "t_sokak": {
+  "prompt": "Thick fluffy snow falls, the kitten walks happily forward looking around at the lights. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468591674528074",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468591388164433"
+ },
+ "t_baslik": {
+  "prompt": "The kitten jumps up and down joyfully with paws in the air, snow falls, lights twinkle. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468586063847676",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468588578140530"
+ },
+ "t_sofra": {
+  "prompt": "The family laughs and chats happily around the table, the little sister claps, snow falls outside the window. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468592606175488",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468590981767440"
+ },
+ "t_kar_yakin": {
+  "prompt": "Fluffy snowflakes fall, one lands on his nose, the kitten giggles and blinks. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468592516743426",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468589607735660"
+ },
+ "t_kardan_adam": {
+  "prompt": "The kitten points at the snowman and laughs, snow falls gently, door light glows. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468588269273339",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468592334676169"
+ },
+ "t_havuc": {
+  "prompt": "The kitten peeks and giggles next to the snowman, snowflakes drift. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468587811737842",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468592915849409"
+ },
+ "t_hop": {
+  "prompt": "The kitten jumps up and down to the beat, landing softly in the snow, smiling. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468586886992251",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468588338950452"
+ },
+ "t_cirp": {
+  "prompt": "The kitten claps his paws to the beat, smiling and bouncing. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468592191152339",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468592343564622"
+ },
+ "t_don": {
+  "prompt": "The kitten turns to the right, then to the left, dancing happily; scarf ends swing. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468589470400756",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468590801842476"
+ },
+ "t_dans_arkadas": {
+  "prompt": "The three friends jump and clap together to the beat, smiling. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468591586693330",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468588547932469"
+ },
+ "t_sofra_yakin": {
+  "prompt": "The kitten and his little sister laugh together, mom and dad smile. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468590639337830",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468593350656197"
+ },
+ "t_dilek": {
+  "prompt": "The kitten keeps his eyes closed making a wish, a shooting star crosses the sky outside, snow falls. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468588959879417",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468590733451496"
+ },
+ "t_geri_sayim": {
+  "prompt": "The family bounces with excitement, holding paws, looking out the window. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468592191152349",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468592340373779"
+ },
+ "t_konfeti": {
+  "prompt": "Confetti falls, the family cheers and jumps happily, distant fireworks bloom softly behind the window glass. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468592974602502",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468589058674932"
+ },
+ "t_final": {
+  "prompt": "Everyone waves goodbye happily, snow falls, lights twinkle. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468592198840601",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468590906839398"
+ }
+}

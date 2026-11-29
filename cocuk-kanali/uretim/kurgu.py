@@ -23,7 +23,14 @@ for b in S["bolumler"]:
         satirlar.append({"metin": satir, "bas": bas, "bit": bit, "sahne": b["sahneler"][j], "yazi": (b.get("yazi") or [None] * 99)[j], "efekt": (b.get("efekt") or [None] * 99)[j],
                          "soz": [w["start_ms"] / 1000 for w in W[i - n:i]]})
 assert i == len(W), (i, len(W))
-kes = [max(0.0, s["bas"] - 0.25) for s in satirlar] + [SON]
+for k, s_ in enumerate(satirlar): s_["sira"] = k
+# sözsüz aralar (çalgı arası, susturulmuş satırlar): "aralar": [{"satir": <satır sırası, 0'dan>, "sahneler": [...], "sonra_sn": 0.4}]
+for a in sorted(S.get("aralar", []), key=lambda a: -a["satir"]):
+    i0 = a["satir"]; t0 = satirlar[i0]["bit"] + a.get("sonra_sn", 0.4); t1 = satirlar[i0 + 1]["bas"] - 0.25 if i0 + 1 < len(satirlar) else SON
+    adim = (t1 - t0) / len(a["sahneler"])
+    for n, ad in reversed(list(enumerate(a["sahneler"]))):
+        satirlar.insert(i0 + 1, {"metin": "", "bas": t0 + n * adim, "bit": t0 + n * adim, "sahne": ad, "yazi": None, "efekt": None, "soz": [], "ara": True})
+kes = [max(0.0, s["bas"] - (0 if s.get("ara") else 0.25)) for s in satirlar] + [SON]
 
 # ---- sahne ve yazı listesi -------------------------------------------------------------------------------------------
 BAS = [0, 1.5, 0.6, 1.0]; EFEKT = ["duz", "yaklas", "uzaklas", "yaklas"]; kullanim = {}
@@ -42,7 +49,12 @@ for k, s in enumerate(satirlar):
             sira, anahtar = oge[0], oge[1]; konum = tuple(oge[2:4]) if len(oge) >= 4 else None
             t0 = kes[k] + 0.05 if sira == -1 else (s["bas"] + sira * (kes[k + 1] - s["bas"]) if isinstance(sira, float) else s["soz"][sira] - 0.08)
             yazi.append((anahtar, t0, kes[k + 1] - 0.03 if konum else min(kes[k + 1] - 0.05, s["bit"] + 0.7), konum))
-yazi.append(("baslik", max(satirlar[-1]["bit"] + 0.3, SON - 3.4), SON, None))
+if S.get("soz_yazisi"):                                  # her şarkı satırı ekranda (yazi/satir_<sıra>.png), satır başında belirir
+    for k, s_ in enumerate(satirlar):
+        if s_.get("ara") or isinstance(s_["yazi"], list): continue      # sözcük sözcük yazı (ör. geri sayım rakamları) olan satıra satır yazısı konmaz
+        yazi.append((f"satir_{s_['sira']}", s_["bas"] - 0.12, min(kes[k + 1] - 0.05, s_["bit"] + 0.8), None))
+son_yazi = "kapanis" if os.path.exists(os.path.join(D, "yazi", "kapanis.png")) else "baslik"
+yazi.append((son_yazi, max([s_["bit"] for s_ in satirlar if not s_.get("ara")][-1] + 0.3, SON - 3.4), SON, None))
 
 girdi, filtre = [], []; n = len(sahne)
 for k, (ad, t0, t1, bas, efekt) in enumerate(sahne):

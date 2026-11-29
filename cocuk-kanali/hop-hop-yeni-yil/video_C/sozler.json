@@ -1,0 +1,440 @@
+{
+ "baslik": "Hop Hop Yeni Yıl!",
+ "baslik_yazi": "Hop Hop Yeni Yıl!",
+ "baslik_karesi": "t_baslik",
+ "baslik_y": -40,
+ "soz_yazisi": true,
+ "son_klip_sn": 4.4,
+ "yazilar": {
+  "satir_0": [
+   "Hop hop hop, zıpla zıpla!",
+   "beyaz"
+  ],
+  "satir_1": [
+   "Çırp çırp çırp, ellerle!",
+   "beyaz"
+  ],
+  "satir_2": [
+   "Sağa dön, sola dön",
+   "beyaz"
+  ],
+  "satir_3": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "beyaz"
+  ],
+  "satir_4": [
+   "Lapa lapa kar yağıyor",
+   "beyaz"
+  ],
+  "satir_5": [
+   "Sokaklar ışıl ışıl",
+   "beyaz"
+  ],
+  "satir_6": [
+   "Kardan adam kapıda",
+   "beyaz"
+  ],
+  "satir_7": [
+   "Havuç burnu turuncu",
+   "beyaz"
+  ],
+  "satir_8": [
+   "Hop hop hop, zıpla zıpla!",
+   "beyaz"
+  ],
+  "satir_9": [
+   "Çırp çırp çırp, ellerle!",
+   "beyaz"
+  ],
+  "satir_10": [
+   "Sağa dön, sola dön",
+   "beyaz"
+  ],
+  "satir_11": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "beyaz"
+  ],
+  "satir_12": [
+   "Annem, babam, kardeşim",
+   "beyaz"
+  ],
+  "satir_13": [
+   "Sofrada gülen yüzler",
+   "beyaz"
+  ],
+  "satir_14": [
+   "Gözümü kapar, dilek tutarım",
+   "beyaz"
+  ],
+  "satir_15": [
+   "Herkes mutlu, herkes güler",
+   "beyaz"
+  ],
+  "satir_16": [
+   "Hop hop hop, zıpla zıpla!",
+   "beyaz"
+  ],
+  "satir_17": [
+   "Çırp çırp çırp, ellerle!",
+   "beyaz"
+  ],
+  "satir_18": [
+   "Sağa dön, sola dön",
+   "beyaz"
+  ],
+  "satir_19": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "beyaz"
+  ],
+  "satir_20": [
+   "Haydi sayıyoruz!",
+   "beyaz"
+  ],
+  "satir_21": [
+   "On, dokuz, sekiz, yedi",
+   "beyaz"
+  ],
+  "satir_22": [
+   "Altı, beş, dört, üç",
+   "beyaz"
+  ],
+  "satir_23": [
+   "İki, bir...",
+   "beyaz"
+  ],
+  "satir_24": [
+   "MUTLU YILLAR!",
+   "beyaz"
+  ],
+  "satir_25": [
+   "Hop hop hop, zıpla zıpla!",
+   "beyaz"
+  ],
+  "satir_26": [
+   "Çırp çırp çırp, ellerle!",
+   "beyaz"
+  ],
+  "satir_27": [
+   "Sağa dön, sola dön",
+   "beyaz"
+  ],
+  "satir_28": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "beyaz"
+  ],
+  "satir_29": [
+   "Mutlu yıllar anneme, mutlu yıllar babama",
+   "beyaz"
+  ],
+  "satir_30": [
+   "Mutlu yıllar sana, bana, hepimize!",
+   "beyaz"
+  ],
+  "n1": [
+   "1",
+   "altin",
+   0,
+   260
+  ],
+  "n2": [
+   "2",
+   "altin",
+   0,
+   260
+  ],
+  "n3": [
+   "3",
+   "altin",
+   0,
+   260
+  ],
+  "n4": [
+   "4",
+   "altin",
+   0,
+   260
+  ],
+  "n5": [
+   "5",
+   "altin",
+   0,
+   260
+  ],
+  "n6": [
+   "6",
+   "altin",
+   0,
+   260
+  ],
+  "n7": [
+   "7",
+   "altin",
+   0,
+   260
+  ],
+  "n8": [
+   "8",
+   "altin",
+   0,
+   260
+  ],
+  "n9": [
+   "9",
+   "altin",
+   0,
+   260
+  ],
+  "n10": [
+   "10",
+   "altin",
+   0,
+   260
+  ],
+  "mutlu": [
+   "MUTLU YILLAR!",
+   "renkli"
+  ],
+  "kapanis": [
+   "Mutlu Yıllar! / DuDeK Stüdyo",
+   "altin"
+  ]
+ },
+ "bolumler": [
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "satirlar": [
+    "Hop hop hop, zıpla zıpla!",
+    "Çırp çırp çırp, ellerle!",
+    "Sağa dön, sola dön",
+    "Yeni yıl geldi, hey, mutlu yıllar!"
+   ],
+   "sahneler": [
+    "t_hop",
+    "t_cirp",
+    "t_don",
+    "t_dans_arkadas"
+   ],
+   "yazi": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "ad": "Kıta 1",
+   "etiket": "Verse 1",
+   "satirlar": [
+    "Lapa lapa kar yağıyor",
+    "Sokaklar ışıl ışıl",
+    "Kardan adam kapıda",
+    "Havuç burnu turuncu"
+   ],
+   "sahneler": [
+    "t_sokak",
+    "t_kar_yakin",
+    "t_kardan_adam",
+    "t_havuc"
+   ],
+   "yazi": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "satirlar": [
+    "Hop hop hop, zıpla zıpla!",
+    "Çırp çırp çırp, ellerle!",
+    "Sağa dön, sola dön",
+    "Yeni yıl geldi, hey, mutlu yıllar!"
+   ],
+   "sahneler": [
+    "t_baslik",
+    "t_cirp",
+    "t_don",
+    "t_dans_arkadas"
+   ],
+   "yazi": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "ad": "Kıta 2",
+   "etiket": "Verse 2",
+   "satirlar": [
+    "Annem, babam, kardeşim",
+    "Sofrada gülen yüzler",
+    "Gözümü kapar, dilek tutarım",
+    "Herkes mutlu, herkes güler"
+   ],
+   "sahneler": [
+    "t_sofra",
+    "t_sofra_yakin",
+    "t_dilek",
+    "t_sofra"
+   ],
+   "yazi": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "satirlar": [
+    "Hop hop hop, zıpla zıpla!",
+    "Çırp çırp çırp, ellerle!",
+    "Sağa dön, sola dön",
+    "Yeni yıl geldi, hey, mutlu yıllar!"
+   ],
+   "sahneler": [
+    "t_hop",
+    "t_cirp",
+    "t_don",
+    "t_dans_arkadas"
+   ],
+   "yazi": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "ad": "Köprü",
+   "etiket": "Bridge - countdown",
+   "satirlar": [
+    "Haydi sayıyoruz!",
+    "On, dokuz, sekiz, yedi",
+    "Altı, beş, dört, üç",
+    "İki, bir...",
+    "MUTLU YILLAR!"
+   ],
+   "sahneler": [
+    "t_geri_sayim",
+    "t_geri_sayim",
+    "t_geri_sayim",
+    "t_geri_sayim",
+    "t_konfeti"
+   ],
+   "yazi": [
+    null,
+    [
+     [
+      0,
+      "n10",
+      360,
+      420
+     ],
+     [
+      1,
+      "n9",
+      760,
+      420
+     ],
+     [
+      2,
+      "n8",
+      1160,
+      420
+     ],
+     [
+      3,
+      "n7",
+      1560,
+      420
+     ]
+    ],
+    [
+     [
+      0,
+      "n6",
+      360,
+      420
+     ],
+     [
+      1,
+      "n5",
+      760,
+      420
+     ],
+     [
+      2,
+      "n4",
+      1160,
+      420
+     ],
+     [
+      3,
+      "n3",
+      1560,
+      420
+     ]
+    ],
+    [
+     [
+      0,
+      "n2",
+      760,
+      420
+     ],
+     [
+      1,
+      "n1",
+      1160,
+      420
+     ]
+    ],
+    "mutlu"
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "satirlar": [
+    "Hop hop hop, zıpla zıpla!",
+    "Çırp çırp çırp, ellerle!",
+    "Sağa dön, sola dön",
+    "Yeni yıl geldi, hey, mutlu yıllar!"
+   ],
+   "sahneler": [
+    "t_baslik",
+    "t_cirp",
+    "t_don",
+    "t_dans_arkadas"
+   ],
+   "yazi": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "ad": "Final",
+   "etiket": "Outro chorus",
+   "satirlar": [
+    "Mutlu yıllar anneme, mutlu yıllar babama",
+    "Mutlu yıllar sana, bana, hepimize!"
+   ],
+   "sahneler": [
+    "t_final",
+    "t_final"
+   ],
+   "yazi": [
+    null,
+    null
+   ]
+  }
+ ]
+}

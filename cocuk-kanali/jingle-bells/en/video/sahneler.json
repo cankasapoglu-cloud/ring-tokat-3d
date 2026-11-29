@@ -79,7 +79,7 @@
   {
    "ad": "e_kasaba",
    "prompt": "View from a gentle snowy slope down to a cozy little village with glowing golden windows, strings of lights between the houses and a big decorated pine tree in the square; night-blue sky. The orange kitten stands in the foreground seen from behind, looking at the village. Low houses only, no towers.",
-   "video": "Village lights twinkle, snow falls gently, the kitten turns his head and smiles over his shoulder. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "video": "The kitten stays facing away from the camera looking at the village, only his tail sways gently and his scarf ends move in the breeze; village lights twinkle and snow falls gently. He does not turn around. Static camera. No new characters or objects appear, no text.",
    "ref": [
     "yilbasi-ortak/kare/ana_1.png"
    ]
@@ -105,7 +105,7 @@
   {
    "ad": "e_dans",
    "prompt": "The orange kitten and his two friends hold paws and dance in a circle in the soft snow of the village square, laughing; a big pine tree with warm lights stands behind them. Pıtır's two friends look exactly as in the friends reference image: a small white bunny wearing a knitted green scarf and a small brown puppy wearing a knitted yellow scarf.",
-   "video": "The three friends dance slowly around in a circle holding paws, laughing; snow sparkles. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "video": "The three friends sway gently side to side in place, holding paws and laughing. Their faces, big dark brown eyes and colors stay exactly as in the first frame for the whole clip. All three always fully visible at the same distance. Static wide camera. No new characters or objects appear, no text.",
    "ref": [
     "yilbasi-ortak/kare/ana_1.png",
     "jingle-bells/en/video/kare/e_arkadas_zil.png"

@@ -127,8 +127,8 @@
 },
 {
 "word": "Jingle",
-"start_ms": 28798,
-"end_ms": 28801
+"start_ms": 28774,
+"end_ms": 29486
 },
 {
 "word": "bells,",
@@ -231,6 +231,11 @@
 "end_ms": 42183
 },
 {
+"word": "Jingle",
+"start_ms": 42252,
+"end_ms": 42964
+},
+{
 "word": "bells,",
 "start_ms": 43093,
 "end_ms": 43845
@@ -331,6 +336,11 @@
 "end_ms": 55661
 },
 {
+"word": "Jingle",
+"start_ms": 69273,
+"end_ms": 69985
+},
+{
 "word": "bells,",
 "start_ms": 70113,
 "end_ms": 70866
@@ -429,6 +439,11 @@
 "word": "hey!",
 "start_ms": 82389,
 "end_ms": 82682
+},
+{
+"word": "Jingle",
+"start_ms": 82751,
+"end_ms": 83463
 },
 {
 "word": "bells,",
