@@ -24,7 +24,7 @@ Yayındaki şarkılar 29.11.2026'da geriye dönük dolduruldu. Tempo ve ton öl�
 | 17 | Orman Hayvanları Şarkısı | coşkulu pop (sabit stil) | 129 | Sol majör | kadın | playful woodblock and marimba, cheerful flute melody |
 | 18 | Oyuncakları Toplama Şarkısı | coşkulu pop (sabit stil) | 129 | Re majör | kadın | bouncy ukulele and claps, playful toy piano |
 | 19 | Jingle Bells (New Tune) [İngilizce] | coşkulu pop (d1 ElevenLabs denemesi) | 141 | Re majör civarı | kadın | ukulele, alkış, kızak çanı |
-| 20 | Hop Hop Yeni Yıl! | swing | 150 | majör | erkek + çocuk korosu | walking bass, saksofon, trompet, parmak şaklatma |
+| 20 | Yeni Yıl Dileği | kalipso | 108 | Do majör | çocuk (+ koro) | steel drum, ukulele |
 
 Gözlem: 17 şarkının 11'i ölçümde aynı tempoda (129 BPM), hepsi kadın solistli ve aynı "coşkulu pop" stilinde. Son 5 şarkı 129 BPM olduğu için
 bir sonraki şarkı 114-144 BPM aralığının dışında olmalı ve sabit stili kullanmamalı.

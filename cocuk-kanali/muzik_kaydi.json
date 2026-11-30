@@ -255,16 +255,16 @@
   },
   {
    "sira": 20,
-   "ad": "Hop Hop Yeni Yıl!",
-   "klasor": "hop-hop-yeni-yil/C",
-   "tur": "swing",
-   "tempo": 150,
-   "tempo_kaynak": "muzik kimliği",
-   "ton": "majör",
-   "solist": "erkek+çocuk korosu",
+   "ad": "Yeni Yıl Dileği",
+   "klasor": "yeni-yil-dilegi",
+   "tur": "kalipso",
+   "tempo": 108,
+   "tempo_kaynak": "muzik kimliği (ölçülen 108)",
+   "ton": "Do majör",
+   "solist": "çocuk",
    "solist_kaynak": "muzik kimliği",
-   "imza_calgi": "walking bass, saxophone, trumpet and finger snaps",
-   "kanca": "hareket komutları (hop, çırp, dön) + geri sayım",
+   "imza_calgi": "steel drums and ukulele",
+   "kanca": "anlatı + dilek nakaratı + 10'dan geri sayım",
    "motor": "ElevenLabs Music"
   }
  ]
