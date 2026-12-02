@@ -1,0 +1,92 @@
+{
+ "baslik": "Jingle Bells Türkçe (deneme)",
+ "model": "music_v2_5",
+ "tempo_bpm": 120,
+ "giris_ms": 4000,
+ "bitis_ms": 4000,
+ "stil_poz": [
+  "Jingle Bells, the traditional Christmas carol by James Lord Pierpont, sung exactly to its original famous melody",
+  "Turkish-language children's cover of Jingle Bells",
+  "bright and joyful, 120 BPM, 4/4",
+  "energetic joyful female lead vocal, native Turkish singer, clear natural Turkish pronunciation",
+  "sleigh bells, glockenspiel, acoustic guitar, upright bass, light drums",
+  "kids choir on the chorus",
+  "great production quality"
+ ],
+ "stil_neg": [
+  "lullaby",
+  "slow",
+  "ballad",
+  "foreign accent",
+  "new original melody"
+ ],
+ "bolumler": [
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "satirlar": [
+    "Jingle bells, jingle bells, yeni yıl geldi!",
+    "Pıtır kızakta kayar, her yerde neşe dolu!",
+    "Jingle bells, jingle bells, ziller çalıyor!",
+    "Kar yağar lapa lapa, hoş geldin yeni yıl, hey!"
+   ],
+   "sure_ms": 16000
+  },
+  {
+   "ad": "Kıta 1",
+   "etiket": "Verse 1",
+   "satirlar": [
+    "Kar yağıyor, bak, Pıtır kızağa bindi,",
+    "Kayıyor hızla, neşeyle güler!",
+    "Ziller çın çın çın, ışıklar yanar,",
+    "Çam ağacı süslenir de yepyeni yıl başlar!"
+   ],
+   "sure_ms": 16000
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "satirlar": [
+    "Jingle bells, jingle bells, yeni yıl geldi!",
+    "Pıtır kızakta kayar, her yerde neşe dolu!",
+    "Jingle bells, jingle bells, ziller çalıyor!",
+    "Kar yağar lapa lapa, hoş geldin yeni yıl, hey!"
+   ],
+   "sure_ms": 16000
+  },
+  {
+   "ad": "Kıta 2",
+   "etiket": "Verse 2",
+   "satirlar": [
+    "Hediyeler var ağacın altında, bak,",
+    "Renkli paketler, açalım hemen!",
+    "Kardan adam da el sallar bize,",
+    "Gökyüzünde yıldız parlar, mutlu yıllar bize!"
+   ],
+   "sure_ms": 16000
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "satirlar": [
+    "Jingle bells, jingle bells, yeni yıl geldi!",
+    "Pıtır kızakta kayar, her yerde neşe dolu!",
+    "Jingle bells, jingle bells, ziller çalıyor!",
+    "Kar yağar lapa lapa, hoş geldin yeni yıl, hey!"
+   ],
+   "sure_ms": 16000
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Final Chorus",
+   "satirlar": [
+    "Jingle bells, jingle bells, yeni yıl geldi!",
+    "Pıtır kızakta kayar, her yerde neşe dolu!",
+    "Jingle bells, jingle bells, ziller çalıyor!",
+    "Kar yağar lapa lapa, hoş geldin yeni yıl, hey!"
+   ],
+   "sure_ms": 16000
+  }
+ ],
+ "not": "Ezgi denemesi: müzik modeli Jingle Bells'in geleneksel ezgisini tutturabiliyor mu?"
+}

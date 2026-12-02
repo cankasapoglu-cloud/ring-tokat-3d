@@ -19,6 +19,7 @@ STILLER = {
 }
 EK = STIL.endswith("+"); STIL = STIL.rstrip("+")
 poz, neg = STILLER[STIL]
+if S.get("stil_poz"): poz, neg = S["stil_poz"], S.get("stil_neg", neg)      # şarkıya özel stil (ortak stilin yerine geçer; ilk dört etiket her bölüme eklenir)
 if EK: poz = poz + S.get("ek_stil", [])
 chunks = [{"text": "[Instrumental Intro]", "duration_ms": S.get("giris_ms", 4000), "positive_styles": poz, "negative_styles": neg}]
 for b in S["bolumler"]:

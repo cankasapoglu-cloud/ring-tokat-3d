@@ -1,0 +1,144 @@
+{
+ "model_id": "music_v2_5",
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]",
+    "duration_ms": 4000,
+    "positive_styles": [
+     "Jingle Bells, the traditional Christmas carol by James Lord Pierpont, sung exactly to its original famous melody",
+     "Turkish-language children's cover of Jingle Bells",
+     "bright and joyful, 120 BPM, 4/4",
+     "energetic joyful female lead vocal, native Turkish singer, clear natural Turkish pronunciation",
+     "sleigh bells, glockenspiel, acoustic guitar, upright bass, light drums",
+     "kids choir on the chorus",
+     "great production quality"
+    ],
+    "negative_styles": [
+     "lullaby",
+     "slow",
+     "ballad",
+     "foreign accent",
+     "new original melody"
+    ]
+   },
+   {
+    "text": "[Chorus]\nJingle bells, jingle bells, yeni yıl geldi!\nPıtır kızakta kayar, her yerde neşe dolu!\nJingle bells, jingle bells, ziller çalıyor!\nKar yağar lapa lapa, hoş geldin yeni yıl, hey!",
+    "duration_ms": 16000,
+    "positive_styles": [
+     "Jingle Bells, the traditional Christmas carol by James Lord Pierpont, sung exactly to its original famous melody",
+     "Turkish-language children's cover of Jingle Bells",
+     "bright and joyful, 120 BPM, 4/4",
+     "energetic joyful female lead vocal, native Turkish singer, clear natural Turkish pronunciation"
+    ],
+    "negative_styles": [
+     "lullaby",
+     "slow",
+     "ballad",
+     "foreign accent",
+     "new original melody"
+    ]
+   },
+   {
+    "text": "[Verse 1]\nKar yağıyor, bak, Pıtır kızağa bindi,\nKayıyor hızla, neşeyle güler!\nZiller çın çın çın, ışıklar yanar,\nÇam ağacı süslenir de yepyeni yıl başlar!",
+    "duration_ms": 16000,
+    "positive_styles": [
+     "Jingle Bells, the traditional Christmas carol by James Lord Pierpont, sung exactly to its original famous melody",
+     "Turkish-language children's cover of Jingle Bells",
+     "bright and joyful, 120 BPM, 4/4",
+     "energetic joyful female lead vocal, native Turkish singer, clear natural Turkish pronunciation"
+    ],
+    "negative_styles": [
+     "lullaby",
+     "slow",
+     "ballad",
+     "foreign accent",
+     "new original melody"
+    ]
+   },
+   {
+    "text": "[Chorus]\nJingle bells, jingle bells, yeni yıl geldi!\nPıtır kızakta kayar, her yerde neşe dolu!\nJingle bells, jingle bells, ziller çalıyor!\nKar yağar lapa lapa, hoş geldin yeni yıl, hey!",
+    "duration_ms": 16000,
+    "positive_styles": [
+     "Jingle Bells, the traditional Christmas carol by James Lord Pierpont, sung exactly to its original famous melody",
+     "Turkish-language children's cover of Jingle Bells",
+     "bright and joyful, 120 BPM, 4/4",
+     "energetic joyful female lead vocal, native Turkish singer, clear natural Turkish pronunciation"
+    ],
+    "negative_styles": [
+     "lullaby",
+     "slow",
+     "ballad",
+     "foreign accent",
+     "new original melody"
+    ]
+   },
+   {
+    "text": "[Verse 2]\nHediyeler var ağacın altında, bak,\nRenkli paketler, açalım hemen!\nKardan adam da el sallar bize,\nGökyüzünde yıldız parlar, mutlu yıllar bize!",
+    "duration_ms": 16000,
+    "positive_styles": [
+     "Jingle Bells, the traditional Christmas carol by James Lord Pierpont, sung exactly to its original famous melody",
+     "Turkish-language children's cover of Jingle Bells",
+     "bright and joyful, 120 BPM, 4/4",
+     "energetic joyful female lead vocal, native Turkish singer, clear natural Turkish pronunciation"
+    ],
+    "negative_styles": [
+     "lullaby",
+     "slow",
+     "ballad",
+     "foreign accent",
+     "new original melody"
+    ]
+   },
+   {
+    "text": "[Chorus]\nJingle bells, jingle bells, yeni yıl geldi!\nPıtır kızakta kayar, her yerde neşe dolu!\nJingle bells, jingle bells, ziller çalıyor!\nKar yağar lapa lapa, hoş geldin yeni yıl, hey!",
+    "duration_ms": 16000,
+    "positive_styles": [
+     "Jingle Bells, the traditional Christmas carol by James Lord Pierpont, sung exactly to its original famous melody",
+     "Turkish-language children's cover of Jingle Bells",
+     "bright and joyful, 120 BPM, 4/4",
+     "energetic joyful female lead vocal, native Turkish singer, clear natural Turkish pronunciation"
+    ],
+    "negative_styles": [
+     "lullaby",
+     "slow",
+     "ballad",
+     "foreign accent",
+     "new original melody"
+    ]
+   },
+   {
+    "text": "[Final Chorus]\nJingle bells, jingle bells, yeni yıl geldi!\nPıtır kızakta kayar, her yerde neşe dolu!\nJingle bells, jingle bells, ziller çalıyor!\nKar yağar lapa lapa, hoş geldin yeni yıl, hey!",
+    "duration_ms": 16000,
+    "positive_styles": [
+     "Jingle Bells, the traditional Christmas carol by James Lord Pierpont, sung exactly to its original famous melody",
+     "Turkish-language children's cover of Jingle Bells",
+     "bright and joyful, 120 BPM, 4/4",
+     "energetic joyful female lead vocal, native Turkish singer, clear natural Turkish pronunciation"
+    ],
+    "negative_styles": [
+     "lullaby",
+     "slow",
+     "ballad",
+     "foreign accent",
+     "new original melody"
+    ]
+   },
+   {
+    "text": "[Instrumental Outro]",
+    "duration_ms": 4000,
+    "positive_styles": [
+     "short happy ending, final hit"
+    ],
+    "negative_styles": [
+     "lullaby",
+     "slow",
+     "ballad",
+     "foreign accent",
+     "new original melody"
+    ]
+   }
+  ]
+ },
+ "with_timestamps": true
+}
