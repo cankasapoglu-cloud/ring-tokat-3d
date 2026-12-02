@@ -2,6 +2,7 @@
 """Öğretici çizgi film kurgusu (anlatıma göre akan zaman çizelgesi). Kullanım: python3 ogretici_kurgu.py <bölüm klasörü> [--yazi] [--bolum=a-b]
 Girdiler: senaryo.json (bloklar: kare, satirlar [konuşan, metin, bekleme], yazi [anahtar, metin, renk, 'satir:i'|'kelime:i:k', x, y], bolum_basligi),
   ses/<blok>_<i>.mp3 + .json (sözcük zamanları), klip/<kare>.mp4 (+ <kare>__2.mp4 devam klibi), kare/<kare>.png, muzik/sakin.mp3, muzik/oyun.mp3
+senaryo.json "durgun_kareler": klip yerine kareden yavaş yakınlaşma kullanılacak kareler.
 Akış: açılış (başlık) -> her blok (bölüm başlığı varsa önce 3 sn başlık kartı) -> kapanış kartı.
   Blok görüntüsü: karenin klipleri art arda, blok süresine kesilir (kısa kalırsa son kare tutulur); ekran yazıları satırın/sözcüğün başladığı anda belirir, blok sonuna dek kalır.
   Ses: anlatım satırları sırayla; fon müziği konuşma sırasında kısılır (ducking), kartlarda yükselir; bölüme göre sakin/oyun müziği, geçişte çapraz geçiş.
@@ -68,13 +69,16 @@ def parca(i):
     z = Z[i]; cikti = os.path.join(GEC, f"{i:03d}.mp4"); d = z["sure"]
     if os.path.exists(cikti) and abs(sure(cikti) - d) < 0.05 and "--yeniden" not in sys.argv: return cikti
     gir, katman = [], []
+    if z["tur"] == "blok" and z["b"]["kare"] in S.get("durgun_kareler", []):     # klipte kamera çok kayıyorsa (sayma yazıları kaymasın) kareden yavaş yakınlaşma
+        g, fg = durgun(os.path.join(D, "kare", z["b"]["kare"] + ".png"), d); gir += g; n = 1
     if z["tur"] == "blok":
-        L = klipler(z["b"]["kare"]); assert L, "klip yok: " + z["b"]["kare"]
-        for f in L: gir += ["-i", f]
-        topl = sum(sure(f) for f in L)
-        fg = "".join(f"[{k}:v]{OLC},setpts=PTS-STARTPTS[c{k}];" for k in range(len(L))) + "".join(f"[c{k}]" for k in range(len(L))) + f"concat=n={len(L)}:v=1:a=0[cc];"
-        fg += f"[cc]tpad=stop_mode=clone:stop_duration={max(0, d - topl) + 0.5:.3f},trim=duration={d:.3f},setpts=PTS-STARTPTS,format=yuv420p[v0]"
-        n = len(L)
+        if not gir:
+            L = klipler(z["b"]["kare"]); assert L, "klip yok: " + z["b"]["kare"]
+            for f in L: gir += ["-i", f]
+            topl = sum(sure(f) for f in L)
+            fg = "".join(f"[{k}:v]{OLC},setpts=PTS-STARTPTS[c{k}];" for k in range(len(L))) + "".join(f"[c{k}]" for k in range(len(L))) + f"concat=n={len(L)}:v=1:a=0[cc];"
+            fg += f"[cc]tpad=stop_mode=clone:stop_duration={max(0, d - topl) + 0.5:.3f},trim=duration={d:.3f},setpts=PTS-STARTPTS,format=yuv420p[v0]"
+            n = len(L)
         for y in z["b"].get("yazi", []):
             konum = y[3].split(":"); s = z["satir"][int(konum[1])]
             t0 = s["t"] + (s["w"][int(konum[2])]["s"] if konum[0] == "kelime" else 0)

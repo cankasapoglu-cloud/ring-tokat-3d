@@ -154,7 +154,7 @@
   {
    "ad": "o_bahar",
    "prompt": "Early spring: snow melting on a hillside into a happy little stream that flows into a blue lake; first green grass and small white flowers appear; bright sun; no characters.",
-   "video": "The little stream flows and sparkles, melting snow drips, flowers sway gently. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "video": "The little stream flows and sparkles, melting snow drips, flowers sway gently. The kitten keeps his head up and his face fully visible; the beanie stays in place above the eyes. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
    "ref": [
     "yilbasi-ortak/kare/ana_1.png"
    ],
@@ -214,7 +214,7 @@
   {
    "ad": "o_sincap",
    "prompt": "A cute red squirrel in a snowy tree finds hazelnuts hidden in a hole in the trunk, holding one nut happily in its paws; snowy branches around.",
-   "video": "The squirrel pulls out a hazelnut, nibbles it happily and flicks its tail. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "video": "The squirrel pulls out a hazelnut, nibbles it happily and flicks its tail. The kitten keeps his own thin orange kitten tail with a cream tip; only the squirrel has a bushy tail. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
    "ref": [
     "yilbasi-ortak/kare/ana_1.png"
    ],
@@ -234,7 +234,7 @@
   {
    "ad": "o_eve",
    "prompt": "The orange kitten runs happily toward the warm glowing front door of a cozy house in the snow, the door open with warm light inside.",
-   "video": "The kitten runs up to the door happily, snow puffs under his feet. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "video": "The kitten runs up to the door happily, snow puffs under his feet. The kitten keeps facing the camera and his face stays fully visible; the beanie stays in place above the eyes. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
    "ref": [
     "yilbasi-ortak/kare/ana_1.png"
    ],
@@ -309,7 +309,7 @@
   {
    "ad": "o_kar_yagar",
    "prompt": "Heavy soft snowfall in a snowy garden; the orange kitten cheers with both paws up, snowflakes everywhere; grey-white sky.",
-   "video": "Snow falls thickly; the kitten cheers and spins happily. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "video": "Snow falls thickly; the kitten cheers and spins happily. The kitten stays facing the camera the whole time and does not turn around; his face stays fully visible. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
    "ref": [
     "yilbasi-ortak/kare/ana_1.png"
    ],
@@ -318,7 +318,7 @@
   {
    "ad": "o_kagit_katla",
    "prompt": "Evening at a cozy kitchen table with warm lamp light: the orange kitten folds a square sheet of white paper into a small triangle, Pıtır's mom sits beside him helping. Pıtır's mom looks exactly like the cream-and-orange cat with the blue neckerchief in the family reference image.",
-   "video": "The kitten folds the paper carefully while mom watches and smiles. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "video": "The kitten folds the paper carefully while mom watches and smiles. Both cats stay calm and keep their faces fully visible and unchanged; the beanie stays in place above the eyes. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
    "ref": [
     "yilbasi-ortak/kare/ana_1.png",
     "pitirin-ailesi/aile.png"
@@ -328,7 +328,7 @@
   {
    "ad": "o_kagit_kes",
    "prompt": "At the cozy table, Pıtır's mom carefully cuts small shapes into the folded white paper with small rounded children's scissors, while the orange kitten watches closely; small paper scraps on the table. Pıtır's mom looks exactly like the cream-and-orange cat with the blue neckerchief in the family reference image.",
-   "video": "Mom cuts a small shape slowly and carefully; the kitten watches attentively. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "video": "Mom cuts a small shape slowly and carefully; the kitten watches attentively. The mother cat keeps the small scissors low, near the paper on the table, away from her face. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
    "ref": [
     "yilbasi-ortak/kare/ana_1.png",
     "pitirin-ailesi/aile.png"
@@ -357,7 +357,7 @@
   {
    "ad": "o_kar_yeme",
    "prompt": "In the snowy garden, the brown owl gently shakes its head and lifts a wing like saying no, while the orange kitten, wearing red mittens, holds a handful of snow and nods understandingly. The owl, Bilge Baykuş, looks exactly like the owl in the owl reference image: a cute round brown owl with huge round yellow eyes, a cream face and belly, small ear tufts and a small orange beak; no clothes.",
-   "video": "The owl shakes its head kindly; the kitten nods and lets the snow fall from his mitten. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "video": "The owl shakes its head kindly; the kitten nods and lets the snow fall from his mitten. The snowball stays pure white; the mittens stay red. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
    "ref": [
     "yilbasi-ortak/kare/ana_1.png",
     "ogretici-01/baykus_ref.png"
@@ -393,6 +393,153 @@
     "ogretici-01/baykus_ref.png"
    ],
    "sure": 10
+  },
+  {
+   "ad": "o_pencere__2",
+   "prompt": "Close view from inside: the orange kitten presses his nose and both paws against the cold window glass, eyes wide with delight, looking out at a garden completely covered in fresh white snow, snowflakes falling.",
+   "video": "The kitten's eyes sparkle as he looks around outside; snowflakes drift past the glass. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_pencere__2.png",
+   "sure": 10
+  },
+  {
+   "ad": "o_baykus__2",
+   "prompt": "A snowy garden: a friendly cute brown owl sits on a snow-covered pine branch and greets the orange kitten, who looks up at it happily from the snow below. The owl, Bilge Baykuş, looks exactly like the owl in the owl reference image: a cute round brown owl with huge round yellow eyes, a cream face and belly, small ear tufts and a small orange beak; no clothes.",
+   "video": "The owl hoots softly, blinks its big eyes and lifts one wing to wave; the kitten waves back. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_baykus__2.png",
+   "sure": 10
+  },
+  {
+   "ad": "o_konusma__2",
+   "prompt": "The orange kitten and the friendly brown owl sit side by side on a snowy log in the garden, the owl explaining something with one wing raised like a teacher, the kitten listening attentively. The owl, Bilge Baykuş, looks exactly like the owl in the owl reference image: a cute round brown owl with huge round yellow eyes, a cream face and belly, small ear tufts and a small orange beak; no clothes.",
+   "video": "The owl gestures gently with its wing while talking; the kitten nods and listens. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_konusma__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_buhar__2",
+   "prompt": "Soft, wispy, translucent white curls of water vapor gently rise from the warm sunlit surface of a calm lake into the blue sky; very simple and clear illustration, no characters.",
+   "video": "Delicate wisps of vapor rise slowly and float upward into the sky. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_buhar__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_bulut__2",
+   "prompt": "A big fluffy white cloud forming in a blue sky, made of countless tiny sparkling water droplets that glitter in the light, shown in a cute magical way; simple illustration, no characters.",
+   "video": "Tiny droplets gather and the fluffy cloud slowly grows and puffs up. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_bulut__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_kartanesi__2",
+   "prompt": "One single huge, perfect, six-armed white snowflake exactly centered on a plain dark blue background, its six arms pointing up, upper-right, lower-right, down, lower-left and upper-left; glittering crystal details; nothing else in the picture.",
+   "video": "The snowflake glitters softly and rotates very slowly. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_kartanesi__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_iki_kartanesi__2",
+   "prompt": "Two big six-armed snowflakes side by side on a dark blue background, clearly different from each other in their branch patterns, both glittering; nothing else in the picture.",
+   "video": "Both snowflakes glitter and turn very slowly. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_iki_kartanesi__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_sessiz__2",
+   "prompt": "A quiet snowy forest with thick soft snow on every branch; the orange kitten stands still with one paw cupped behind his ear, listening to the silence with a gentle smile.",
+   "video": "Snow falls softly and silently; the kitten listens with a calm smile. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_sessiz__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_ayi__2",
+   "prompt": "A cozy snowy den under a big tree root: a cute brown bear sleeps peacefully curled up inside, snoring softly; snow covers the ground outside; peaceful and warm.",
+   "video": "The bear breathes slowly in deep sleep, snowflakes fall outside the den. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_ayi__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_kus__2",
+   "prompt": "The orange kitten and the brown owl next to a wooden bird feeder in a snowy garden; small colorful birds come to eat the seeds; Pıtır's mom stands beside them smiling. The owl, Bilge Baykuş, looks exactly like the owl in the owl reference image: a cute round brown owl with huge round yellow eyes, a cream face and belly, small ear tufts and a small orange beak; no clothes. Pıtır's mom looks exactly like the cream-and-orange cat with the blue neckerchief in the family reference image.",
+   "video": "Little birds hop onto the feeder and peck seeds; the kitten watches happily. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_kus__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_tabak__2",
+   "prompt": "A kitchen table: one ice cube sits on a small white plate; the orange kitten rests his chin on his paws at the table edge, watching it closely with curious eyes; cozy morning light.",
+   "video": "The kitten watches the ice cube closely, blinking and tilting his head. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_tabak__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_eridi_tabak__2",
+   "prompt": "The same kitchen table: the small white plate now has only a small puddle of water and a tiny bit of ice left; the orange kitten points at it amazed with his mouth open.",
+   "video": "The kitten points at the little puddle and looks amazed; light glints on the water. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_eridi_tabak__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_buzluk__2",
+   "prompt": "Pıtır's mom holds the freezer door open; inside on a little dish the ice cube is still solid and frosty; the orange kitten peeks in happily. Pıtır's mom looks exactly like the cream-and-orange cat with the blue neckerchief in the family reference image.",
+   "video": "Cold mist drifts gently out of the freezer; the kitten peeks in and smiles. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_buzluk__2.png",
+   "sure": 10
+  },
+  {
+   "ad": "o_kagit_katla__2",
+   "prompt": "Evening at a cozy kitchen table with warm lamp light: the orange kitten folds a square sheet of white paper into a small triangle, Pıtır's mom sits beside him helping. Pıtır's mom looks exactly like the cream-and-orange cat with the blue neckerchief in the family reference image.",
+   "video": "The kitten folds the paper carefully while mom watches and smiles. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_kagit_katla__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_kagit_ac__2",
+   "prompt": "The orange kitten proudly holds up a beautiful unfolded white paper snowflake with six arms in front of him, beaming; Pıtır's mom claps behind him. Pıtır's mom looks exactly like the cream-and-orange cat with the blue neckerchief in the family reference image.",
+   "video": "The kitten lifts the paper snowflake high and smiles proudly; mom claps. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_kagit_ac__2.png",
+   "sure": 10
+  },
+  {
+   "ad": "o_kar_yeme__2",
+   "prompt": "In the snowy garden, the brown owl gently shakes its head and lifts a wing like saying no, while the orange kitten, wearing red mittens, holds a handful of snow and nods understandingly. The owl, Bilge Baykuş, looks exactly like the owl in the owl reference image: a cute round brown owl with huge round yellow eyes, a cream face and belly, small ear tufts and a small orange beak; no clothes.",
+   "video": "The owl shakes its head kindly; the kitten nods and lets the snow fall from his mitten. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_kar_yeme__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_kardanadam_gunes__2",
+   "prompt": "Two cute snowmen in a garden: one stands in bright sunshine and is starting to melt a little with drops, the other stands in the cool blue shade of a tree and is perfectly fine; no characters.",
+   "video": "Sunlight shines on the left snowman and a few drops drip; the shady snowman stays still. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_kardanadam_gunes__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_bulut_soru__2",
+   "prompt": "The orange kitten lies on his back on soft snow looking up at big fluffy white clouds in a blue sky, smiling and pointing at a cloud.",
+   "video": "The clouds drift slowly across the sky; the kitten points and smiles. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_bulut_soru__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_kar_yagar__2",
+   "prompt": "Heavy soft snowfall in a snowy garden; the orange kitten cheers with both paws up, snowflakes everywhere; grey-white sky.",
+   "video": "Snow falls thickly; the kitten cheers and spins happily. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_kar_yagar__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_ozet__2",
+   "prompt": "Late afternoon in the snowy garden with a golden sky: the orange kitten and the brown owl sit together on a snowy bench, looking at each other happily. The owl, Bilge Baykuş, looks exactly like the owl in the owl reference image: a cute round brown owl with huge round yellow eyes, a cream face and belly, small ear tufts and a small orange beak; no clothes.",
+   "video": "The owl and the kitten smile at each other; snowflakes drift slowly. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_ozet__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_veda__2",
+   "prompt": "The orange kitten and the brown owl stand next to their finished snowman in the snowy garden, both waving goodbye to the viewer with big smiles; warm house lights behind. The owl, Bilge Baykuş, looks exactly like the owl in the owl reference image: a cute round brown owl with huge round yellow eyes, a cream face and belly, small ear tufts and a small orange beak; no clothes.",
+   "video": "Both wave goodbye happily; snow falls gently. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_veda__2.png",
+   "sure": 6
   }
  ]
 }

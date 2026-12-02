@@ -966,5 +966,9 @@
     ]
    ]
   }
+ ],
+ "durgun_kareler": [
+  "o_kartanesi",
+  "o_kristal"
  ]
 }
