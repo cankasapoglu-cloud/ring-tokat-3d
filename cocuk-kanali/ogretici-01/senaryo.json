@@ -1,14 +1,14 @@
 {
  "baslik": "Pıtır Soruyor: Kar Nereden Gelir?",
  "sesler": {
-  "A": "KAGDtM2gzDrjWlUp2KNe",
-  "P": "rtnDjO8siSxeTEeTVczO",
-  "B": "MuOq11XzQTthwLhmGZ2V"
+  "A": "NNn9dv8zq2kUo7d3JSGG",
+  "P": "n7Wi4g1bhpw4Bs8HK5ph",
+  "B": "j9K9HnBcmgA6xNWqjlX0"
  },
  "ses_adlari": {
-  "A": "Deniz - Soft, Friendly Narrator (anlatıcı)",
-  "P": "Gözde (Pıtır)",
-  "B": "Nihat - The Timeless Narrator (Bilge Baykuş)"
+  "A": "Derya - Dynamic and Friendly Narrator (anlatıcı)",
+  "P": "Gigi - Cute, Peppy, Energetic (Pıtır)",
+  "B": "Emin - Epic Historical Narrative (Bilge Baykuş)"
  },
  "not": "Satır: [konuşan, metin, sonra bekleme sn]. Yazı: [anahtar, metin, renk, 'satir:i' ya da 'kelime:i:k' (i. satırın k. sözcüğü), x, y]; x,y yoksa alt bant. Sahne: kare adı; uzun bölümde aynı karenin klip çeşitleri sırayla kullanılır. bolum_basligi: bölümün başında 2,5 sn müzikle büyük başlık.",
  "bolumler": [
@@ -849,7 +849,7 @@
     ],
     [
      "P",
-     "Kar!",
+     "Kar yağar!",
      0.3
     ],
     [

@@ -5,7 +5,7 @@
   1.0,
   false,
   "Merhaba çocuklar! Bugün Pıtır'ın aklında kocaman bir soru var.",
-  "Merhaba çocuklar. Bugün Pıtır'ın aklında kocaman bir soru var."
+  "Merhaba çocuklar, bugün Pıtır'ın aklında kocaman bir soru var."
  ],
  [
   "b01_1",
@@ -61,7 +61,7 @@
   1.0,
   false,
   "Ne kadar güzel!",
-  "Ne kadar güzel."
+  "Ne kadar güzel!"
  ],
  [
   "b05_0",
@@ -85,7 +85,7 @@
   1.0,
   false,
   "Günaydın Pıtır! Kar tanen eridi, değil mi?",
-  "Günaydın Pıtır. Kar tanen eridi, değil mi?"
+  "Günaydın, Pıtır. Kar tanen eridi, değil mi?"
  ],
  [
   "b06_2",
@@ -101,7 +101,7 @@
   1.0,
   false,
   "Bilirim tabii. Gel, birlikte keşfedelim!",
-  "Bilirim tabii. Gel, birlikte keşfedelim."
+  "Bilirim tabii. Gel birlikte keşfedelim."
  ],
  [
   "b07_0",
@@ -130,10 +130,10 @@
  [
   "b08_0",
   "B",
-  1.0,
+  0.9,
   false,
   "Her şey güneşle başlar. Güneş; denizleri, gölleri ve nehirleri ısıtır.",
-  "Her şey güneşle başlar. Güneş denizleri, gölleri ve nehirleri ısıtır."
+  "Her şey güneşte başlar. Güneş denizleri, gölleri ve nehirleri ısıtır."
  ],
  [
   "b09_0",
@@ -205,7 +205,7 @@
   1.0,
   false,
   "Ama hava çok, çok soğuksa, damlacıklar donar ve minik buz kristallerine dönüşür.",
-  "Ama hava çok çok soğuksa damlacıklar donar ve minik buz kristallerine dönüşür."
+  "Ama hava çok, çok soğuksa damlacıklar donar ve minik buz kristallerine dönüşür."
  ],
  [
   "b13_1",
@@ -213,7 +213,7 @@
   1.0,
   false,
   "Brrr! Buz kristali!",
-  "Brrr! Buz kristali."
+  "Brrr! Buz kristali!"
  ],
  [
   "b14_0",
@@ -253,7 +253,7 @@
   1.0,
   false,
   "İlkbaharda kar erir, su olur ve yeniden göllere, denizlere akar. Sonra hikâye baştan başlar. Buna su döngüsü denir.",
-  "İlkbaharda kar erir, su olur ve yeniden göllere, denizlere akar. Sonra hikâye baştan başlar. Buna su döngüsü denir."
+  "İlkbaharda kar erir, su olur ve yeniden göllere, denizlere akar. Sonra hikaye baştan başlar. Buna su döngüsü denir."
  ],
  [
   "b18_0",
@@ -290,10 +290,10 @@
  [
   "b20_0",
   "B",
-  0.727,
+  1.0,
   false,
   "Kar tanelerinin hep altı kolu vardır.",
-  "Kartanelerinin hep altı kolu vardır."
+  "Kar tanelerinin hep altı kolu vardır."
  ],
  [
   "b20_1",
@@ -309,7 +309,7 @@
   1.0,
   false,
   "Evet! Ama bak, şekilleri birbirinden farklı. Her kar tanesi kendine özgüdür, tıpkı senin gibi.",
-  "Evet ama bak, şekilleri birbirinden farklı. Her kar tanesi kendine özgüdür, tıpkı senin gibi."
+  "Evet. Ama bak, şekilleri birbirinden farklı. Her kar tanesi kendine özgüdür. Tıpkı senin gibi."
  ],
  [
   "b20a_0",
@@ -338,10 +338,10 @@
  [
   "b20b_1",
   "P",
-  1.0,
+  0.833,
   false,
   "Şşş... Gerçekten de her yer sessiz.",
-  "Şşş! Gerçekten de her yer sessiz."
+  "Şşşt, gerçekten de her yer sessiz."
  ],
  [
   "h1_0",
@@ -482,10 +482,10 @@
  [
   "e1_0",
   "A",
-  1.0,
+  0.909,
   false,
   "Akşam olunca Pıtır, annesiyle birlikte kâğıttan kar tanesi yapmaya karar verdi.",
-  "Akşam olunca Pıtır, annesiyle birlikte kâğıttan kar tanesi yapmaya karar verdi."
+  "Akşam olunca Peter, annesiyle birlikte kâğıttan kar tanesi yapmaya karar verdi."
  ],
  [
   "e1_1",
@@ -493,7 +493,7 @@
   1.0,
   false,
   "Önce beyaz kâğıdı ikiye katlıyoruz. Sonra bir daha, bir daha.",
-  "Önce beyaz kağıdı ikiye katlıyoruz. Sonra bir daha, bir daha."
+  "Önce beyaz kâğıdı ikiye katlıyoruz. Sonra bir daha, bir daha."
  ],
  [
   "e2_0",
@@ -530,10 +530,10 @@
  [
   "g1_0",
   "B",
-  1.0,
+  0.923,
   false,
   "Karda oynamak çok eğlencelidir. Ama önce sıcacık giyinmeliyiz: bere, atkı, eldiven ve bot.",
-  "Karda oynamak çok eğlencelidir ama önce sıcacık giyinmeliyiz. Bere, atkı, eldiven ve bot."
+  "Kart oynamak çok eğlencelidir ama önce sıcacık giyinmeliyiz. Bere, atkı, eldiven ve bot."
  ],
  [
   "g1_1",
@@ -557,7 +557,7 @@
   1.0,
   false,
   "Tamam Bilge Baykuş, söz!",
-  "Tamam Bilge Baykuş, söz."
+  "Tamam, Bilge Baykuş, söz."
  ],
  [
   "b26_0",
@@ -578,10 +578,10 @@
  [
   "b27_1",
   "P",
-  0.0,
+  1.0,
   false,
   "Güneşte!",
-  "Güneş'te."
+  "Güneşte."
  ],
  [
   "b27_2",
@@ -605,7 +605,7 @@
   1.0,
   false,
   "Su damlacıklarından!",
-  "Su damlacıklarından."
+  "Su damlacıklarından..."
  ],
  [
   "b28_2",
@@ -626,10 +626,10 @@
  [
   "b29_1",
   "P",
-  1.0,
+  0.5,
   false,
-  "Kar!",
-  "Kar!"
+  "Kar yağar!",
+  "Kar yağıyor."
  ],
  [
   "b29_2",
@@ -677,7 +677,7 @@
   1.0,
   false,
   "Erir ve su olur!",
-  "erir ve su olur."
+  "Erir ve su olur."
  ],
  [
   "q5_2",
