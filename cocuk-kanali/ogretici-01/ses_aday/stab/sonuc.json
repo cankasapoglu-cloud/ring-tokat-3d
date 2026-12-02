@@ -1,0 +1,130 @@
+[
+ [
+  "P",
+  0.0,
+  3.2158210756059513,
+  0.7692307692307693,
+  "b19_1_s0.0.mp3",
+  "Bir, iki, üç, dört, beş, altı."
+ ],
+ [
+  "P",
+  0.5,
+  6.8012243440568145,
+  0.7692307692307693,
+  "b19_1_s0.5.mp3",
+  "Bir, iki, üç, dört, beş, altı."
+ ],
+ [
+  "P",
+  0.0,
+  3.6720616700814266,
+  1.0,
+  "b07_1_s0.0.mp3",
+  "Yani kar sudan mı yapılmış?"
+ ],
+ [
+  "P",
+  0.5,
+  3.2626006708996886,
+  1.0,
+  "b07_1_s0.5.mp3",
+  "Yani kar sudan mı yapılmış?"
+ ],
+ [
+  "P",
+  0.0,
+  2.6942447235368174,
+  1.0,
+  "b09_1_s0.0.mp3",
+  "Su buharı, hani sıcak çorbanın üstünden yükselen buhar gibi mi?"
+ ],
+ [
+  "P",
+  0.5,
+  8.731091150790379,
+  0.9,
+  "b09_1_s0.5.mp3",
+  "Su buharı. Hani sıcak çorban üstünden yükselen buhar gibi mi?"
+ ],
+ [
+  "P",
+  0.0,
+  3.1771362100096407,
+  1.0,
+  "h1_0_s0.0.mp3",
+  "Bilge baykuş, hayvanlar karda ne yapar?"
+ ],
+ [
+  "P",
+  0.5,
+  3.235956515305222,
+  1.0,
+  "h1_0_s0.5.mp3",
+  "Bilge Baykuş, hayvanlar karda ne yapar?"
+ ],
+ [
+  "B",
+  0.0,
+  4.6888483415930295,
+  1.0,
+  "h1_1_s0.0.mp3",
+  "Bazıları uyur. Ayılar kış boyunca sıcak inlerinde uzun bir kış uykusuna yatar."
+ ],
+ [
+  "B",
+  0.5,
+  2.970264339740469,
+  1.0,
+  "h1_1_s0.5.mp3",
+  "Bazıları uyur. Ayılar kış boyunca sıcak inlerinde uzun bir kış uykusuna yatar."
+ ],
+ [
+  "B",
+  0.0,
+  2.5979740929722723,
+  1.0,
+  "g2_0_s0.0.mp3",
+  "Bir de şunu unutma: Kar ne kadar temiz görünse de onu yememeliyiz. Eve dönünce ıslak giysilerimizi değiştirip ellerimizi yıkarız."
+ ],
+ [
+  "B",
+  0.5,
+  3.780806713954579,
+  1.0,
+  "g2_0_s0.5.mp3",
+  "Bir de şunu unutma: Kar ne kadar temiz görünse de onu yememeliyiz. Eve dönünce ıslak giysilerimizi değiştirip ellerimizi yıkarız."
+ ],
+ [
+  "B",
+  0.0,
+  3.3703692511190653,
+  1.0,
+  "e3_1_s0.0.mp3",
+  "Ne güzel. Seninki de tıpkı gerçek kar taneleri gibi altı kollu olmuş."
+ ],
+ [
+  "B",
+  0.5,
+  3.9211530536107952,
+  1.0,
+  "e3_1_s0.5.mp3",
+  "Ne güzel. Seninki de tıpkı gerçek kar taneleri gibi altı kollu olmuş."
+ ],
+ [
+  "B",
+  0.0,
+  3.605036600214883,
+  1.0,
+  "b07_2_s0.0.mp3",
+  "Evet, kar da yağmur da bulut da aslında hep sudur."
+ ],
+ [
+  "B",
+  0.5,
+  3.875513820974139,
+  1.0,
+  "b07_2_s0.5.mp3",
+  "Evet, kar da yağmur da bulut da aslında hep sudur."
+ ]
+]

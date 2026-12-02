@@ -1,14 +1,14 @@
 {
  "baslik": "Pıtır Soruyor: Kar Nereden Gelir?",
  "sesler": {
-  "A": "2w5twzryiFg9VNnXphRP",
-  "P": "pDx8Z50wrzWlatwIixrm",
-  "B": "SzZQNegufmCDR5ddzTaO"
+  "A": "KAGDtM2gzDrjWlUp2KNe",
+  "P": "rtnDjO8siSxeTEeTVczO",
+  "B": "MuOq11XzQTthwLhmGZ2V"
  },
  "ses_adlari": {
-  "A": "Anlatıcı (Deniz)",
-  "P": "Pıtır (Zuu)",
-  "B": "Bilge Baykuş (Aras)"
+  "A": "Deniz - Soft, Friendly Narrator (anlatıcı)",
+  "P": "Gözde (Pıtır)",
+  "B": "Nihat - The Timeless Narrator (Bilge Baykuş)"
  },
  "not": "Satır: [konuşan, metin, sonra bekleme sn]. Yazı: [anahtar, metin, renk, 'satir:i' ya da 'kelime:i:k' (i. satırın k. sözcüğü), x, y]; x,y yoksa alt bant. Sahne: kare adı; uzun bölümde aynı karenin klip çeşitleri sırayla kullanılır. bolum_basligi: bölümün başında 2,5 sn müzikle büyük başlık.",
  "bolumler": [
@@ -970,5 +970,6 @@
  "durgun_kareler": [
   "o_kartanesi",
   "o_kristal"
- ]
+ ],
+ "ses_modeli": "eleven_v3"
 }

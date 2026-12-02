@@ -1,0 +1,722 @@
+[
+ [
+  "b01_0",
+  "A",
+  1.0,
+  false,
+  "Merhaba çocuklar! Bugün Pıtır'ın aklında kocaman bir soru var.",
+  "Merhaba çocuklar. Bugün Pıtır'ın aklında kocaman bir soru var."
+ ],
+ [
+  "b01_1",
+  "P",
+  1.0,
+  false,
+  "Kar nereden geliyor?",
+  "Kar nereden geliyor?"
+ ],
+ [
+  "b02_0",
+  "A",
+  1.0,
+  false,
+  "Pıtır sabah uyandı ve pencereden dışarı baktı. Her yer bembeyazdı!",
+  "Pıtır sabah uyandı ve pencereden dışarı baktı. Her yer bembeyazdı."
+ ],
+ [
+  "b02_1",
+  "P",
+  1.0,
+  false,
+  "Vay! Bütün gece kar yağmış. Ama bu kar nereden geldi? Gökyüzünde kocaman bir kar deposu mu var?",
+  "Vay! Bütün gece kar yağmış. Ama bu kar nereden geldi? Gökyüzünde kocaman bir kar deposu mu var?"
+ ],
+ [
+  "b03_0",
+  "A",
+  1.0,
+  false,
+  "Pıtır kırmızı atkısını taktı, beresini giydi ve bahçeye koştu.",
+  "Pıtır kırmızı atkısını taktı, beresini giydi ve bahçeye koştu."
+ ],
+ [
+  "b03_1",
+  "P",
+  1.0,
+  false,
+  "Bir kar tanesi yakalayacağım!",
+  "Bir kar tanesi yakalayacağım."
+ ],
+ [
+  "b04_0",
+  "A",
+  1.0,
+  false,
+  "Minicik bir kar tanesi, Pıtır'ın patisine kondu.",
+  "Minicik bir kar tanesi Pıtır'ın patisine kondu."
+ ],
+ [
+  "b04_1",
+  "P",
+  1.0,
+  false,
+  "Ne kadar güzel!",
+  "Ne kadar güzel."
+ ],
+ [
+  "b05_0",
+  "P",
+  1.0,
+  false,
+  "Ama dur! Nereye gitti? Kar tanesi su oldu!",
+  "Ama dur, nereye gitti? Kar tanesi su oldu."
+ ],
+ [
+  "b06_0",
+  "A",
+  1.0,
+  false,
+  "Tam o sırada, çam ağacının dalından bir ses geldi.",
+  "Tam o sırada çam ağacının dalından bir ses geldi."
+ ],
+ [
+  "b06_1",
+  "B",
+  1.0,
+  false,
+  "Günaydın Pıtır! Kar tanen eridi, değil mi?",
+  "Günaydın Pıtır. Kar tanen eridi, değil mi?"
+ ],
+ [
+  "b06_2",
+  "P",
+  1.0,
+  false,
+  "Evet, Bilge Baykuş! Kar nereden geliyor, sen biliyor musun?",
+  "Evet, Bilge Baykuş. Kar nereden geliyor, sen biliyor musun?"
+ ],
+ [
+  "b06_3",
+  "B",
+  1.0,
+  false,
+  "Bilirim tabii. Gel, birlikte keşfedelim!",
+  "Bilirim tabii. Gel, birlikte keşfedelim."
+ ],
+ [
+  "b07_0",
+  "B",
+  1.0,
+  false,
+  "Kar tanesi aslında donmuş sudur. Patin sıcak olduğu için kar tanesi eridi ve yeniden su oldu.",
+  "Kar tanesi aslında donmuş sudur. Patin sıcak olduğu için kar tanesi eridi ve yeniden su oldu."
+ ],
+ [
+  "b07_1",
+  "P",
+  1.0,
+  false,
+  "Yani kar, sudan mı yapılmış?",
+  "Yani kar sudan mı yapılmış?"
+ ],
+ [
+  "b07_2",
+  "B",
+  1.0,
+  false,
+  "Evet! Kar da, yağmur da, bulut da aslında hep sudur.",
+  "Evet, kar da yağmur da bulut da aslında hep sudur."
+ ],
+ [
+  "b08_0",
+  "B",
+  1.0,
+  false,
+  "Her şey güneşle başlar. Güneş; denizleri, gölleri ve nehirleri ısıtır.",
+  "Her şey güneşle başlar. Güneş denizleri, gölleri ve nehirleri ısıtır."
+ ],
+ [
+  "b09_0",
+  "B",
+  1.0,
+  false,
+  "Isınan su, gözle göremeyeceğimiz kadar minik parçalara ayrılır ve havaya yükselir. Buna su buharı denir.",
+  "Isınan su gözle göremeyeceğimiz kadar minik parçalara ayrılır ve havaya yükselir. Buna su buharı denir."
+ ],
+ [
+  "b09_1",
+  "P",
+  1.0,
+  false,
+  "Su buharı... Hani sıcak çorbanın üstünden yükselen buhar gibi mi?",
+  "Su buharı. Hani sıcak çorbanın üstünden yükselen buhar gibi mi?"
+ ],
+ [
+  "b09_2",
+  "B",
+  1.0,
+  false,
+  "Aynen öyle!",
+  "Aynen öyle."
+ ],
+ [
+  "b10_0",
+  "A",
+  1.0,
+  false,
+  "Su buharı yukarı, daha yukarı, en yukarıya çıkar. Gökyüzünün yukarısı çok soğuktur.",
+  "Su buharı yukarı, daha yukarı, en yukarıya çıkar. Gökyüzünün yukarısı çok soğuktur."
+ ],
+ [
+  "b11_0",
+  "B",
+  1.0,
+  false,
+  "Soğukta su buharı birleşir, minicik damlacıklar olur. Milyonlarca damlacık bir araya gelince ne olur dersin?",
+  "Soğukta su buharı birleşir, minicik damlacıklar olur. Milyonlarca damlacık bir araya gelince ne olur dersin?"
+ ],
+ [
+  "b11_1",
+  "P",
+  1.0,
+  false,
+  "Bulut!",
+  "Bulut."
+ ],
+ [
+  "b11_2",
+  "B",
+  1.0,
+  false,
+  "Bravo Pıtır! Bulutlar, minicik su damlacıklarından yapılmıştır.",
+  "Bravo, Pıtır. Bulutlar minicik su damlacıklarından yapılmıştır."
+ ],
+ [
+  "b12_0",
+  "B",
+  1.0,
+  false,
+  "Hava ılıksa, damlacıklar büyür, ağırlaşır ve yağmur olarak yağar.",
+  "Hava ılıksa damlacıklar büyür, ağırlaşır ve yağmur olarak yağar."
+ ],
+ [
+  "b13_0",
+  "B",
+  1.0,
+  false,
+  "Ama hava çok, çok soğuksa, damlacıklar donar ve minik buz kristallerine dönüşür.",
+  "Ama hava çok çok soğuksa damlacıklar donar ve minik buz kristallerine dönüşür."
+ ],
+ [
+  "b13_1",
+  "P",
+  1.0,
+  false,
+  "Brrr! Buz kristali!",
+  "Brrr! Buz kristali."
+ ],
+ [
+  "b14_0",
+  "A",
+  1.0,
+  false,
+  "Buz kristalleri bulutun içinde büyür ve birbirine tutunur. Sonunda o kadar ağırlaşırlar ki bulut onları taşıyamaz.",
+  "Buz kristalleri bulutun içinde büyür ve birbirine tutunur. Sonunda o kadar ağırlaşırlar ki bulut onları taşıyamaz."
+ ],
+ [
+  "b15_0",
+  "A",
+  1.0,
+  false,
+  "Ve kar taneleri, yavaş yavaş, dans ederek yere iner.",
+  "Ve kar taneleri yavaş yavaş dans ederek yere iner."
+ ],
+ [
+  "b15_1",
+  "P",
+  1.0,
+  false,
+  "İşte kar böyle yağıyormuş!",
+  "İşte kar böyle yağıyormuş."
+ ],
+ [
+  "b16_0",
+  "B",
+  1.0,
+  false,
+  "Hadi bir kez daha söyleyelim: Güneş suyu ısıtır. Su buharı yükselir. Bulut olur. Soğukta donar. Ve kar yağar.",
+  "Hadi bir kez daha söyleyelim. Güneş suyu ısıtır, su buharı yükselir, bulut olur, soğukta donar ve kar yağar."
+ ],
+ [
+  "b17_0",
+  "B",
+  1.0,
+  false,
+  "İlkbaharda kar erir, su olur ve yeniden göllere, denizlere akar. Sonra hikâye baştan başlar. Buna su döngüsü denir.",
+  "İlkbaharda kar erir, su olur ve yeniden göllere, denizlere akar. Sonra hikâye baştan başlar. Buna su döngüsü denir."
+ ],
+ [
+  "b18_0",
+  "B",
+  1.0,
+  false,
+  "Şimdi sana bir sır vereyim. Gel, şu kar tanesine büyüteçle bakalım.",
+  "Şimdi sana bir sır vereyim. Gel, şu kar tanesine büyüteçle bakalım."
+ ],
+ [
+  "b18_1",
+  "P",
+  1.0,
+  false,
+  "Kocaman görünüyor!",
+  "Kocaman görünüyor."
+ ],
+ [
+  "b19_0",
+  "B",
+  1.0,
+  false,
+  "Kar tanesinin kollarını birlikte sayalım mı?",
+  "Kar tanesinin kollarını birlikte sayalım mı?"
+ ],
+ [
+  "b19_1",
+  "P",
+  0.769,
+  false,
+  "Bir. İki. Üç. Dört. Beş. Altı!",
+  "Bir, iki, üç, dört, beş, altı."
+ ],
+ [
+  "b20_0",
+  "B",
+  0.727,
+  false,
+  "Kar tanelerinin hep altı kolu vardır.",
+  "Kartanelerinin hep altı kolu vardır."
+ ],
+ [
+  "b20_1",
+  "P",
+  1.0,
+  false,
+  "Hepsinin mi?",
+  "Hepsinin mi?"
+ ],
+ [
+  "b20_2",
+  "B",
+  1.0,
+  false,
+  "Evet! Ama bak, şekilleri birbirinden farklı. Her kar tanesi kendine özgüdür, tıpkı senin gibi.",
+  "Evet ama bak, şekilleri birbirinden farklı. Her kar tanesi kendine özgüdür, tıpkı senin gibi."
+ ],
+ [
+  "b20a_0",
+  "P",
+  1.0,
+  false,
+  "Peki kar neden bembeyaz?",
+  "Peki, kar neden bembeyaz?"
+ ],
+ [
+  "b20a_1",
+  "B",
+  1.0,
+  false,
+  "Kar taneleri güneşin ışığını her yöne saçar. Bu yüzden kar, ışıl ışıl beyaz görünür.",
+  "Kar taneleri güneşin ışığını her yöne saçar. Bu yüzden kar ışıl ışıl beyaz görünür."
+ ],
+ [
+  "b20b_0",
+  "A",
+  1.0,
+  false,
+  "Karlı bir günde ortalık çok sessizdir. Çünkü yumuşacık kar, sesleri bir yorgan gibi yutar.",
+  "Karlı bir günde ortalık çok sessizdir. Çünkü yumuşacık kar, sesleri bir yorgan gibi yutar."
+ ],
+ [
+  "b20b_1",
+  "P",
+  1.0,
+  false,
+  "Şşş... Gerçekten de her yer sessiz.",
+  "Şşş! Gerçekten de her yer sessiz."
+ ],
+ [
+  "h1_0",
+  "P",
+  1.0,
+  false,
+  "Bilge Baykuş, hayvanlar karda ne yapar?",
+  "Bilge Baykuş, hayvanlar karda ne yapar?"
+ ],
+ [
+  "h1_1",
+  "B",
+  1.0,
+  false,
+  "Bazıları uyur! Ayılar, kış boyunca sıcak inlerinde uzun bir kış uykusuna yatar.",
+  "Bazıları uyur. Ayılar kış boyunca sıcak inlerinde uzun bir kış uykusuna yatar."
+ ],
+ [
+  "h2_0",
+  "B",
+  1.0,
+  false,
+  "Sincaplar ise sonbaharda fındık ve cevizleri saklar. Karlı günlerde de sakladıkları yiyecekleri bulup yer.",
+  "Sincaplar ise sonbaharda fındık ve cevizleri saklar. Karlı günlerde de sakladıkları yiyecekleri bulup yer."
+ ],
+ [
+  "h3_0",
+  "B",
+  1.0,
+  false,
+  "Kuşlar için kışın yiyecek bulmak zordur. Biz de onlara yardım edebiliriz.",
+  "Kuşlar için kışın yiyecek bulmak zordur. Biz de onlara yardım edebiliriz."
+ ],
+ [
+  "h3_1",
+  "P",
+  1.0,
+  false,
+  "Ben de kuşlara yem koyacağım!",
+  "Ben de kuşlara yem koyacağım."
+ ],
+ [
+  "h3_2",
+  "A",
+  1.0,
+  false,
+  "Pıtır, bir büyüğüyle birlikte bahçedeki yemliğe tohum koydu. Kuşlar hemen geldi.",
+  "Pıtır, bir büyüğüyle birlikte bahçedeki yemliğe tohum koydu. Kuşlar hemen geldi."
+ ],
+ [
+  "b21_0",
+  "A",
+  1.0,
+  false,
+  "Pıtır eve koştu. Annesine anlatacak çok şeyi vardı.",
+  "Pıtır eve koştu. Annesine anlatacak çok şeyi vardı."
+ ],
+ [
+  "b21_1",
+  "P",
+  1.0,
+  false,
+  "Anne! Bir deney yapabilir miyiz?",
+  "Anne, bir deney yapabilir miyiz?"
+ ],
+ [
+  "b22_0",
+  "A",
+  1.0,
+  false,
+  "Annesi gülümsedi ve buzluktan iki buz küpü çıkardı.",
+  "Annesi gülümsedi ve buzluktan iki buz küpü çıkardı."
+ ],
+ [
+  "b23_0",
+  "A",
+  1.0,
+  false,
+  "Bir buz küpünü masadaki tabağa koydular, öbürünü yeniden buzluğa.",
+  "Bir buz küpünü masadaki tabağa koydular, öbürünü yeniden buzluğa."
+ ],
+ [
+  "b23_1",
+  "P",
+  1.0,
+  false,
+  "Hangisi önce erir acaba?",
+  "Hangisi önce erir acaba?"
+ ],
+ [
+  "b23_2",
+  "A",
+  1.0,
+  false,
+  "Siz ne dersiniz çocuklar? Masadaki mi, buzluktaki mi?",
+  "Siz ne dersiniz çocuklar? Masadaki mi, buzluktaki mi?"
+ ],
+ [
+  "b24_0",
+  "A",
+  1.0,
+  false,
+  "Biraz bekleyelim.",
+  "Biraz bekleyelim."
+ ],
+ [
+  "b24_1",
+  "P",
+  1.0,
+  false,
+  "Bakın! Masadaki buz eriyip su oldu.",
+  "Bakın, masadaki buz eriyip su oldu."
+ ],
+ [
+  "b25_0",
+  "P",
+  1.0,
+  false,
+  "Buzluktaki ise hâlâ buz!",
+  "Buzluktaki ise hâlâ buz."
+ ],
+ [
+  "b25_1",
+  "A",
+  1.0,
+  false,
+  "Çünkü oda sıcak, buzluk soğuk. Kar ve buz, sıcakta erir; soğukta donar.",
+  "Çünkü oda sıcak, buzluk soğuk. Kar ve buz sıcakta erir, soğukta donar."
+ ],
+ [
+  "b25_2",
+  "A",
+  1.0,
+  false,
+  "Bu deneyi siz de evde yapabilirsiniz; ama mutlaka bir büyüğünüzle birlikte.",
+  "Bu deneyi siz de evde yapabilirsiniz ama mutlaka bir büyüğünüzle birlikte."
+ ],
+ [
+  "e1_0",
+  "A",
+  1.0,
+  false,
+  "Akşam olunca Pıtır, annesiyle birlikte kâğıttan kar tanesi yapmaya karar verdi.",
+  "Akşam olunca Pıtır, annesiyle birlikte kâğıttan kar tanesi yapmaya karar verdi."
+ ],
+ [
+  "e1_1",
+  "P",
+  1.0,
+  false,
+  "Önce beyaz kâğıdı ikiye katlıyoruz. Sonra bir daha, bir daha.",
+  "Önce beyaz kağıdı ikiye katlıyoruz. Sonra bir daha, bir daha."
+ ],
+ [
+  "e2_0",
+  "A",
+  1.0,
+  false,
+  "Kenarlarından küçük şekiller kesiyoruz. Makası kullanırken mutlaka bir büyüğümüz yanımızda olmalı.",
+  "Kenarlarından küçük şekiller kesiyoruz. Makası kullanırken mutlaka bir büyüğümüz yanımızda olmalı."
+ ],
+ [
+  "e3_0",
+  "P",
+  0.667,
+  false,
+  "Şimdi yavaşça açıyorum... Tadaa!",
+  "Şimdi yavaşça açıyorum. Ta da!"
+ ],
+ [
+  "e3_1",
+  "B",
+  1.0,
+  false,
+  "Ne güzel! Seninki de tıpkı gerçek kar taneleri gibi altı kollu olmuş.",
+  "Ne güzel. Seninki de tıpkı gerçek kar taneleri gibi altı kollu olmuş."
+ ],
+ [
+  "e3_2",
+  "A",
+  1.0,
+  false,
+  "Siz de evde, bir büyüğünüzle birlikte kendi kar tanenizi yapabilirsiniz.",
+  "Siz de evde bir büyüğünüzle birlikte kendi kar tanenizi yapabilirsiniz."
+ ],
+ [
+  "g1_0",
+  "B",
+  1.0,
+  false,
+  "Karda oynamak çok eğlencelidir. Ama önce sıcacık giyinmeliyiz: bere, atkı, eldiven ve bot.",
+  "Karda oynamak çok eğlencelidir ama önce sıcacık giyinmeliyiz. Bere, atkı, eldiven ve bot."
+ ],
+ [
+  "g1_1",
+  "P",
+  1.0,
+  false,
+  "Ben hazırım!",
+  "Ben hazırım."
+ ],
+ [
+  "g2_0",
+  "B",
+  1.0,
+  false,
+  "Bir de şunu unutma: Kar ne kadar temiz görünse de onu yememeliyiz. Eve dönünce ıslak giysilerimizi değiştirip ellerimizi yıkarız.",
+  "Bir de şunu unutma: Kar ne kadar temiz görünse de onu yememeliyiz. Eve dönünce ıslak giysilerimizi değiştirip ellerimizi yıkarız."
+ ],
+ [
+  "g2_1",
+  "P",
+  1.0,
+  false,
+  "Tamam Bilge Baykuş, söz!",
+  "Tamam Bilge Baykuş, söz."
+ ],
+ [
+  "b26_0",
+  "B",
+  1.0,
+  false,
+  "Şimdi bir oyun oynayalım! Ben soracağım, siz cevap vereceksiniz.",
+  "Şimdi bir oyun oynayalım. Ben soracağım, siz cevap vereceksiniz."
+ ],
+ [
+  "b27_0",
+  "B",
+  1.0,
+  false,
+  "Birinci soru: Kardan adam güneşte mi daha çabuk erir, gölgede mi?",
+  "Birinci soru: Kardan adam güneşte mi daha çabuk erir, gölgede mi?"
+ ],
+ [
+  "b27_1",
+  "P",
+  0.0,
+  false,
+  "Güneşte!",
+  "Güneş'te."
+ ],
+ [
+  "b27_2",
+  "B",
+  1.0,
+  false,
+  "Doğru! Güneş kardan adamı ısıtır.",
+  "Doğru. Güneş kardan adamı ısıtır."
+ ],
+ [
+  "b28_0",
+  "B",
+  1.0,
+  false,
+  "İkinci soru: Bulutlar neyden yapılmıştır? Taştan mı, minicik su damlacıklarından mı?",
+  "İkinci soru: Bulutlar neyden yapılmıştır? Taştan mı, minicik su damlacıklarından mı?"
+ ],
+ [
+  "b28_1",
+  "P",
+  1.0,
+  false,
+  "Su damlacıklarından!",
+  "Su damlacıklarından."
+ ],
+ [
+  "b28_2",
+  "B",
+  1.0,
+  false,
+  "Harika!",
+  "Harika."
+ ],
+ [
+  "b29_0",
+  "B",
+  1.0,
+  false,
+  "Üçüncü soru: Hava çok soğuksa bulutlardan ne yağar? Yağmur mu, kar mı?",
+  "Üçüncü soru: Hava çok soğuksa bulutlardan ne yağar? Yağmur mu, kar mı?"
+ ],
+ [
+  "b29_1",
+  "P",
+  1.0,
+  false,
+  "Kar!",
+  "Kar!"
+ ],
+ [
+  "b29_2",
+  "B",
+  1.0,
+  false,
+  "Bravo!",
+  "Bravo."
+ ],
+ [
+  "q4_0",
+  "B",
+  1.0,
+  false,
+  "Dördüncü soru: Bir kar tanesinin kaç kolu vardır?",
+  "Dördüncü soru: Bir kar tanesinin kaç kolu vardır?"
+ ],
+ [
+  "q4_1",
+  "P",
+  1.0,
+  false,
+  "Altı!",
+  "Altı."
+ ],
+ [
+  "q4_2",
+  "B",
+  1.0,
+  false,
+  "Süper!",
+  "Süper."
+ ],
+ [
+  "q5_0",
+  "B",
+  1.0,
+  false,
+  "Ve son soru: Buz, sıcak bir yerde ne olur?",
+  "Ve son soru: Buz sıcak bir yerde ne olur?"
+ ],
+ [
+  "q5_1",
+  "P",
+  1.0,
+  false,
+  "Erir ve su olur!",
+  "erir ve su olur."
+ ],
+ [
+  "q5_2",
+  "B",
+  1.0,
+  false,
+  "Tebrikler! Hepsini bildiniz.",
+  "Tebrikler. Hepsini bildiniz."
+ ],
+ [
+  "b30_0",
+  "A",
+  1.0,
+  false,
+  "Bugün neler öğrendik? Kar, donmuş sudur. Su buharı yükselir ve bulut olur. Hava soğuksa kar yağar. Ve her kar tanesinin altı kolu vardır.",
+  "Bugün neler öğrendik? Kar, donmuş sudur. Su buharı yükselir ve bulut olur. Hava soğuksa kar yağar ve her kar tanesinin altı kolu vardır."
+ ],
+ [
+  "b31_0",
+  "A",
+  1.0,
+  false,
+  "Pıtır ve Bilge Baykuş, bahçede kocaman bir kardan adam yaptılar.",
+  "Pıtır ve Bilge Baykuş bahçede kocaman bir kardan adam yaptılar."
+ ],
+ [
+  "b31_1",
+  "P",
+  1.0,
+  false,
+  "Kardan adamım, sen de sudan yapılmışsın!",
+  "Kardan adamım, sen de sudan yapılmışsın."
+ ],
+ [
+  "b32_0",
+  "P",
+  1.0,
+  false,
+  "Merak ettiğiniz soruları büyüklerinize sormayı unutmayın! Bir sonraki macerada görüşmek üzere. Hoşça kalın!",
+  "Merak ettiğiniz soruları büyüklerinize sormayı unutmayın. Bir sonraki macerada görüşmek üzere. Hoşça kalın."
+ ]
+]
