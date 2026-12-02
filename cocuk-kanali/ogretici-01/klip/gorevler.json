@@ -95,7 +95,9 @@
   "resp": {
    "status_code": 0,
    "status_msg": "success"
-  }
+  },
+  "status": "done",
+  "file_id": "469737788547299"
  },
  "o_bulut": {
   "prompt": "Tiny droplets gather and the fluffy cloud slowly grows and puffs up. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
@@ -126,6 +128,14 @@
  "o_buyume": {
   "prompt": "The ice crystals slowly grow little branches and become snowflakes. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
   "task_id": "469738405765396",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  }
+ },
+ "o_dusus": {
+  "prompt": "Snowflakes slowly swirl and dance down toward the village. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+  "task_id": "469738327253272",
   "resp": {
    "status_code": 0,
    "status_msg": "success"
