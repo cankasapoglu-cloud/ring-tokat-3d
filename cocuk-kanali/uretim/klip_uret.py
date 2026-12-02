@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Klipler (genel): kullanım: python3 klip_uret.py <şarkı klasörü> <sahne adı ...|hepsi>. her sahne karesi MiniMax (Hailuo 2.3 Fast) ile 6 saniyelik videoya çevrilir.
-sahneler.json'daki 'video' tarifi kullanılır. Var olan klip YENİDEN ÜRETİLMEZ (klip başına yaklaşık 0,19 dolar).
+sahneler.json'daki 'video' tarifi kullanılır. İsteğe bağlı: "sure": 6|10 (MiniMax), "ilk_kare": <klasöre göre yol> (devam klibi için önceki klibin son karesi). Var olan klip YENİDEN ÜRETİLMEZ (klip başına yaklaşık 0,19 dolar).
 Seçenekler: --saglayici=oto|minimax|eleven (oto: önce MiniMax, bakiyesi bitince ElevenLabs Veo 3.1 Fast), --model=<ElevenLabs video modeli>
 API anahtarı ağ geçidinde eklenir (başlıktaki değer yer tutucudur)."""
 import base64, io, json, os, subprocess, sys, time
@@ -46,14 +46,14 @@ def uret_eleven(s, kare, cikti):
     return ad, "HATA: zaman aşımı (ElevenLabs)"
 
 def uret(s):
-    ad = s["ad"]; cikti = os.path.join(D, "klip", ad + ".mp4"); kare = os.path.join(D, "kare", ad + ".png")
+    ad = s["ad"]; cikti = os.path.join(D, "klip", ad + ".mp4"); kare = os.path.join(D, s["ilk_kare"]) if s.get("ilk_kare") else os.path.join(D, "kare", ad + ".png")
     if os.path.exists(cikti): return ad, "var (atlandı)"
     if not os.path.exists(kare): return ad, "HATA: kare yok"
     g = G.get(ad, {})
     if SAGLAYICI == "eleven" or g.get("eleven_id") or (SAGLAYICI == "oto" and BITTI["minimax"] and not g.get("task_id")): return uret_eleven(s, kare, cikti)
     if not g.get("task_id"):
         im = Image.open(kare).convert("RGB"); im.thumbnail((1366, 768)); t = io.BytesIO(); im.save(t, "JPEG", quality=92)
-        istek = {"model": "MiniMax-Hailuo-2.3-Fast", "prompt": s["video"], "duration": 6, "resolution": "768P",
+        istek = {"model": "MiniMax-Hailuo-2.3-Fast", "prompt": s["video"], "duration": int(s.get("sure", 6)), "resolution": "768P",
                  "first_frame_image": "data:image/jpeg;base64," + base64.b64encode(t.getvalue()).decode()}
         yol = os.path.join(D, "klip", "_" + ad + ".json"); json.dump(istek, open(yol, "w"))
         for deneme in range(30):                              # dakikalık istek sınırına takılırsa bekleyip yeniden dener

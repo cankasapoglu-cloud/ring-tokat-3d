@@ -22,7 +22,7 @@ def uret(s):
     cikti = os.path.join(D, "kare", s["ad"] + ".png")
     if os.path.exists(cikti): return s["ad"], "var (atlandı)"
     refs = [r for r in s.get("ref", S["ref"]) if os.path.exists(r if os.path.isabs(r) else os.path.join(A, r))]
-    istek = {"model_id": "gpt-image-2.5-sunburst", "prompt": s["prompt"] + " " + S["stil"], "aspect_ratio": "16:9", "resolution": "1K",
+    istek = {"model_id": "gpt-image-2.5-sunburst", "prompt": s["prompt"] + " " + s.get("stil", S["stil"]), "aspect_ratio": "16:9", "resolution": "1K",
              "quality": S.get("kalite", "high"), "images": [b64(r) for r in refs]}
     yol = os.path.join(D, "kare", "_" + s["ad"] + ".json"); json.dump(istek, open(yol, "w"))
     y = curl("-X", "POST", "https://api.elevenlabs.io/v1/flows/image", "-H", "xi-api-key: proxy-injected", "-H", "Content-Type: application/json", "--data-binary", "@" + yol)

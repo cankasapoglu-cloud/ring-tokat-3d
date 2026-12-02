@@ -1,0 +1,221 @@
+{
+ "baslik_yazi": "Pıtır Soruyor: Kar Nereden Gelir?",
+ "yazilar": {
+  "soru": [
+   "Kar nereden geliyor?",
+   "altin",
+   0,
+   120
+  ],
+  "bb_8": [
+   "Kar Nereden Gelir?",
+   "renkli",
+   0,
+   150
+  ],
+  "gunes": [
+   "GÜNEŞ",
+   "sari",
+   0,
+   150
+  ],
+  "buhar": [
+   "SU BUHARI",
+   "turkuaz",
+   0,
+   150
+  ],
+  "bulut": [
+   "BULUT",
+   "mavi",
+   0,
+   150
+  ],
+  "yagmur": [
+   "YAĞMUR",
+   "mavi",
+   0,
+   150
+  ],
+  "kristal": [
+   "BUZ KRİSTALİ",
+   "turkuaz",
+   0,
+   150
+  ],
+  "kar": [
+   "KAR",
+   "beyaz",
+   0,
+   150
+  ],
+  "d1": [
+   "GÜNEŞ",
+   "sari",
+   0,
+   150
+  ],
+  "d2": [
+   "BUHAR",
+   "turkuaz",
+   0,
+   150
+  ],
+  "d3": [
+   "BULUT",
+   "mavi",
+   0,
+   150
+  ],
+  "d4": [
+   "KAR",
+   "beyaz",
+   0,
+   150
+  ],
+  "dongu": [
+   "SU DÖNGÜSÜ",
+   "renkli",
+   0,
+   150
+  ],
+  "bb_19": [
+   "Altı Kollu Sır",
+   "renkli",
+   0,
+   150
+  ],
+  "s1": [
+   "1",
+   "altin",
+   0,
+   150
+  ],
+  "s2": [
+   "2",
+   "altin",
+   0,
+   150
+  ],
+  "s3": [
+   "3",
+   "altin",
+   0,
+   150
+  ],
+  "s4": [
+   "4",
+   "altin",
+   0,
+   150
+  ],
+  "s5": [
+   "5",
+   "altin",
+   0,
+   150
+  ],
+  "s6": [
+   "6",
+   "altin",
+   0,
+   150
+  ],
+  "alti": [
+   "6 KOL",
+   "altin",
+   0,
+   150
+  ],
+  "bb_25": [
+   "Karda Hayvanlar",
+   "renkli",
+   0,
+   150
+  ],
+  "bb_29": [
+   "Deney Zamanı",
+   "renkli",
+   0,
+   150
+  ],
+  "masa": [
+   "MASADAKİ?",
+   "kirmizi",
+   0,
+   150
+  ],
+  "buzluk": [
+   "BUZLUKTAKİ?",
+   "mavi",
+   0,
+   150
+  ],
+  "bb_35": [
+   "Kâğıttan Kar Tanesi",
+   "renkli",
+   0,
+   150
+  ],
+  "bb_39": [
+   "Karda Oynarken",
+   "renkli",
+   0,
+   150
+  ],
+  "bb_42": [
+   "Oyun Zamanı",
+   "renkli",
+   0,
+   150
+  ],
+  "c1": [
+   "GÜNEŞTE",
+   "sari",
+   0,
+   120
+  ],
+  "c2": [
+   "SU DAMLACIKLARINDAN",
+   "mavi",
+   0,
+   120
+  ],
+  "c3": [
+   "KAR",
+   "beyaz",
+   0,
+   120
+  ],
+  "c4": [
+   "6",
+   "altin",
+   0,
+   150
+  ],
+  "c5": [
+   "ERİR, SU OLUR",
+   "mavi",
+   0,
+   120
+  ],
+  "bb_49": [
+   "Neler Öğrendik?",
+   "renkli",
+   0,
+   150
+  ],
+  "satir_baslik": [
+   "Pıtır Soruyor: / Kar Nereden Gelir?",
+   "renkli",
+   0,
+   140
+  ],
+  "kapanis": [
+   "Mutlu Yıllar! / DuDeK Stüdyo",
+   "renkli",
+   0,
+   130
+  ]
+ }
+}

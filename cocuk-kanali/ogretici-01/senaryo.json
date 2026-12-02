@@ -1,0 +1,970 @@
+{
+ "baslik": "Pıtır Soruyor: Kar Nereden Gelir?",
+ "sesler": {
+  "A": "2w5twzryiFg9VNnXphRP",
+  "P": "pDx8Z50wrzWlatwIixrm",
+  "B": "SzZQNegufmCDR5ddzTaO"
+ },
+ "ses_adlari": {
+  "A": "Anlatıcı (Deniz)",
+  "P": "Pıtır (Zuu)",
+  "B": "Bilge Baykuş (Aras)"
+ },
+ "not": "Satır: [konuşan, metin, sonra bekleme sn]. Yazı: [anahtar, metin, renk, 'satir:i' ya da 'kelime:i:k' (i. satırın k. sözcüğü), x, y]; x,y yoksa alt bant. Sahne: kare adı; uzun bölümde aynı karenin klip çeşitleri sırayla kullanılır. bolum_basligi: bölümün başında 2,5 sn müzikle büyük başlık.",
+ "bolumler": [
+  {
+   "ad": "b01",
+   "kare": "o_baslik",
+   "satirlar": [
+    [
+     "A",
+     "Merhaba çocuklar! Bugün Pıtır'ın aklında kocaman bir soru var.",
+     0.4
+    ],
+    [
+     "P",
+     "Kar nereden geliyor?",
+     1.2
+    ]
+   ],
+   "yazi": [
+    [
+     "soru",
+     "Kar nereden geliyor?",
+     "altin",
+     "satir:1"
+    ]
+   ]
+  },
+  {
+   "ad": "b02",
+   "kare": "o_pencere",
+   "satirlar": [
+    [
+     "A",
+     "Pıtır sabah uyandı ve pencereden dışarı baktı. Her yer bembeyazdı!",
+     0.4
+    ],
+    [
+     "P",
+     "Vay! Bütün gece kar yağmış. Ama bu kar nereden geldi? Gökyüzünde kocaman bir kar deposu mu var?",
+     0.8
+    ]
+   ]
+  },
+  {
+   "ad": "b03",
+   "kare": "o_bahce",
+   "satirlar": [
+    [
+     "A",
+     "Pıtır kırmızı atkısını taktı, beresini giydi ve bahçeye koştu.",
+     0.3
+    ],
+    [
+     "P",
+     "Bir kar tanesi yakalayacağım!",
+     0.6
+    ]
+   ]
+  },
+  {
+   "ad": "b04",
+   "kare": "o_yakala",
+   "satirlar": [
+    [
+     "A",
+     "Minicik bir kar tanesi, Pıtır'ın patisine kondu.",
+     0.3
+    ],
+    [
+     "P",
+     "Ne kadar güzel!",
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "b05",
+   "kare": "o_eridi",
+   "satirlar": [
+    [
+     "P",
+     "Ama dur! Nereye gitti? Kar tanesi su oldu!",
+     0.8
+    ]
+   ]
+  },
+  {
+   "ad": "b06",
+   "kare": "o_baykus",
+   "satirlar": [
+    [
+     "A",
+     "Tam o sırada, çam ağacının dalından bir ses geldi.",
+     0.3
+    ],
+    [
+     "B",
+     "Günaydın Pıtır! Kar tanen eridi, değil mi?",
+     0.3
+    ],
+    [
+     "P",
+     "Evet, Bilge Baykuş! Kar nereden geliyor, sen biliyor musun?",
+     0.3
+    ],
+    [
+     "B",
+     "Bilirim tabii. Gel, birlikte keşfedelim!",
+     0.8
+    ]
+   ]
+  },
+  {
+   "ad": "b07",
+   "kare": "o_konusma",
+   "satirlar": [
+    [
+     "B",
+     "Kar tanesi aslında donmuş sudur. Patin sıcak olduğu için kar tanesi eridi ve yeniden su oldu.",
+     0.3
+    ],
+    [
+     "P",
+     "Yani kar, sudan mı yapılmış?",
+     0.3
+    ],
+    [
+     "B",
+     "Evet! Kar da, yağmur da, bulut da aslında hep sudur.",
+     1.0
+    ]
+   ]
+  },
+  {
+   "ad": "b08",
+   "kare": "o_gunes",
+   "satirlar": [
+    [
+     "B",
+     "Her şey güneşle başlar. Güneş; denizleri, gölleri ve nehirleri ısıtır.",
+     0.8
+    ]
+   ],
+   "yazi": [
+    [
+     "gunes",
+     "GÜNEŞ",
+     "sari",
+     "kelime:0:2",
+     960,
+     260
+    ]
+   ],
+   "bolum_basligi": "Kar Nereden Gelir?"
+  },
+  {
+   "ad": "b09",
+   "kare": "o_buhar",
+   "satirlar": [
+    [
+     "B",
+     "Isınan su, gözle göremeyeceğimiz kadar minik parçalara ayrılır ve havaya yükselir. Buna su buharı denir.",
+     0.3
+    ],
+    [
+     "P",
+     "Su buharı... Hani sıcak çorbanın üstünden yükselen buhar gibi mi?",
+     0.3
+    ],
+    [
+     "B",
+     "Aynen öyle!",
+     0.6
+    ]
+   ],
+   "yazi": [
+    [
+     "buhar",
+     "SU BUHARI",
+     "turkuaz",
+     "kelime:0:14",
+     960,
+     260
+    ]
+   ]
+  },
+  {
+   "ad": "b10",
+   "kare": "o_yukari",
+   "satirlar": [
+    [
+     "A",
+     "Su buharı yukarı, daha yukarı, en yukarıya çıkar. Gökyüzünün yukarısı çok soğuktur.",
+     0.6
+    ]
+   ]
+  },
+  {
+   "ad": "b11",
+   "kare": "o_bulut",
+   "satirlar": [
+    [
+     "B",
+     "Soğukta su buharı birleşir, minicik damlacıklar olur. Milyonlarca damlacık bir araya gelince ne olur dersin?",
+     0.4
+    ],
+    [
+     "P",
+     "Bulut!",
+     0.3
+    ],
+    [
+     "B",
+     "Bravo Pıtır! Bulutlar, minicik su damlacıklarından yapılmıştır.",
+     0.6
+    ]
+   ],
+   "yazi": [
+    [
+     "bulut",
+     "BULUT",
+     "mavi",
+     "satir:1",
+     960,
+     260
+    ]
+   ]
+  },
+  {
+   "ad": "b12",
+   "kare": "o_yagmur",
+   "satirlar": [
+    [
+     "B",
+     "Hava ılıksa, damlacıklar büyür, ağırlaşır ve yağmur olarak yağar.",
+     0.6
+    ]
+   ],
+   "yazi": [
+    [
+     "yagmur",
+     "YAĞMUR",
+     "mavi",
+     "kelime:0:7",
+     960,
+     260
+    ]
+   ]
+  },
+  {
+   "ad": "b13",
+   "kare": "o_kristal",
+   "satirlar": [
+    [
+     "B",
+     "Ama hava çok, çok soğuksa, damlacıklar donar ve minik buz kristallerine dönüşür.",
+     0.3
+    ],
+    [
+     "P",
+     "Brrr! Buz kristali!",
+     0.6
+    ]
+   ],
+   "yazi": [
+    [
+     "kristal",
+     "BUZ KRİSTALİ",
+     "turkuaz",
+     "satir:1",
+     960,
+     260
+    ]
+   ]
+  },
+  {
+   "ad": "b14",
+   "kare": "o_buyume",
+   "satirlar": [
+    [
+     "A",
+     "Buz kristalleri bulutun içinde büyür ve birbirine tutunur. Sonunda o kadar ağırlaşırlar ki bulut onları taşıyamaz.",
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "b15",
+   "kare": "o_dusus",
+   "satirlar": [
+    [
+     "A",
+     "Ve kar taneleri, yavaş yavaş, dans ederek yere iner.",
+     0.3
+    ],
+    [
+     "P",
+     "İşte kar böyle yağıyormuş!",
+     0.8
+    ]
+   ],
+   "yazi": [
+    [
+     "kar",
+     "KAR",
+     "beyaz",
+     "kelime:0:1",
+     960,
+     260
+    ]
+   ]
+  },
+  {
+   "ad": "b16",
+   "kare": "o_dongu",
+   "satirlar": [
+    [
+     "B",
+     "Hadi bir kez daha söyleyelim: Güneş suyu ısıtır. Su buharı yükselir. Bulut olur. Soğukta donar. Ve kar yağar.",
+     0.8
+    ]
+   ],
+   "yazi": [
+    [
+     "d1",
+     "GÜNEŞ",
+     "sari",
+     "kelime:0:4",
+     420,
+     230
+    ],
+    [
+     "d2",
+     "BUHAR",
+     "turkuaz",
+     "kelime:0:7",
+     960,
+     230
+    ],
+    [
+     "d3",
+     "BULUT",
+     "mavi",
+     "kelime:0:10",
+     1500,
+     230
+    ],
+    [
+     "d4",
+     "KAR",
+     "beyaz",
+     "kelime:0:16",
+     960,
+     470
+    ]
+   ]
+  },
+  {
+   "ad": "b17",
+   "kare": "o_bahar",
+   "satirlar": [
+    [
+     "B",
+     "İlkbaharda kar erir, su olur ve yeniden göllere, denizlere akar. Sonra hikâye baştan başlar. Buna su döngüsü denir.",
+     1.2
+    ]
+   ],
+   "yazi": [
+    [
+     "dongu",
+     "SU DÖNGÜSÜ",
+     "renkli",
+     "kelime:0:17",
+     960,
+     260
+    ]
+   ]
+  },
+  {
+   "ad": "b18",
+   "kare": "o_buyutec",
+   "satirlar": [
+    [
+     "B",
+     "Şimdi sana bir sır vereyim. Gel, şu kar tanesine büyüteçle bakalım.",
+     0.3
+    ],
+    [
+     "P",
+     "Kocaman görünüyor!",
+     0.6
+    ]
+   ],
+   "bolum_basligi": "Altı Kollu Sır"
+  },
+  {
+   "ad": "b19",
+   "kare": "o_kartanesi",
+   "satirlar": [
+    [
+     "B",
+     "Kar tanesinin kollarını birlikte sayalım mı?",
+     0.6
+    ],
+    [
+     "P",
+     "Bir. İki. Üç. Dört. Beş. Altı!",
+     0.8
+    ]
+   ],
+   "yazi": [
+    [
+     "s1",
+     "1",
+     "altin",
+     "kelime:1:0",
+     960,
+     230
+    ],
+    [
+     "s2",
+     "2",
+     "altin",
+     "kelime:1:1",
+     1250,
+     390
+    ],
+    [
+     "s3",
+     "3",
+     "altin",
+     "kelime:1:2",
+     1250,
+     700
+    ],
+    [
+     "s4",
+     "4",
+     "altin",
+     "kelime:1:3",
+     960,
+     860
+    ],
+    [
+     "s5",
+     "5",
+     "altin",
+     "kelime:1:4",
+     670,
+     700
+    ],
+    [
+     "s6",
+     "6",
+     "altin",
+     "kelime:1:5",
+     670,
+     390
+    ]
+   ]
+  },
+  {
+   "ad": "b20",
+   "kare": "o_iki_kartanesi",
+   "satirlar": [
+    [
+     "B",
+     "Kar tanelerinin hep altı kolu vardır.",
+     0.3
+    ],
+    [
+     "P",
+     "Hepsinin mi?",
+     0.3
+    ],
+    [
+     "B",
+     "Evet! Ama bak, şekilleri birbirinden farklı. Her kar tanesi kendine özgüdür, tıpkı senin gibi.",
+     0.8
+    ]
+   ],
+   "yazi": [
+    [
+     "alti",
+     "6 KOL",
+     "altin",
+     "kelime:0:3",
+     960,
+     230
+    ]
+   ]
+  },
+  {
+   "ad": "b20a",
+   "kare": "o_beyaz",
+   "satirlar": [
+    [
+     "P",
+     "Peki kar neden bembeyaz?",
+     0.3
+    ],
+    [
+     "B",
+     "Kar taneleri güneşin ışığını her yöne saçar. Bu yüzden kar, ışıl ışıl beyaz görünür.",
+     0.8
+    ]
+   ]
+  },
+  {
+   "ad": "b20b",
+   "kare": "o_sessiz",
+   "satirlar": [
+    [
+     "A",
+     "Karlı bir günde ortalık çok sessizdir. Çünkü yumuşacık kar, sesleri bir yorgan gibi yutar.",
+     0.3
+    ],
+    [
+     "P",
+     "Şşş... Gerçekten de her yer sessiz.",
+     0.8
+    ]
+   ]
+  },
+  {
+   "ad": "h1",
+   "kare": "o_ayi",
+   "satirlar": [
+    [
+     "P",
+     "Bilge Baykuş, hayvanlar karda ne yapar?",
+     0.3
+    ],
+    [
+     "B",
+     "Bazıları uyur! Ayılar, kış boyunca sıcak inlerinde uzun bir kış uykusuna yatar.",
+     0.8
+    ]
+   ],
+   "bolum_basligi": "Karda Hayvanlar"
+  },
+  {
+   "ad": "h2",
+   "kare": "o_sincap",
+   "satirlar": [
+    [
+     "B",
+     "Sincaplar ise sonbaharda fındık ve cevizleri saklar. Karlı günlerde de sakladıkları yiyecekleri bulup yer.",
+     0.8
+    ]
+   ]
+  },
+  {
+   "ad": "h3",
+   "kare": "o_kus",
+   "satirlar": [
+    [
+     "B",
+     "Kuşlar için kışın yiyecek bulmak zordur. Biz de onlara yardım edebiliriz.",
+     0.3
+    ],
+    [
+     "P",
+     "Ben de kuşlara yem koyacağım!",
+     0.3
+    ],
+    [
+     "A",
+     "Pıtır, bir büyüğüyle birlikte bahçedeki yemliğe tohum koydu. Kuşlar hemen geldi.",
+     0.8
+    ]
+   ]
+  },
+  {
+   "ad": "b21",
+   "kare": "o_eve",
+   "satirlar": [
+    [
+     "A",
+     "Pıtır eve koştu. Annesine anlatacak çok şeyi vardı.",
+     0.3
+    ],
+    [
+     "P",
+     "Anne! Bir deney yapabilir miyiz?",
+     0.6
+    ]
+   ],
+   "bolum_basligi": "Deney Zamanı"
+  },
+  {
+   "ad": "b22",
+   "kare": "o_buz",
+   "satirlar": [
+    [
+     "A",
+     "Annesi gülümsedi ve buzluktan iki buz küpü çıkardı.",
+     0.6
+    ]
+   ]
+  },
+  {
+   "ad": "b23",
+   "kare": "o_tabak",
+   "satirlar": [
+    [
+     "A",
+     "Bir buz küpünü masadaki tabağa koydular, öbürünü yeniden buzluğa.",
+     0.3
+    ],
+    [
+     "P",
+     "Hangisi önce erir acaba?",
+     0.4
+    ],
+    [
+     "A",
+     "Siz ne dersiniz çocuklar? Masadaki mi, buzluktaki mi?",
+     3.5
+    ]
+   ],
+   "yazi": [
+    [
+     "masa",
+     "MASADAKİ?",
+     "kirmizi",
+     "kelime:2:4",
+     600,
+     260
+    ],
+    [
+     "buzluk",
+     "BUZLUKTAKİ?",
+     "mavi",
+     "kelime:2:6",
+     1320,
+     260
+    ]
+   ]
+  },
+  {
+   "ad": "b24",
+   "kare": "o_eridi_tabak",
+   "satirlar": [
+    [
+     "A",
+     "Biraz bekleyelim.",
+     2.0
+    ],
+    [
+     "P",
+     "Bakın! Masadaki buz eriyip su oldu.",
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "b25",
+   "kare": "o_buzluk",
+   "satirlar": [
+    [
+     "P",
+     "Buzluktaki ise hâlâ buz!",
+     0.3
+    ],
+    [
+     "A",
+     "Çünkü oda sıcak, buzluk soğuk. Kar ve buz, sıcakta erir; soğukta donar.",
+     0.5
+    ],
+    [
+     "A",
+     "Bu deneyi siz de evde yapabilirsiniz; ama mutlaka bir büyüğünüzle birlikte.",
+     1.0
+    ]
+   ]
+  },
+  {
+   "ad": "e1",
+   "kare": "o_kagit_katla",
+   "satirlar": [
+    [
+     "A",
+     "Akşam olunca Pıtır, annesiyle birlikte kâğıttan kar tanesi yapmaya karar verdi.",
+     0.3
+    ],
+    [
+     "P",
+     "Önce beyaz kâğıdı ikiye katlıyoruz. Sonra bir daha, bir daha.",
+     0.8
+    ]
+   ],
+   "bolum_basligi": "Kâğıttan Kar Tanesi"
+  },
+  {
+   "ad": "e2",
+   "kare": "o_kagit_kes",
+   "satirlar": [
+    [
+     "A",
+     "Kenarlarından küçük şekiller kesiyoruz. Makası kullanırken mutlaka bir büyüğümüz yanımızda olmalı.",
+     0.8
+    ]
+   ]
+  },
+  {
+   "ad": "e3",
+   "kare": "o_kagit_ac",
+   "satirlar": [
+    [
+     "P",
+     "Şimdi yavaşça açıyorum... Tadaa!",
+     0.3
+    ],
+    [
+     "B",
+     "Ne güzel! Seninki de tıpkı gerçek kar taneleri gibi altı kollu olmuş.",
+     0.3
+    ],
+    [
+     "A",
+     "Siz de evde, bir büyüğünüzle birlikte kendi kar tanenizi yapabilirsiniz.",
+     1.0
+    ]
+   ]
+  },
+  {
+   "ad": "g1",
+   "kare": "o_giyin",
+   "satirlar": [
+    [
+     "B",
+     "Karda oynamak çok eğlencelidir. Ama önce sıcacık giyinmeliyiz: bere, atkı, eldiven ve bot.",
+     0.3
+    ],
+    [
+     "P",
+     "Ben hazırım!",
+     0.8
+    ]
+   ],
+   "bolum_basligi": "Karda Oynarken"
+  },
+  {
+   "ad": "g2",
+   "kare": "o_kar_yeme",
+   "satirlar": [
+    [
+     "B",
+     "Bir de şunu unutma: Kar ne kadar temiz görünse de onu yememeliyiz. Eve dönünce ıslak giysilerimizi değiştirip ellerimizi yıkarız.",
+     0.3
+    ],
+    [
+     "P",
+     "Tamam Bilge Baykuş, söz!",
+     0.8
+    ]
+   ]
+  },
+  {
+   "ad": "b26",
+   "kare": "o_oyun",
+   "satirlar": [
+    [
+     "B",
+     "Şimdi bir oyun oynayalım! Ben soracağım, siz cevap vereceksiniz.",
+     0.8
+    ]
+   ],
+   "bolum_basligi": "Oyun Zamanı"
+  },
+  {
+   "ad": "b27",
+   "kare": "o_kardanadam_gunes",
+   "satirlar": [
+    [
+     "B",
+     "Birinci soru: Kardan adam güneşte mi daha çabuk erir, gölgede mi?",
+     3.5
+    ],
+    [
+     "P",
+     "Güneşte!",
+     0.3
+    ],
+    [
+     "B",
+     "Doğru! Güneş kardan adamı ısıtır.",
+     0.8
+    ]
+   ],
+   "yazi": [
+    [
+     "c1",
+     "GÜNEŞTE",
+     "sari",
+     "satir:1"
+    ]
+   ]
+  },
+  {
+   "ad": "b28",
+   "kare": "o_bulut_soru",
+   "satirlar": [
+    [
+     "B",
+     "İkinci soru: Bulutlar neyden yapılmıştır? Taştan mı, minicik su damlacıklarından mı?",
+     3.5
+    ],
+    [
+     "P",
+     "Su damlacıklarından!",
+     0.3
+    ],
+    [
+     "B",
+     "Harika!",
+     0.8
+    ]
+   ],
+   "yazi": [
+    [
+     "c2",
+     "SU DAMLACIKLARINDAN",
+     "mavi",
+     "satir:1"
+    ]
+   ]
+  },
+  {
+   "ad": "b29",
+   "kare": "o_kar_yagar",
+   "satirlar": [
+    [
+     "B",
+     "Üçüncü soru: Hava çok soğuksa bulutlardan ne yağar? Yağmur mu, kar mı?",
+     3.5
+    ],
+    [
+     "P",
+     "Kar!",
+     0.3
+    ],
+    [
+     "B",
+     "Bravo!",
+     0.8
+    ]
+   ],
+   "yazi": [
+    [
+     "c3",
+     "KAR",
+     "beyaz",
+     "satir:1"
+    ]
+   ]
+  },
+  {
+   "ad": "q4",
+   "kare": "o_kartanesi",
+   "satirlar": [
+    [
+     "B",
+     "Dördüncü soru: Bir kar tanesinin kaç kolu vardır?",
+     3.5
+    ],
+    [
+     "P",
+     "Altı!",
+     0.3
+    ],
+    [
+     "B",
+     "Süper!",
+     0.8
+    ]
+   ],
+   "yazi": [
+    [
+     "c4",
+     "6",
+     "altin",
+     "satir:1",
+     960,
+     540
+    ]
+   ]
+  },
+  {
+   "ad": "q5",
+   "kare": "o_eridi_tabak",
+   "satirlar": [
+    [
+     "B",
+     "Ve son soru: Buz, sıcak bir yerde ne olur?",
+     3.5
+    ],
+    [
+     "P",
+     "Erir ve su olur!",
+     0.3
+    ],
+    [
+     "B",
+     "Tebrikler! Hepsini bildiniz.",
+     1.0
+    ]
+   ],
+   "yazi": [
+    [
+     "c5",
+     "ERİR, SU OLUR",
+     "mavi",
+     "satir:1"
+    ]
+   ]
+  },
+  {
+   "ad": "b30",
+   "kare": "o_ozet",
+   "satirlar": [
+    [
+     "A",
+     "Bugün neler öğrendik? Kar, donmuş sudur. Su buharı yükselir ve bulut olur. Hava soğuksa kar yağar. Ve her kar tanesinin altı kolu vardır.",
+     0.8
+    ]
+   ],
+   "bolum_basligi": "Neler Öğrendik?"
+  },
+  {
+   "ad": "b31",
+   "kare": "o_kardan_adam_yap",
+   "satirlar": [
+    [
+     "A",
+     "Pıtır ve Bilge Baykuş, bahçede kocaman bir kardan adam yaptılar.",
+     0.3
+    ],
+    [
+     "P",
+     "Kardan adamım, sen de sudan yapılmışsın!",
+     0.6
+    ]
+   ]
+  },
+  {
+   "ad": "b32",
+   "kare": "o_veda",
+   "satirlar": [
+    [
+     "P",
+     "Merak ettiğiniz soruları büyüklerinize sormayı unutmayın! Bir sonraki macerada görüşmek üzere. Hoşça kalın!",
+     3.0
+    ]
+   ]
+  }
+ ]
+}

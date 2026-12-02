@@ -1,0 +1,195 @@
+{
+ "ihtiyac": {
+  "o_baslik": 8.146939,
+  "o_pencere": 16.889796,
+  "o_bahce": 8.387347,
+  "o_yakala": 6.82449,
+  "o_eridi": 5.4399999999999995,
+  "o_baykus": 16.475509,
+  "o_konusma": 15.095511,
+  "o_gunes": 6.876735,
+  "o_buhar": 15.766531,
+  "o_yukari": 6.859591999999999,
+  "o_bulut": 14.011837000000002,
+  "o_yagmur": 6.075918,
+  "o_kristal": 8.779183,
+  "o_buyume": 8.953878,
+  "o_dusus": 7.673061,
+  "o_dongu": 8.548571,
+  "o_bahar": 9.471020000000001,
+  "o_buyutec": 8.465714,
+  "o_kartanesi": 10.885715000000001,
+  "o_iki_kartanesi": 12.64898,
+  "o_beyaz": 9.371020000000001,
+  "o_sessiz": 13.132653000000001,
+  "o_ayi": 10.468164,
+  "o_sincap": 8.365714,
+  "o_kus": 14.451428,
+  "o_eve": 8.596327,
+  "o_buz": 5.109388,
+  "o_tabak": 15.187755,
+  "o_eridi_tabak": 12.783673,
+  "o_buzluk": 17.254694,
+  "o_kagit_katla": 13.498367,
+  "o_kagit_kes": 9.07102,
+  "o_kagit_ac": 16.636734,
+  "o_giyin": 9.997959000000002,
+  "o_kar_yeme": 13.132653000000001,
+  "o_oyun": 5.178776,
+  "o_kardanadam_gunes": 13.837551000000001,
+  "o_bulut_soru": 13.733062,
+  "o_kar_yagar": 12.374695000000001,
+  "o_ozet": 11.996735000000001,
+  "o_kardan_adam_yap": 9.719592,
+  "o_veda": 13.439184000000001
+ },
+ "plan": {
+  "o_baslik": [
+   10
+  ],
+  "o_pencere": [
+   10,
+   10
+  ],
+  "o_bahce": [
+   10
+  ],
+  "o_yakala": [
+   10
+  ],
+  "o_eridi": [
+   6
+  ],
+  "o_baykus": [
+   10,
+   10
+  ],
+  "o_konusma": [
+   10,
+   6
+  ],
+  "o_gunes": [
+   10
+  ],
+  "o_buhar": [
+   10,
+   6
+  ],
+  "o_yukari": [
+   10
+  ],
+  "o_bulut": [
+   10,
+   6
+  ],
+  "o_yagmur": [
+   6
+  ],
+  "o_kristal": [
+   10
+  ],
+  "o_buyume": [
+   10
+  ],
+  "o_dusus": [
+   10
+  ],
+  "o_dongu": [
+   10
+  ],
+  "o_bahar": [
+   10
+  ],
+  "o_buyutec": [
+   10
+  ],
+  "o_kartanesi": [
+   10,
+   6
+  ],
+  "o_iki_kartanesi": [
+   10,
+   6
+  ],
+  "o_beyaz": [
+   10
+  ],
+  "o_sessiz": [
+   10,
+   6
+  ],
+  "o_ayi": [
+   10,
+   6
+  ],
+  "o_sincap": [
+   10
+  ],
+  "o_kus": [
+   10,
+   6
+  ],
+  "o_eve": [
+   10
+  ],
+  "o_buz": [
+   6
+  ],
+  "o_tabak": [
+   10,
+   6
+  ],
+  "o_eridi_tabak": [
+   10,
+   6
+  ],
+  "o_buzluk": [
+   10,
+   10
+  ],
+  "o_kagit_katla": [
+   10,
+   6
+  ],
+  "o_kagit_kes": [
+   10
+  ],
+  "o_kagit_ac": [
+   10,
+   10
+  ],
+  "o_giyin": [
+   10
+  ],
+  "o_kar_yeme": [
+   10,
+   6
+  ],
+  "o_oyun": [
+   6
+  ],
+  "o_kardanadam_gunes": [
+   10,
+   6
+  ],
+  "o_bulut_soru": [
+   10,
+   6
+  ],
+  "o_kar_yagar": [
+   10,
+   6
+  ],
+  "o_ozet": [
+   10,
+   6
+  ],
+  "o_kardan_adam_yap": [
+   10
+  ],
+  "o_veda": [
+   10,
+   6
+  ]
+ }
+}
