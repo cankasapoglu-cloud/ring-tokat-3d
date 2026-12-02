@@ -45,7 +45,7 @@ for i, z in enumerate(Z):
     if z["tur"] == "blok":
         for y in z["b"].get("yazi", []):
             assert y[0] not in yaz, "yinelenen yazı anahtarı: " + y[0]
-            yaz[y[0]] = [y[1], y[2], 0, 150 if len(y) > 4 else 120]
+            yaz[(y[0] if len(y) > 4 else "satir_" + y[0])] = [y[1], y[2], 0, 150 if len(y) > 4 else 120]   # alt banttakiler "satir_": arkasına koyu şerit (okunurluk)
 yaz["satir_baslik"] = [S.get("baslik_iki", S.get("baslik", AD).replace(": ", ": / ")), "renkli", 0, 140]
 yaz["kapanis"] = [S.get("kapanis", "Mutlu Yıllar! / DuDeK Stüdyo"), "renkli", 0, 130]
 json.dump({"baslik_yazi": S.get("baslik_yazi", S.get("baslik", AD)), "yazilar": yaz}, open(os.path.join(YD, "sozler.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
@@ -84,7 +84,7 @@ def parca(i):
             konum = y[3].split(":"); s = z["satir"][int(konum[1])]
             t0 = s["t"] + (s["w"][int(konum[2])]["s"] if konum[0] == "kelime" else 0)
             x, yy = (y[4] - 960, y[5] - 190) if len(y) > 4 else (0, 900 - 190)
-            katman.append((ypng(y[0]), t0, d, x, yy))
+            katman.append((ypng(y[0] if len(y) > 4 else "satir_" + y[0]), t0, d, x, yy))
     else:
         png = {"acilis": os.path.join(D, "kare", S.get("acilis_kare", "o_kristal") + ".png"), "kapanis": os.path.join(D, "kare", S.get("kapanis_kare", "o_veda") + ".png")}.get(z["tur"]) or os.path.join(D, "kare", z["kare"] + ".png")
         g, fg = durgun(png, d, karart=z["tur"] != "acilis"); gir += g; n = 1

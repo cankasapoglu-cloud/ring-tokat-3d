@@ -1,7 +1,7 @@
 {
  "baslik_yazi": "Pıtır Soruyor: Kar Nereden Gelir?",
  "yazilar": {
-  "soru": [
+  "satir_soru": [
    "Kar nereden geliyor?",
    "altin",
    0,
@@ -169,19 +169,19 @@
    0,
    150
   ],
-  "c1": [
+  "satir_c1": [
    "GÜNEŞTE",
    "sari",
    0,
    120
   ],
-  "c2": [
+  "satir_c2": [
    "SU DAMLACIKLARINDAN",
    "mavi",
    0,
    120
   ],
-  "c3": [
+  "satir_c3": [
    "KAR",
    "beyaz",
    0,
@@ -193,7 +193,7 @@
    0,
    150
   ],
-  "c5": [
+  "satir_c5": [
    "ERİR, SU OLUR",
    "mavi",
    0,
