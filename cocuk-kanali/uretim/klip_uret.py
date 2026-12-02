@@ -25,7 +25,7 @@ def uret_eleven(s, kare, cikti):
     ad = s["ad"]; g = G.get(ad, {})
     if not g.get("eleven_id"):
         im = Image.open(kare).convert("RGB"); im.thumbnail((1280, 720)); t = io.BytesIO(); im.save(t, "JPEG", quality=92)
-        istek = {"model_id": E_MODEL, "prompt": s["video"], "aspect_ratio": "16:9", "resolution": "720p", "duration_secs": 6, "generate_audio": False,
+        istek = {"model_id": E_MODEL, "prompt": s["video"], "aspect_ratio": "16:9", "resolution": "720p", "duration_secs": 8 if int(s.get("sure", 6)) > 6 else 6, "generate_audio": False,
                  "start_frame": {"type": "inline_base64", "mime_type": "image/jpeg", "content_base64": base64.b64encode(t.getvalue()).decode()}}
         yol = os.path.join(D, "klip", "_e_" + ad + ".json"); json.dump(istek, open(yol, "w"))
         for deneme in range(20):

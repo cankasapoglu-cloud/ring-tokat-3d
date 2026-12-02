@@ -77,7 +77,8 @@ def parca(i):
             for f in L: gir += ["-i", f]
             topl = sum(sure(f) for f in L)
             fg = "".join(f"[{k}:v]{OLC},setpts=PTS-STARTPTS[c{k}];" for k in range(len(L))) + "".join(f"[c{k}]" for k in range(len(L))) + f"concat=n={len(L)}:v=1:a=0[cc];"
-            fg += f"[cc]tpad=stop_mode=clone:stop_duration={max(0, d - topl) + 0.5:.3f},trim=duration={d:.3f},setpts=PTS-STARTPTS,format=yuv420p[v0]"
+            yav = min(max(1.0, (d + 0.1) / topl), 1.6)                # klip kısa kalırsa en çok 1,6 kat ağır çekim (devam klibi yoksa), kalanı son kare
+            fg += f"[cc]setpts={yav:.4f}*(PTS-STARTPTS),fps={FPS},tpad=stop_mode=clone:stop_duration={max(0, d - topl * yav) + 0.5:.3f},trim=duration={d:.3f},setpts=PTS-STARTPTS,format=yuv420p[v0]"
             n = len(L)
         for y in z["b"].get("yazi", []):
             konum = y[3].split(":"); s = z["satir"][int(konum[1])]

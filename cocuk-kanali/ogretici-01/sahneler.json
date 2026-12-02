@@ -486,25 +486,11 @@
    "sure": 10
   },
   {
-   "ad": "o_kagit_katla__2",
-   "prompt": "Evening at a cozy kitchen table with warm lamp light: the orange kitten folds a square sheet of white paper into a small triangle, Pıtır's mom sits beside him helping. Pıtır's mom looks exactly like the cream-and-orange cat with the blue neckerchief in the family reference image.",
-   "video": "The kitten folds the paper carefully while mom watches and smiles. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
-   "ilk_kare": "kare/o_kagit_katla__2.png",
-   "sure": 6
-  },
-  {
    "ad": "o_kagit_ac__2",
    "prompt": "The orange kitten proudly holds up a beautiful unfolded white paper snowflake with six arms in front of him, beaming; Pıtır's mom claps behind him. Pıtır's mom looks exactly like the cream-and-orange cat with the blue neckerchief in the family reference image.",
    "video": "The kitten lifts the paper snowflake high and smiles proudly; mom claps. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
    "ilk_kare": "kare/o_kagit_ac__2.png",
    "sure": 10
-  },
-  {
-   "ad": "o_kar_yeme__2",
-   "prompt": "In the snowy garden, the brown owl gently shakes its head and lifts a wing like saying no, while the orange kitten, wearing red mittens, holds a handful of snow and nods understandingly. The owl, Bilge Baykuş, looks exactly like the owl in the owl reference image: a cute round brown owl with huge round yellow eyes, a cream face and belly, small ear tufts and a small orange beak; no clothes.",
-   "video": "The owl shakes its head kindly; the kitten nods and lets the snow fall from his mitten. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
-   "ilk_kare": "kare/o_kar_yeme__2.png",
-   "sure": 6
   },
   {
    "ad": "o_kardanadam_gunes__2",
@@ -518,13 +504,6 @@
    "prompt": "The orange kitten lies on his back on soft snow looking up at big fluffy white clouds in a blue sky, smiling and pointing at a cloud.",
    "video": "The clouds drift slowly across the sky; the kitten points and smiles. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
    "ilk_kare": "kare/o_bulut_soru__2.png",
-   "sure": 6
-  },
-  {
-   "ad": "o_kar_yagar__2",
-   "prompt": "Heavy soft snowfall in a snowy garden; the orange kitten cheers with both paws up, snowflakes everywhere; grey-white sky.",
-   "video": "Snow falls thickly; the kitten cheers and spins happily. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
-   "ilk_kare": "kare/o_kar_yagar__2.png",
    "sure": 6
   },
   {
