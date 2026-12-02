@@ -213,7 +213,7 @@
   1.0,
   false,
   "Brrr! Buz kristali!",
-  "Brrr! Buz kristali."
+  "Brrr! Buz kristali!"
  ],
  [
   "b14_0",
@@ -269,7 +269,7 @@
   1.0,
   false,
   "Kocaman görünüyor!",
-  "Kocaman görünüyor."
+  "kocaman görünüyor."
  ],
  [
   "b19_0",
@@ -317,7 +317,7 @@
   1.0,
   false,
   "Peki kar neden bembeyaz?",
-  "Peki kar neden bembeyaz?"
+  "Peki, kar neden bembeyaz?"
  ],
  [
   "b20a_1",
@@ -341,7 +341,7 @@
   0.833,
   false,
   "Şşş... Gerçekten de her yer sessiz.",
-  "Şşşt, gerçekten de her yer sessiz."
+  "Şşşt! Gerçekten de her yer sessiz."
  ],
  [
   "h1_0",
@@ -349,7 +349,7 @@
   1.0,
   false,
   "Bilge Baykuş, hayvanlar karda ne yapar?",
-  "Bilge baykuş, hayvanlar karda ne yapar?"
+  "Bilge Baykuş, hayvanlar karda ne yapar?"
  ],
  [
   "h1_1",
@@ -581,7 +581,7 @@
   1.0,
   false,
   "Güneşte!",
-  "Güneşte."
+  "Güneşte!"
  ],
  [
   "b27_2",
@@ -626,10 +626,10 @@
  [
   "b29_1",
   "P",
-  0.0,
+  1.0,
   false,
   "Kar yağar!",
-  "Karyar."
+  "Kar yağar."
  ],
  [
   "b29_2",

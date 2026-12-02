@@ -2,12 +2,12 @@
  "baslik": "Pıtır Soruyor: Kar Nereden Gelir?",
  "sesler": {
   "A": "NNn9dv8zq2kUo7d3JSGG",
-  "P": "oClOrzqamOXmtcB8iqTj",
+  "P": "dfZGXKiIzjizWtJ0NgPy",
   "B": "j9K9HnBcmgA6xNWqjlX0"
  },
  "ses_adlari": {
   "A": "Derya - Dynamic and Friendly Narrator (anlatıcı)",
-  "P": "Emma - Bright Kids Educator (Pıtır)",
+  "P": "Michael Mouse - Pitchy, Energetic Comic (Pıtır)",
   "B": "Emin - Epic Historical Narrative (Bilge Baykuş)"
  },
  "not": "Satır: [konuşan, metin, sonra bekleme sn]. Yazı: [anahtar, metin, renk, 'satir:i' ya da 'kelime:i:k' (i. satırın k. sözcüğü), x, y]; x,y yoksa alt bant. Sahne: kare adı; uzun bölümde aynı karenin klip çeşitleri sırayla kullanılır. bolum_basligi: bölümün başında 2,5 sn müzikle büyük başlık.",
