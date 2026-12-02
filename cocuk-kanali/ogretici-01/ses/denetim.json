@@ -69,7 +69,7 @@
   1.0,
   false,
   "Ama dur! Nereye gitti? Kar tanesi su oldu!",
-  "Ama dur, nereye gitti? Kar tanesi su oldu."
+  "Ama dur! Nereye gitti? Kar tanesi su oldu."
  ],
  [
   "b06_0",
@@ -149,7 +149,7 @@
   1.0,
   false,
   "Su buharı... Hani sıcak çorbanın üstünden yükselen buhar gibi mi?",
-  "Su buharı. Hani sıcak çorbanın üstünden yükselen buhar gibi mi?"
+  "Su buharı, hani sıcak çorbanın üstünden yükselen buhar gibi mi?"
  ],
  [
   "b09_2",
@@ -181,7 +181,7 @@
   1.0,
   false,
   "Bulut!",
-  "Bulut."
+  "Bulut!"
  ],
  [
   "b11_2",
@@ -213,7 +213,7 @@
   1.0,
   false,
   "Brrr! Buz kristali!",
-  "Brrr! Buz kristali!"
+  "Brrr! Buz kristali."
  ],
  [
   "b14_0",
@@ -317,7 +317,7 @@
   1.0,
   false,
   "Peki kar neden bembeyaz?",
-  "Peki, kar neden bembeyaz?"
+  "Peki kar neden bembeyaz?"
  ],
  [
   "b20a_1",
@@ -349,7 +349,7 @@
   1.0,
   false,
   "Bilge Baykuş, hayvanlar karda ne yapar?",
-  "Bilge Baykuş, hayvanlar karda ne yapar?"
+  "Bilge baykuş, hayvanlar karda ne yapar?"
  ],
  [
   "h1_1",
@@ -605,7 +605,7 @@
   1.0,
   false,
   "Su damlacıklarından!",
-  "Su damlacıklarından..."
+  "Su damlacıklarından."
  ],
  [
   "b28_2",
@@ -626,10 +626,10 @@
  [
   "b29_1",
   "P",
-  0.5,
+  0.0,
   false,
   "Kar yağar!",
-  "Kar yağıyor."
+  "Karyar."
  ],
  [
   "b29_2",
@@ -677,7 +677,7 @@
   1.0,
   false,
   "Erir ve su olur!",
-  "Erir ve su olur."
+  "erir ve su olur."
  ],
  [
   "q5_2",

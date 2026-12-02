@@ -1,0 +1,662 @@
+[
+ [
+  "adorable",
+  "b01",
+  1,
+  1.0,
+  4.4534707095190615,
+  301.83501125199945,
+  "Kar nereden geliyor?",
+  "Kar nereden geliyor?"
+ ],
+ [
+  "adorable",
+  "b02",
+  1,
+  1.0,
+  2.9847145587048227,
+  350.74604281475587,
+  "Vay! Bütün gece kar yağmış. Ama bu kar nereden geldi? Gökyüzünde kocaman bir kar deposu mu var?",
+  "Vay! Bütün gece kar yağmış. Ama bu kar nereden geldi? Gökyüzünde kocaman bir kar deposu mu var?"
+ ],
+ [
+  "adorable",
+  "b03",
+  1,
+  1.0,
+  8.172727583889634,
+  356.87697564939344,
+  "Bir kar tanesi yakalayacağım!",
+  "Bir kar tanesi yakalayacağım."
+ ],
+ [
+  "adorable",
+  "b04",
+  1,
+  1.0,
+  1.1162198314033582,
+  349.7359685376132,
+  "Ne kadar güzel!",
+  "Ne kadar güzel."
+ ],
+ [
+  "adorable",
+  "b05",
+  0,
+  1.0,
+  1.6920330311630178,
+  389.1771015558544,
+  "Ama dur! Nereye gitti? Kar tanesi su oldu!",
+  "Ama dur, nereye gitti? Kar tanesi su oldu."
+ ],
+ [
+  "adorable",
+  "b06",
+  2,
+  0.8888888888888888,
+  3.5916350962939645,
+  364.16682741832034,
+  "Evet, Bilge Baykuş! Kar nereden geliyor, sen biliyor musun?",
+  "Evet, Bilge Baykuş. Kay nereden geliyor, sen biliyor musun?"
+ ],
+ [
+  "adorable",
+  "b07",
+  1,
+  1.0,
+  9.338314457439395,
+  273.6047911615889,
+  "Yani kar, sudan mı yapılmış?",
+  "Yani kar sudan mı yapılmış?"
+ ],
+ [
+  "adorable",
+  "b09",
+  1,
+  1.0,
+  3.335774149059752,
+  324.4357597362158,
+  "Su buharı... Hani sıcak çorbanın üstünden yükselen buhar gibi mi?",
+  "Su buharı, hani sıcak çorbanın üstünden yükselen buhar gibi mi?"
+ ],
+ [
+  "adorable",
+  "b11",
+  1,
+  1.0,
+  2.376269345002792,
+  513.5222641946159,
+  "Bulut!",
+  "Bulut!"
+ ],
+ [
+  "adorable",
+  "b13",
+  1,
+  1.0,
+  4.58930398142797,
+  375.94538606322453,
+  "Brrr! Buz kristali!",
+  "Brrr! Buz kristali."
+ ],
+ [
+  "adorable",
+  "b15",
+  1,
+  1.0,
+  1.3375641484400616,
+  352.7778939705645,
+  "İşte kar böyle yağıyormuş!",
+  "İşte kar böyle yağıyormuş."
+ ],
+ [
+  "adorable",
+  "b18",
+  1,
+  1.0,
+  1.2541563131648454,
+  385.82131383962115,
+  "Kocaman görünüyor!",
+  "Kocaman görünüyor."
+ ],
+ [
+  "adorable",
+  "b19",
+  1,
+  0.7692307692307693,
+  6.419811134293593,
+  385.85993292088773,
+  "Bir. İki. Üç. Dört. Beş. Altı!",
+  "Bir, iki, üç, dört, beş, altı."
+ ],
+ [
+  "adorable",
+  "b20",
+  1,
+  1.0,
+  4.61276074909539,
+  320.93403120330544,
+  "Hepsinin mi?",
+  "Hepsinin mi?"
+ ],
+ [
+  "adorable",
+  "b20a",
+  0,
+  1.0,
+  3.3627042825125866,
+  296.64966642060267,
+  "Peki kar neden bembeyaz?",
+  "Peki kar neden bembeyaz?"
+ ],
+ [
+  "adorable",
+  "b20b",
+  1,
+  0.8333333333333334,
+  6.145279717792946,
+  386.93560639097734,
+  "Şşş... Gerçekten de her yer sessiz.",
+  "Şşşt! Gerçekten de her yer sessiz."
+ ],
+ [
+  "adorable",
+  "h1",
+  0,
+  1.0,
+  2.634920701006335,
+  305.3421651462722,
+  "Bilge Baykuş, hayvanlar karda ne yapar?",
+  "Bilge baykuş, hayvanlar karda ne yapar?"
+ ],
+ [
+  "adorable",
+  "h3",
+  1,
+  1.0,
+  1.7111292262588464,
+  373.7551591676096,
+  "Ben de kuşlara yem koyacağım!",
+  "Ben de kuşlara yem koyacağım."
+ ],
+ [
+  "adorable",
+  "b21",
+  1,
+  1.0,
+  2.2360078834921326,
+  350.74604281475587,
+  "Anne! Bir deney yapabilir miyiz?",
+  "Anne, bir deney yapabilir miyiz?"
+ ],
+ [
+  "adorable",
+  "b23",
+  1,
+  1.0,
+  2.774854027878414,
+  289.87417867558565,
+  "Hangisi önce erir acaba?",
+  "Hangisi önce erir acaba?"
+ ],
+ [
+  "adorable",
+  "b24",
+  1,
+  0.7272727272727273,
+  3.599589341373794,
+  368.398242129448,
+  "Bakın! Masadaki buz eriyip su oldu.",
+  "Bakın, masadaki buz eriyip soldu."
+ ],
+ [
+  "adorable",
+  "b25",
+  0,
+  1.0,
+  12.71133822304913,
+  363.1150753022827,
+  "Buzluktaki ise hâlâ buz!",
+  "Buzluktaki ise hâlâ buz."
+ ],
+ [
+  "adorable",
+  "e1",
+  1,
+  0.9,
+  4.072298733374145,
+  325.3727643481951,
+  "Önce beyaz kâğıdı ikiye katlıyoruz. Sonra bir daha, bir daha.",
+  "Önce beyaz kağıdı ikiye katlıyoruz. Sonra bir daha, bir daha."
+ ],
+ [
+  "adorable",
+  "e3",
+  0,
+  0.6666666666666666,
+  3.1893880279543536,
+  391.43158157012545,
+  "Şimdi yavaşça açıyorum... Tadaa!",
+  "Şimdi yavaşça açıyorum. Ta daaa!"
+ ],
+ [
+  "adorable",
+  "g1",
+  1,
+  1.0,
+  4.093745229004854,
+  369.6841237703121,
+  "Ben hazırım!",
+  "Ben hazırım."
+ ],
+ [
+  "adorable",
+  "g2",
+  1,
+  1.0,
+  3.0868656572861672,
+  358.94434293780415,
+  "Tamam Bilge Baykuş, söz!",
+  "Tamam, Bilge Baykuş, söz."
+ ],
+ [
+  "adorable",
+  "b27",
+  1,
+  0.0,
+  NaN,
+  464.1681864048039,
+  "Güneşte!",
+  "Dinle işte."
+ ],
+ [
+  "adorable",
+  "b28",
+  1,
+  1.0,
+  2.667548682259093,
+  424.4006386229115,
+  "Su damlacıklarından!",
+  "Su damlacıklarından."
+ ],
+ [
+  "adorable",
+  "b29",
+  1,
+  0.0,
+  1.668432989080848,
+  423.17845471789644,
+  "Kar yağar!",
+  "Karyar!"
+ ],
+ [
+  "adorable",
+  "q4",
+  1,
+  1.0,
+  12.291592981634208,
+  405.23538648330583,
+  "Altı!",
+  "Altı."
+ ],
+ [
+  "adorable",
+  "q5",
+  1,
+  0.3333333333333333,
+  6.235543280260349,
+  413.5268422695659,
+  "Erir ve su olur!",
+  "Edilvese olur."
+ ],
+ [
+  "adorable",
+  "b31",
+  1,
+  0.8333333333333334,
+  1.1559366787342213,
+  371.602487854799,
+  "Kardan adamım, sen de sudan yapılmışsın!",
+  "Kaydan adamım. Sen de sudan yapılmışsın."
+ ],
+ [
+  "adorable",
+  "b32",
+  0,
+  1.0,
+  2.0686777781955317,
+  391.43158157012545,
+  "Merak ettiğiniz soruları büyüklerinize sormayı unutmayın! Bir sonraki macerada görüşmek üzere. Hoşça kalın!",
+  "Merak ettiğiniz soruları büyüklerinize sormayı unutmayın. Bir sonraki macerada görüşmek üzere. Hoşça kalın."
+ ],
+ [
+  "egitici",
+  "b01",
+  1,
+  1.0,
+  4.94994757233429,
+  227.43067097974594,
+  "Kar nereden geliyor?",
+  "Kar nereden geliyor?"
+ ],
+ [
+  "egitici",
+  "b02",
+  1,
+  1.0,
+  4.601387391643725,
+  253.81197895987094,
+  "Vay! Bütün gece kar yağmış. Ama bu kar nereden geldi? Gökyüzünde kocaman bir kar deposu mu var?",
+  "Vay! Bütün gece kar yağmış. Ama bu kar nereden geldi? Gökyüzünde kocaman bir kar deposu mu var?"
+ ],
+ [
+  "egitici",
+  "b03",
+  1,
+  1.0,
+  1.797408017949847,
+  245.16621119364785,
+  "Bir kar tanesi yakalayacağım!",
+  "Bir kar tanesi yakalayacağım."
+ ],
+ [
+  "egitici",
+  "b04",
+  1,
+  1.0,
+  2.7999206337958142,
+  238.1868050662396,
+  "Ne kadar güzel!",
+  "Ne kadar güzel."
+ ],
+ [
+  "egitici",
+  "b05",
+  0,
+  1.0,
+  3.9339512226541675,
+  280.0,
+  "Ama dur! Nereye gitti? Kar tanesi su oldu!",
+  "Ama dur, nereye gitti? Kar tanesi su oldu."
+ ],
+ [
+  "egitici",
+  "b06",
+  2,
+  1.0,
+  3.9781058290528377,
+  235.45099627104005,
+  "Evet, Bilge Baykuş! Kar nereden geliyor, sen biliyor musun?",
+  "Evet, Bilge Baykuş. Kar nereden geliyor, sen biliyor musun?"
+ ],
+ [
+  "egitici",
+  "b07",
+  1,
+  1.0,
+  3.587941056072811,
+  217.16026665672285,
+  "Yani kar, sudan mı yapılmış?",
+  "Yani kar sudan mı yapılmış?"
+ ],
+ [
+  "egitici",
+  "b09",
+  1,
+  1.0,
+  3.126227647749849,
+  245.16621119364785,
+  "Su buharı... Hani sıcak çorbanın üstünden yükselen buhar gibi mi?",
+  "Su buharı, hani sıcak çorbanın üstünden yükselen buhar gibi mi?"
+ ],
+ [
+  "egitici",
+  "b11",
+  1,
+  1.0,
+  NaN,
+  271.25460788793504,
+  "Bulut!",
+  "Bulut."
+ ],
+ [
+  "egitici",
+  "b13",
+  1,
+  1.0,
+  5.286408876145166,
+  238.1868050662396,
+  "Brrr! Buz kristali!",
+  "Brrr, buz kristali."
+ ],
+ [
+  "egitici",
+  "b15",
+  1,
+  1.0,
+  3.6613626827195653,
+  272.8259698458135,
+  "İşte kar böyle yağıyormuş!",
+  "İşte kar böyle yağıyormuş."
+ ],
+ [
+  "egitici",
+  "b18",
+  1,
+  1.0,
+  4.304467925283619,
+  239.5666071911286,
+  "Kocaman görünüyor!",
+  "Kocaman görünüyor."
+ ],
+ [
+  "egitici",
+  "b19",
+  1,
+  0.7692307692307693,
+  3.581453388634305,
+  213.42958325580668,
+  "Bir. İki. Üç. Dört. Beş. Altı!",
+  "Bir, iki, üç, dört, beş, altı."
+ ],
+ [
+  "egitici",
+  "b20",
+  1,
+  1.0,
+  6.314054869011583,
+  201.4507012015148,
+  "Hepsinin mi?",
+  "Hepsinin mi?"
+ ],
+ [
+  "egitici",
+  "b20a",
+  0,
+  1.0,
+  3.9594862947824163,
+  234.09489832078262,
+  "Peki kar neden bembeyaz?",
+  "Peki kar neden bembeyaz?"
+ ],
+ [
+  "egitici",
+  "b20b",
+  1,
+  1.0,
+  7.310060878981736,
+  220.95616125481965,
+  "Şşş... Gerçekten de her yer sessiz.",
+  "Şşş, gerçekten de her yer sessiz."
+ ],
+ [
+  "egitici",
+  "h1",
+  0,
+  1.0,
+  2.53111859829917,
+  220.95616125481965,
+  "Bilge Baykuş, hayvanlar karda ne yapar?",
+  "Bilge Baykuş, hayvanlar karda ne yapar?"
+ ],
+ [
+  "egitici",
+  "h3",
+  1,
+  1.0,
+  2.74075812011562,
+  230.07328808402127,
+  "Ben de kuşlara yem koyacağım!",
+  "Ben de kuşlara yem koyacağım."
+ ],
+ [
+  "egitici",
+  "b21",
+  1,
+  0.8,
+  4.358929977816671,
+  281.62202349899894,
+  "Anne! Bir deney yapabilir miyiz?",
+  "En bir deney yapabilir miyiz?"
+ ],
+ [
+  "egitici",
+  "b23",
+  1,
+  1.0,
+  5.009598810974146,
+  175.88098419633008,
+  "Hangisi önce erir acaba?",
+  "Hangisi önce erir acaba?"
+ ],
+ [
+  "egitici",
+  "b24",
+  1,
+  1.0,
+  3.3983812796532953,
+  270.4621720989567,
+  "Bakın! Masadaki buz eriyip su oldu.",
+  "Bakın, masadaki buz eriyip su oldu."
+ ],
+ [
+  "egitici",
+  "b25",
+  0,
+  1.0,
+  4.254766562522658,
+  308.8952232467459,
+  "Buzluktaki ise hâlâ buz!",
+  "Buzluktaki ise hâlâ buz."
+ ],
+ [
+  "egitici",
+  "e1",
+  1,
+  1.0,
+  4.429744647045651,
+  207.35365732011897,
+  "Önce beyaz kâğıdı ikiye katlıyoruz. Sonra bir daha, bir daha.",
+  "Önce beyaz kâğıdı ikiye katlıyoruz. Sonra bir daha, bir daha."
+ ],
+ [
+  "egitici",
+  "e3",
+  0,
+  0.6666666666666666,
+  3.8775827695495426,
+  267.35564909491666,
+  "Şimdi yavaşça açıyorum... Tadaa!",
+  "Şimdi yavaşça açıyorum. Ta daaa!"
+ ],
+ [
+  "egitici",
+  "g1",
+  1,
+  1.0,
+  7.654791157464656,
+  470.31411147473204,
+  "Ben hazırım!",
+  "Ben hazırım."
+ ],
+ [
+  "egitici",
+  "g2",
+  1,
+  1.0,
+  3.4343033509247314,
+  195.71579078506272,
+  "Tamam Bilge Baykuş, söz!",
+  "Tamam, Bilge Baykuş, söz."
+ ],
+ [
+  "egitici",
+  "b27",
+  1,
+  1.0,
+  4.5579208919355825,
+  251.62341463318958,
+  "Güneşte!",
+  "Güneşte."
+ ],
+ [
+  "egitici",
+  "b28",
+  1,
+  1.0,
+  3.8588156292673754,
+  288.20462626017775,
+  "Su damlacıklarından!",
+  "Su damlacıklarından."
+ ],
+ [
+  "egitici",
+  "b29",
+  1,
+  0.0,
+  3.4469247631157605,
+  273.6047911615889,
+  "Kar yağar!",
+  "Karyad."
+ ],
+ [
+  "egitici",
+  "q4",
+  1,
+  1.0,
+  4.488534727502952,
+  204.97199743238755,
+  "Altı!",
+  "Altı."
+ ],
+ [
+  "egitici",
+  "q5",
+  1,
+  1.0,
+  4.765239784531481,
+  261.249237630306,
+  "Erir ve su olur!",
+  "erir ve su olur."
+ ],
+ [
+  "egitici",
+  "b31",
+  1,
+  1.0,
+  2.060137535861785,
+  251.62341463318958,
+  "Kardan adamım, sen de sudan yapılmışsın!",
+  "Kardan adamım, sen de sudan yapılmışsın."
+ ],
+ [
+  "egitici",
+  "b32",
+  0,
+  1.0,
+  3.8403106436646177,
+  247.30067497779123,
+  "Merak ettiğiniz soruları büyüklerinize sormayı unutmayın! Bir sonraki macerada görüşmek üzere. Hoşça kalın!",
+  "Merak ettiğiniz soruları büyüklerinize sormayı unutmayın. Bir sonraki macerada görüşmek üzere. Hoşça kalın."
+ ]
+]
