@@ -1,0 +1,236 @@
+{
+ "model_id": "music_v2_5",
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]",
+    "duration_ms": 3000,
+    "positive_styles": [
+     "swing big band",
+     "150 BPM, 4/4 time, major key",
+     "classy cheerful male crooner lead with children's choir",
+     "clear natural Turkish pronunciation",
+     "natural live band recording, real human singers, warm and organic, dynamic, not over-compressed",
+     "signature instrument: walking bass, saxophone, trumpet and finger snaps",
+     "Turkish children's song",
+     "native Turkish singer",
+     "great production quality",
+     "catchy 2-bar big band horn hook",
+     "stylish, lively and fun"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Chorus]\nHop hop hop, zıpla zıpla!\nÇırp çırp çırp, ellerle!\nSağa dön, sola dön\nYeni yıl geldi, hey, mutlu yıllar!",
+    "duration_ms": 19200,
+    "positive_styles": [
+     "swing big band",
+     "150 BPM, 4/4 time, major key",
+     "classy cheerful male crooner lead with children's choir",
+     "clear natural Turkish pronunciation",
+     "vocals enter immediately on beat one, no extra intro",
+     "chorus: 'hop hop hop' and 'çırp çırp çırp' sung right on the beat with hand claps",
+     "kids choir joins",
+     "natural live band feel"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Verse 1]\nLapa lapa kar yağıyor\nSokaklar ışıl ışıl\nKardan adam kapıda\nHavuç burnu turuncu",
+    "duration_ms": 19200,
+    "positive_styles": [
+     "swing big band",
+     "150 BPM, 4/4 time, major key",
+     "classy cheerful male crooner lead with children's choir",
+     "clear natural Turkish pronunciation",
+     "verse, lead singer",
+     "natural live band feel"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Chorus]\nHop hop hop, zıpla zıpla!\nÇırp çırp çırp, ellerle!\nSağa dön, sola dön\nYeni yıl geldi, hey, mutlu yıllar!",
+    "duration_ms": 19200,
+    "positive_styles": [
+     "swing big band",
+     "150 BPM, 4/4 time, major key",
+     "classy cheerful male crooner lead with children's choir",
+     "clear natural Turkish pronunciation",
+     "chorus: 'hop hop hop' and 'çırp çırp çırp' sung right on the beat with hand claps",
+     "kids choir joins",
+     "natural live band feel"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Verse 2]\nAnnem, babam, kardeşim\nSofrada gülen yüzler\nGözümü kapar, dilek tutarım\nHerkes mutlu, herkes güler",
+    "duration_ms": 19200,
+    "positive_styles": [
+     "swing big band",
+     "150 BPM, 4/4 time, major key",
+     "classy cheerful male crooner lead with children's choir",
+     "clear natural Turkish pronunciation",
+     "verse, lead singer",
+     "natural live band feel"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Chorus]\nHop hop hop, zıpla zıpla!\nÇırp çırp çırp, ellerle!\nSağa dön, sola dön\nYeni yıl geldi, hey, mutlu yıllar!",
+    "duration_ms": 19200,
+    "positive_styles": [
+     "swing big band",
+     "150 BPM, 4/4 time, major key",
+     "classy cheerful male crooner lead with children's choir",
+     "clear natural Turkish pronunciation",
+     "chorus: 'hop hop hop' and 'çırp çırp çırp' sung right on the beat with hand claps",
+     "kids choir joins",
+     "natural live band feel"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Bridge - countdown]\nHaydi sayıyoruz!\nOn, dokuz, sekiz, yedi\nAltı, beş, dört, üç\nİki, bir...\nMUTLU YILLAR!",
+    "duration_ms": 19200,
+    "positive_styles": [
+     "swing big band",
+     "150 BPM, 4/4 time, major key",
+     "classy cheerful male crooner lead with children's choir",
+     "clear natural Turkish pronunciation",
+     "everyone shouts the countdown together, loud, clear and excited, kids choir and lead singer in unison",
+     "build-up then big release on MUTLU YILLAR"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Chorus]\nHop hop hop, zıpla zıpla!\nÇırp çırp çırp, ellerle!\nSağa dön, sola dön\nYeni yıl geldi, hey, mutlu yıllar!",
+    "duration_ms": 19200,
+    "positive_styles": [
+     "swing big band",
+     "150 BPM, 4/4 time, major key",
+     "classy cheerful male crooner lead with children's choir",
+     "clear natural Turkish pronunciation",
+     "chorus: 'hop hop hop' and 'çırp çırp çırp' sung right on the beat with hand claps",
+     "kids choir joins",
+     "natural live band feel"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Outro chorus]\nMutlu yıllar anneme, mutlu yıllar babama\nMutlu yıllar sana, bana, hepimize!",
+    "duration_ms": 12800,
+    "positive_styles": [
+     "swing big band",
+     "150 BPM, 4/4 time, major key",
+     "classy cheerful male crooner lead with children's choir",
+     "clear natural Turkish pronunciation",
+     "every word of the final lines sung clearly by everyone, big finish"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   },
+   {
+    "text": "[Instrumental Outro]",
+    "duration_ms": 3000,
+    "positive_styles": [
+     "short happy ending, final hit",
+     "swing big band",
+     "150 BPM, 4/4 time, major key",
+     "short punchy ending"
+    ],
+    "negative_styles": [
+     "foreign accent",
+     "off-key",
+     "lullaby",
+     "robotic voice",
+     "autotune",
+     "over-compressed",
+     "harsh bright mix",
+     "synthetic vocals"
+    ]
+   }
+  ]
+ },
+ "with_timestamps": true,
+ "seed": 23
+}

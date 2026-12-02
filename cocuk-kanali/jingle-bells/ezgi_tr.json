@@ -1,0 +1,6 @@
+[
+ {"ad": "Nakarat 1. satır", "ilk_soz": "Çan", "kacinci": 0, "heceler": [["Çan",1],["çan",1],["çan,",1],["çan",1],["çan",1],["çan,",1],["çalsın",2],["her",1],["yerde",2]], "nota": [4,4,4,4,4,4,4,7,0,2,4]},
+ {"ad": "Nakarat 2. satır", "ilk_soz": "Kar", "kacinci": 0, "heceler": [["Kar",1],["yağıyor",3],["lapa",2],["lapa,",2],["kızakla",3],["gidelim,",3]], "nota": [5,5,5,5,5,4,4,4,4,2,2,4,2,7]},
+ {"ad": "Nakarat 3. satır", "ilk_soz": "Çan", "kacinci": 6, "heceler": [["Çan",1],["çan",1],["çan,",1],["çan",1],["çan",1],["çan,",1],["çalsın",2],["her",1],["yerde",2]], "nota": [4,4,4,4,4,4,4,7,0,2,4]},
+ {"ad": "Kıta 1-2. satır", "ilk_soz": "Bembeyaz", "kacinci": 0, "heceler": [["Bembeyaz",3],["karda",2],["Kızakla",3],["kayıyoruz",4]], "nota": [7,4,2,0,-5,-5,-5,-5,4,2,0,-3]}
+]

@@ -1,0 +1,7 @@
+[
+ {"ad": "Nakarat 1. satır", "ilk_soz": "Jingle", "kacinci": 0, "heceler": [["Jingle",2],["bells,",1],["jingle",2],["bells,",1],["jingle",2],["all",1],["the",1],["way!",1]], "nota": [4,4,4,4,4,4,4,7,0,2,4]},
+ {"ad": "Nakarat 2. satır", "ilk_soz": "Oh", "kacinci": 0, "heceler": [["Oh",1],["what",1],["fun",1],["it",1],["is",1],["to",1],["ride",1],["in",1],["a",1],["one-horse",2],["open",2],["sleigh,",1]], "nota": [5,5,5,5,5,4,4,4,4,2,2,4,2,7]},
+ {"ad": "Nakarat 3. satır", "ilk_soz": "Jingle", "kacinci": 2, "heceler": [["Jingle",2],["bells,",1],["jingle",2],["bells,",1],["jingle",2],["all",1],["the",1],["way!",1]], "nota": [4,4,4,4,4,4,4,7,0,2,4]},
+ {"ad": "Kıta 1. satır", "ilk_soz": "Dashing", "kacinci": 0, "heceler": [["Dashing",2],["through",1],["the",1],["snow",1],["In",1],["a",1],["one-horse",2],["open",2],["sleigh",1]], "nota": [7,4,2,0,-5,-5,-5,-5,4,2,0,-3]},
+ {"ad": "Kıta 3. satır", "ilk_soz": "O'er", "kacinci": 0, "heceler": [["O'er",1],["the",1],["fields",1],["we",1],["go",1],["Laughing",2],["all",1],["the",1],["way",1]], "nota": [-3,5,4,2,-1,7,7,5,2,4]}
+]

@@ -36,3 +36,22 @@ Klip sağlayıcısı (`klip_uret.py --saglayici=oto|minimax|eleven`):
 - Ölçülen örnek (23 Kasım, Orman Hayvanları): 16 kare, 7 klip ve yeniden üretilen 1 klip, 2 şarkı denemesi = toplam 42.600 kredi. Bu videonun gönderim notundaki "yaklaşık 28.000" tahmini yanlıştı; doğrusu budur.
 - Aynı video sahibinin isteğiyle tümü hareketli hâle getirildi (9 klip daha): toplam yaklaşık 75.000 kredi. ElevenLabs kredisi aylık 610.000; 21 Aralık 2026'da yenileniyor.
 - Ölçülen örnek (23 Kasım, Oyuncakları Toplama; klipler Hailuo ile): 17 kare ve 4 şarkı denemesi = 17.100 kredi; 16 klip = yaklaşık 3 dolar. Bütün sahneler hareketli.
+
+## Müzik çeşitliliği (29.11.2026'dan itibaren KALICI KURAL)
+
+İzleyici eleştirisi: "Birkaç videoya girdim, aynı melodi." Nedeni: bütün şarkılar aynı sabit stille (coşkulu, 130 BPM, kadın vokal) üretildi.
+
+1. **Müzik kimliği zorunlu.** Her yeni şarkının `sozler.json` dosyasına `muzik` alanı yazılır:
+   `{"tur": "vals", "tempo": 96, "ton": "majör", "olcu": "3/4", "solist": "erkek", "imza_calgi": "accordion", "kanca": "soru-cevap"}`
+   - tur: marş, vals, 6/8 salınım, kalipso, country, rock'n'roll, ninni, türk halk-pop, denizci, disko, bossa, bando, a cappella koro
+   - tempo 80-150; ton majör/minör; olcu 2/4, 3/4, 4/4, 6/8; solist kadın, erkek, çocuk, düet, koro; imza çalgı serbest (İngilizce yazılır, modele gider)
+   - `sarki_uret.py` tür, tempo, solist ve çalgıyı bu alandan kurar; sabit stil kümesi yalnız dil, telaffuz ve kalite satırlarını taşır.
+   - Bölüm süreleri (`sure_ms`) seçilen tempoya göre hesaplanır: bir ölçü = vuruş sayısı × 60000 / tempo ms.
+   - `python3 uretim/sarki_uret.py <klasör> deneme_1 en+ --kuru` yalnız planı yazar (kredi harcamaz); önce buna bakılır.
+2. **Tekrar yasağı.** `cocuk-kanali/muzik_kaydi.json` (okunur hâli `MUZIK_KAYDI.md`): yeni şarkı son 5 şarkıyla aynı tür+solist birleşimini kullanamaz,
+   tempo farkı en az 15 BPM olmalı. `sarki_uret.py` bunu kendisi denetler ve durur (`--zorla` yalnız bilinçli istisna için).
+   Şarkı seçildikten sonra kayda eklenir.
+3. **Benzerlik denetimi.** Seçilen şarkı: `python3 uretim/benzerlik_denetle.py yeni <klasör>/deneme_N.mp3` (yerel, kredisiz).
+   Yayınlanmış şarkılarla ezgi uzaklığı ölçülür; en yakın şarkı eşiğin altındaysa (çıkış kodu 2) yeni tohum ya da yeni kimlikle yeniden üretilir.
+   Yayınlanan her şarkıdan sonra `python3 uretim/benzerlik_denetle.py paket` yeniden çalıştırılır (eşik ve rapor güncellenir).
+4. **Melodi kancası.** Sözlerde her şarkıda farklı bir kalıp: soru-cevap, sayma, el çırpma bölümü, yankı ("tekrar et"), hızlanan son nakarat… `muzik.kanca` alanına yazılır.

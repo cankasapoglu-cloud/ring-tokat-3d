@@ -1,0 +1,110 @@
+{
+ "not": "Hop Hop Yeni Yıl! (Türkçe). ref: 1 = Pıtır ana karesi; aile sahnelerinde 2 = Pıtır'ın Ailesi karesi, sonra t_sofra.",
+ "kalite": "high",
+ "ref": [
+  "yilbasi-ortak/kare/ana_1.png"
+ ],
+ "stil": "The orange kitten is exactly the same character as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose). He wears a knitted solid red scarf wrapped once around his neck with the ends hanging in front, and a knitted solid red beanie hat with a small red pom-pom; no other clothes. Elegant, cozy winter evening: warm golden light, deep red and pine green accents, night-blue sky, sparkling snow, warm house light glowing from windows, soft bokeh fairy lights. High-quality 3D CGI render in the style of modern 3D preschool nursery-rhyme cartoons, soft rounded toy-like shapes, smooth plush toy materials, rich saturated colors, cinematic soft lighting, wide 16:9 composition, no church, no steeple, no bell tower, no religious symbols, no Santa Claus, no reindeer, no candles, no text, no letters, no numbers, no logos, no signs, no watermark.",
+ "sahneler": [
+  {
+   "ad": "t_sofra",
+   "prompt": "A cozy family dinner table by a big window on New Year's Eve: the orange kitten sits at the table with his mom, dad and little sister, everyone laughing with happy faces; plates of food, a bowl of fruit, cookies and glasses of juice; warm golden lamp light, a small decorated pine tree in the corner, snow falling outside the window. No candles. The family looks exactly like the cats in the family reference image: dad is a big orange striped cat with a green tie, mom is a cream-and-orange cat with a blue neckerchief, and the little sister is a tiny cream-white kitten with a small pink bow.",
+   "video": "The family laughs and chats happily around the table, the little sister claps, snow falls outside the window. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "pitirin-ailesi/aile.png"
+   ]
+  },
+  {
+   "ad": "t_baslik",
+   "prompt": "The orange kitten jumps joyfully in the air with both paws raised on a snowy, brightly lit little village street at night, big smile; strings of golden lights and glowing windows behind him; snow falling.",
+   "video": "The kitten jumps up and down joyfully with paws in the air, snow falls, lights twinkle. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text."
+  },
+  {
+   "ad": "t_sokak",
+   "prompt": "Wide view of a charming little village street at night with heavy fluffy snow falling ('lapa lapa'), houses with glowing golden windows and strings of lights; the orange kitten walks happily along the snowy sidewalk toward the viewer. Low houses only, no towers.",
+   "video": "Thick fluffy snow falls, the kitten walks happily forward looking around at the lights. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text."
+  },
+  {
+   "ad": "t_kar_yakin",
+   "prompt": "Close-up of the orange kitten looking up at big fluffy snowflakes falling, mouth open in delight, one snowflake landing on his nose; golden bokeh lights behind.",
+   "video": "Fluffy snowflakes fall, one lands on his nose, the kitten giggles and blinks. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text."
+  },
+  {
+   "ad": "t_kardan_adam",
+   "prompt": "A cheerful snowman with a bright orange carrot nose, coal-button eyes and a little red scarf stands next to a cozy house's front door with a wreath; the orange kitten stands beside the snowman, smiling and pointing at the carrot nose; warm light from the door window.",
+   "video": "The kitten points at the snowman and laughs, snow falls gently, door light glows. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text."
+  },
+  {
+   "ad": "t_havuc",
+   "prompt": "Close-up of the snowman's face with its bright orange carrot nose and coal-button smile, the orange kitten's happy face peeking in from the side, giggling; snowflakes and warm bokeh.",
+   "video": "The kitten peeks and giggles next to the snowman, snowflakes drift. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text."
+  },
+  {
+   "ad": "t_hop",
+   "prompt": "Front view, full body: the orange kitten jumps high in the snow in the lit village square with both paws up, a huge joyful smile; snow powder puffs under his feet; strings of golden lights behind.",
+   "video": "The kitten jumps up and down to the beat, landing softly in the snow, smiling. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text."
+  },
+  {
+   "ad": "t_cirp",
+   "prompt": "Medium shot from a slight side angle: the orange kitten claps his paws together joyfully, eyes bright, snowy street with warm golden lights behind.",
+   "video": "The kitten claps his paws to the beat, smiling and bouncing. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text."
+  },
+  {
+   "ad": "t_don",
+   "prompt": "Low-angle full-body view: the orange kitten spins around with paws out in a happy dance in the snow, his red scarf ends swinging, sparkling lights and snowflakes around him.",
+   "video": "The kitten turns to the right, then to the left, dancing happily; scarf ends swing. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text."
+  },
+  {
+   "ad": "t_dans_arkadas",
+   "prompt": "The orange kitten dances with his two friends in the snowy lit village square, all three jumping with paws in the air. Pıtır's two friends look exactly as in the friends reference image: a small white bunny wearing a knitted green scarf and a small brown puppy wearing a knitted yellow scarf.",
+   "video": "The three friends jump and clap together to the beat, smiling. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "jingle-bells/en/video/kare/e_arkadas_zil.png"
+   ]
+  },
+  {
+   "ad": "t_sofra_yakin",
+   "prompt": "Close-up at the family table: the orange kitten and his tiny little sister laugh together, cheeks round with joy, mom and dad smiling softly in the background; warm golden light. No candles. The family looks exactly like the cats in the family reference image: dad is a big orange striped cat with a green tie, mom is a cream-and-orange cat with a blue neckerchief, and the little sister is a tiny cream-white kitten with a small pink bow.",
+   "video": "The kitten and his little sister laugh together, mom and dad smile. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "hop-hop-yeni-yil/kare/t_sofra.png"
+   ]
+  },
+  {
+   "ad": "t_dilek",
+   "prompt": "The orange kitten stands by a frosted window at night with eyes closed and paws together under his chin, making a wish with a peaceful smile; outside the window, snow falls and village lights glow; a shooting star streaks across the night sky.",
+   "video": "The kitten keeps his eyes closed making a wish, a shooting star crosses the sky outside, snow falls. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text."
+  },
+  {
+   "ad": "t_geri_sayim",
+   "prompt": "The orange kitten with his mom, dad and little sister stand together in front of a big window in their cozy living room, looking excitedly out at the night sky, waiting; warm golden room light, decorated small pine tree. No candles. The family looks exactly like the cats in the family reference image: dad is a big orange striped cat with a green tie, mom is a cream-and-orange cat with a blue neckerchief, and the little sister is a tiny cream-white kitten with a small pink bow.",
+   "video": "The family bounces with excitement, holding paws, looking out the window. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "hop-hop-yeni-yil/kare/t_sofra.png"
+   ]
+  },
+  {
+   "ad": "t_konfeti",
+   "prompt": "Celebration in the cozy living room: colorful confetti and golden streamers fall from above, the orange kitten and his family cheer with paws in the air; far away outside the big window, small colorful fireworks bloom in the night sky behind the glass. No candles. The family looks exactly like the cats in the family reference image: dad is a big orange striped cat with a green tie, mom is a cream-and-orange cat with a blue neckerchief, and the little sister is a tiny cream-white kitten with a small pink bow.",
+   "video": "Confetti falls, the family cheers and jumps happily, distant fireworks bloom softly behind the window glass. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "hop-hop-yeni-yil/kare/t_sofra.png"
+   ]
+  },
+  {
+   "ad": "t_final",
+   "prompt": "The orange kitten, his family and his two friends stand together on the snowy front porch of the cozy house, all smiling and waving to the viewer; golden lights and gentle snowfall. The family looks exactly like the cats in the family reference image: dad is a big orange striped cat with a green tie, mom is a cream-and-orange cat with a blue neckerchief, and the little sister is a tiny cream-white kitten with a small pink bow. Pıtır's two friends look exactly as in the friends reference image: a small white bunny wearing a knitted green scarf and a small brown puppy wearing a knitted yellow scarf. The porch is lit only by electric wall lamps mounted high beside the door; there are NO lanterns on the ground and NO candles anywhere near the characters.",
+   "video": "Everyone waves goodbye happily, snow falls, lights twinkle. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "hop-hop-yeni-yil/kare/t_sofra.png",
+    "jingle-bells/en/video/kare/e_arkadas_zil.png"
+   ]
+  }
+ ]
+}

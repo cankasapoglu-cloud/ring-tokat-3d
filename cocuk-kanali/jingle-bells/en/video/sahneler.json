@@ -1,0 +1,149 @@
+{
+ "not": "Jingle Bells (New Tune) İngilizce video. ref: 1 = Pıtır ana karesi (kırmızı atkı ve bere); kızak ve arkadaş sahnelerinde 2 = o sahnenin çapa karesi.",
+ "kalite": "high",
+ "ref": [
+  "yilbasi-ortak/kare/ana_1.png"
+ ],
+ "stil": "The orange kitten is exactly the same character as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose). He wears a knitted solid red scarf wrapped once around his neck with the ends hanging in front, and a knitted solid red beanie hat with a small red pom-pom; no other clothes. Elegant, cozy winter evening: warm golden light, deep red and pine green accents, night-blue sky, sparkling snow, warm house light glowing from windows, soft bokeh fairy lights. High-quality 3D CGI render in the style of modern 3D preschool nursery-rhyme cartoons, soft rounded toy-like shapes, smooth plush toy materials, rich saturated colors, cinematic soft lighting, wide 16:9 composition, no church, no steeple, no bell tower, no religious symbols, no Santa Claus, no reindeer, no candles, no text, no letters, no numbers, no logos, no signs, no watermark.",
+ "sahneler": [
+  {
+   "ad": "e_kizak_yol",
+   "prompt": "Wide view of a straight, flat snowy forest road at blue hour between tall snow-covered pine trees with warm golden fairy lights. A small open wooden red sleigh pulled by ONE gentle brown horse with a harness of small golden bells walks slowly along the flat road toward the viewer. A kind grown-up brown bear in a dark green coat sits in front and holds the reins; the orange kitten sits safely beside him, smiling. Soft snowfall.",
+   "video": "The horse walks slowly forward along the flat road pulling the sleigh, the bells sway gently, snow falls softly; the kitten smiles and looks around. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png"
+   ]
+  },
+  {
+   "ad": "e_arkadas_zil",
+   "prompt": "Medium shot on a snowy village street under warm street lamps and strings of golden lights: the orange kitten stands in the middle between his two friends, a small white bunny wearing a knitted green scarf and a small brown puppy wearing a knitted yellow scarf. Each of the three holds one small golden handbell and rings it happily, all smiling and singing. Bokeh lights behind them.",
+   "video": "The three friends ring their small golden handbells to the beat and sway happily from side to side, singing. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png"
+   ]
+  },
+  {
+   "ad": "e_baslik",
+   "prompt": "The orange kitten sits in the small open wooden red sleigh on a snowy hill at dusk, smiling at the viewer and waving one paw; below in the valley a cozy village glows with warm golden windows; night-blue sky with first stars. The sleigh, the single gentle brown horse and the grown-up driver look exactly as in the sleigh reference image: a small open wooden red sleigh pulled by ONE brown horse with a harness of small golden bells, driven by a kind grown-up brown bear in a dark green coat who holds the reins.",
+   "video": "The kitten waves happily; snow falls softly and village lights twinkle. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "jingle-bells/en/video/kare/e_kizak_yol.png"
+   ]
+  },
+  {
+   "ad": "e_kizak_yan",
+   "prompt": "Side view at eye level of the small open wooden red sleigh moving slowly on a flat snowy forest road, pulled by ONE gentle brown horse; the grown-up brown bear in a dark green coat holds the reins, the orange kitten sits beside him with a big smile. Pine trees with golden lights in the background. The sleigh, the single gentle brown horse and the grown-up driver look exactly as in the sleigh reference image: a small open wooden red sleigh pulled by ONE brown horse with a harness of small golden bells, driven by a kind grown-up brown bear in a dark green coat who holds the reins.",
+   "video": "The horse trots slowly from left to right pulling the sleigh, the kitten smiles, snowflakes drift. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "jingle-bells/en/video/kare/e_kizak_yol.png"
+   ]
+  },
+  {
+   "ad": "e_tarla",
+   "prompt": "Very wide view of a flat open snowy field under a big moon and night-blue sky; the small sleigh with ONE horse crosses the flat field slowly in the middle distance, leaving gentle tracks; warm lights of a distant village on the horizon. The sleigh, the single gentle brown horse and the grown-up driver look exactly as in the sleigh reference image: a small open wooden red sleigh pulled by ONE brown horse with a harness of small golden bells, driven by a kind grown-up brown bear in a dark green coat who holds the reins.",
+   "video": "The sleigh moves slowly across the flat field, snow sparkles, clouds drift slowly. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "jingle-bells/en/video/kare/e_kizak_yol.png"
+   ]
+  },
+  {
+   "ad": "e_gulme",
+   "prompt": "Close-up of the orange kitten sitting in the open red sleigh, laughing happily with eyes squeezed shut, his red scarf ends fluttering gently in the breeze; snowflakes and soft golden bokeh behind him. The sleigh, the single gentle brown horse and the grown-up driver look exactly as in the sleigh reference image: a small open wooden red sleigh pulled by ONE brown horse with a harness of small golden bells, driven by a kind grown-up brown bear in a dark green coat who holds the reins.",
+   "video": "The kitten laughs joyfully and bounces a little in his seat, his scarf flutters, snowflakes drift by. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "jingle-bells/en/video/kare/e_kizak_yol.png"
+   ]
+  },
+  {
+   "ad": "e_canlar",
+   "prompt": "Close-up of the gentle brown horse's harness with a row of small shiny golden bells, snowflakes landing on them, the horse's mane softly visible; warm golden backlight, very shallow depth of field. No characters' faces needed.",
+   "video": "The small golden bells swing and jingle gently as the horse walks, snowflakes sparkle. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "jingle-bells/en/video/kare/e_kizak_yol.png"
+   ]
+  },
+  {
+   "ad": "e_yildiz",
+   "prompt": "Wide view of a magical starry night sky full of twinkling stars above snowy pine trees; at the bottom a tiny warm lantern glow of the small sleigh on the forest road. Calm and beautiful.",
+   "video": "Stars twinkle softly, a few snowflakes drift, the tiny lantern glow moves slowly along the road. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "jingle-bells/en/video/kare/e_kizak_yol.png"
+   ]
+  },
+  {
+   "ad": "e_kasaba",
+   "prompt": "View from a gentle snowy slope down to a cozy little village with glowing golden windows, strings of lights between the houses and a big decorated pine tree in the square; night-blue sky. The orange kitten stands in the foreground seen from behind, looking at the village. Low houses only, no towers.",
+   "video": "The kitten stays facing away from the camera looking at the village, only his tail sways gently and his scarf ends move in the breeze; village lights twinkle and snow falls gently. He does not turn around. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png"
+   ]
+  },
+  {
+   "ad": "e_kasaba_kizak",
+   "prompt": "The small open red sleigh with ONE horse passes slowly along the flat main street of the glowing village; the orange kitten in the sleigh waves to his two friends on the sidewalk, who wave back. Warm shop-window light, golden garlands, gentle snowfall. The sleigh, the single gentle brown horse and the grown-up driver look exactly as in the sleigh reference image: a small open wooden red sleigh pulled by ONE brown horse with a harness of small golden bells, driven by a kind grown-up brown bear in a dark green coat who holds the reins. Pıtır's two friends look exactly as in the friends reference image: a small white bunny wearing a knitted green scarf and a small brown puppy wearing a knitted yellow scarf.",
+   "video": "The sleigh moves slowly along the street, everyone waves and smiles, lights twinkle. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "jingle-bells/en/video/kare/e_kizak_yol.png",
+    "jingle-bells/en/video/kare/e_arkadas_zil.png"
+   ]
+  },
+  {
+   "ad": "e_zil_yakin",
+   "prompt": "Close-up of the orange kitten happily ringing a small golden handbell held up in one paw, singing with his mouth open in joy; beautiful golden bokeh lights and falling snow behind.",
+   "video": "The kitten rings the handbell to the beat and sways his head while singing. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png"
+   ]
+  },
+  {
+   "ad": "e_dans",
+   "prompt": "The orange kitten and his two friends hold paws and dance in a circle in the soft snow of the village square, laughing; a big pine tree with warm lights stands behind them. Pıtır's two friends look exactly as in the friends reference image: a small white bunny wearing a knitted green scarf and a small brown puppy wearing a knitted yellow scarf.",
+   "video": "The three friends sway gently side to side in place, holding paws and laughing. Their faces, big dark brown eyes and colors stay exactly as in the first frame for the whole clip. All three always fully visible at the same distance. Static wide camera. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "jingle-bells/en/video/kare/e_arkadas_zil.png"
+   ]
+  },
+  {
+   "ad": "e_agac",
+   "prompt": "A big pine tree in the village square decorated with deep red and golden ornaments and warm fairy lights glowing in beautiful bokeh; a golden star on the top; gift boxes with ribbons under it; gentle snowfall; the orange kitten looks up at the tree in wonder from the side.",
+   "video": "The tree lights twinkle and shimmer, snowflakes drift, the kitten looks up in wonder. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png"
+   ]
+  },
+  {
+   "ad": "e_kar",
+   "prompt": "The orange kitten stands in a quiet snowy lane at night with both paws stretched out, catching big sparkling snowflakes, smiling up at the sky; warm window light glows on the snow.",
+   "video": "Big snowflakes fall slowly, the kitten catches them in his paws and giggles. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png"
+   ]
+  },
+  {
+   "ad": "e_sarki",
+   "prompt": "The orange kitten and his two friends stand side by side in front of a cozy house with a warm glowing window, singing together joyfully with open mouths, paws on each other's shoulders; snowy porch with a wreath of pine branches. Pıtır's two friends look exactly as in the friends reference image: a small white bunny wearing a knitted green scarf and a small brown puppy wearing a knitted yellow scarf. The porch is lit only by electric wall lamps mounted high beside the door; there are NO lanterns on the ground and NO candles anywhere near the characters.",
+   "video": "The friends sway together from side to side while singing happily. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "jingle-bells/en/video/kare/e_arkadas_zil.png"
+   ]
+  },
+  {
+   "ad": "e_final",
+   "prompt": "The orange kitten and his two friends stand in the snowy village square in front of the lit pine tree, all smiling and waving goodbye to the viewer. Pıtır's two friends look exactly as in the friends reference image: a small white bunny wearing a knitted green scarf and a small brown puppy wearing a knitted yellow scarf.",
+   "video": "Everyone waves goodbye happily; lights twinkle and snow falls gently. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+   "ref": [
+    "yilbasi-ortak/kare/ana_1.png",
+    "jingle-bells/en/video/kare/e_arkadas_zil.png"
+   ]
+  }
+ ]
+}

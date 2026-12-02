@@ -1,0 +1,149 @@
+{
+ "baslik": "Hop Hop Yeni Yıl!",
+ "baslik_yazi": "Hop Hop Yeni Yıl!",
+ "model": "music_v2_5",
+ "muzik": {
+  "tur": "funk-disko",
+  "tempo": 114,
+  "ton": "majör",
+  "olcu": "4/4",
+  "solist": "çocuk-erkek düet",
+  "imza_calgi": "slap bass, brass section and sparkly synth",
+  "kanca": "hareket komutları (hop, çırp, dön) + geri sayım",
+  "dogal": true
+ },
+ "giris_ms": 3000,
+ "bitis_ms": 3000,
+ "ek_stil": [
+  "catchy 2-bar brass and slap bass hook",
+  "stylish, lively and fun"
+ ],
+ "bitis_stil": [
+  "short punchy ending"
+ ],
+ "bolumler": [
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "satirlar": [
+    "Hop hop hop, zıpla zıpla!",
+    "Çırp çırp çırp, ellerle!",
+    "Sağa dön, sola dön",
+    "Yeni yıl geldi, hey, mutlu yıllar!"
+   ],
+   "sure_ms": 16842,
+   "stiller_en": [
+    "vocals enter immediately on beat one, no extra intro",
+    "chorus: 'hop hop hop' and 'çırp çırp çırp' sung right on the beat with hand claps",
+    "kids choir joins",
+    "natural live band feel"
+   ]
+  },
+  {
+   "ad": "Kıta 1",
+   "etiket": "Verse 1",
+   "satirlar": [
+    "Lapa lapa kar yağıyor",
+    "Sokaklar ışıl ışıl",
+    "Kardan adam kapıda",
+    "Havuç burnu turuncu"
+   ],
+   "sure_ms": 16842,
+   "stiller_en": [
+    "verse, lead singer",
+    "natural live band feel"
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "satirlar": [
+    "Hop hop hop, zıpla zıpla!",
+    "Çırp çırp çırp, ellerle!",
+    "Sağa dön, sola dön",
+    "Yeni yıl geldi, hey, mutlu yıllar!"
+   ],
+   "sure_ms": 16842,
+   "stiller_en": [
+    "chorus: 'hop hop hop' and 'çırp çırp çırp' sung right on the beat with hand claps",
+    "kids choir joins",
+    "natural live band feel"
+   ]
+  },
+  {
+   "ad": "Kıta 2",
+   "etiket": "Verse 2",
+   "satirlar": [
+    "Annem, babam, kardeşim",
+    "Sofrada gülen yüzler",
+    "Gözümü kapar, dilek tutarım",
+    "Herkes mutlu, herkes güler"
+   ],
+   "sure_ms": 16842,
+   "stiller_en": [
+    "verse, lead singer",
+    "natural live band feel"
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "satirlar": [
+    "Hop hop hop, zıpla zıpla!",
+    "Çırp çırp çırp, ellerle!",
+    "Sağa dön, sola dön",
+    "Yeni yıl geldi, hey, mutlu yıllar!"
+   ],
+   "sure_ms": 16842,
+   "stiller_en": [
+    "chorus: 'hop hop hop' and 'çırp çırp çırp' sung right on the beat with hand claps",
+    "kids choir joins",
+    "natural live band feel"
+   ]
+  },
+  {
+   "ad": "Köprü",
+   "etiket": "Bridge - countdown",
+   "satirlar": [
+    "Haydi sayıyoruz!",
+    "On, dokuz, sekiz, yedi",
+    "Altı, beş, dört, üç",
+    "İki, bir...",
+    "MUTLU YILLAR!"
+   ],
+   "sure_ms": 16842,
+   "stiller_en": [
+    "everyone shouts the countdown together, loud, clear and excited, kids choir and lead singer in unison",
+    "build-up then big release on MUTLU YILLAR"
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "satirlar": [
+    "Hop hop hop, zıpla zıpla!",
+    "Çırp çırp çırp, ellerle!",
+    "Sağa dön, sola dön",
+    "Yeni yıl geldi, hey, mutlu yıllar!"
+   ],
+   "sure_ms": 16842,
+   "stiller_en": [
+    "chorus: 'hop hop hop' and 'çırp çırp çırp' sung right on the beat with hand claps",
+    "kids choir joins",
+    "natural live band feel"
+   ]
+  },
+  {
+   "ad": "Final",
+   "etiket": "Outro chorus",
+   "satirlar": [
+    "Mutlu yıllar anneme, mutlu yıllar babama",
+    "Mutlu yıllar sana, bana, hepimize!"
+   ],
+   "sure_ms": 8421,
+   "stiller_en": [
+    "big joyful final, everyone singing"
+   ]
+  }
+ ]
+}

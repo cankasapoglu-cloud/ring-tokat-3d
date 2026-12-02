@@ -1,0 +1,162 @@
+{
+ "e_arkadas_zil": {
+  "prompt": "The three friends ring their small golden handbells to the beat and sway happily from side to side, singing. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468589185175906",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468589398577506"
+ },
+ "e_kizak_yol": {
+  "prompt": "The horse walks slowly forward along the flat road pulling the sleigh, the bells sway gently, snow falls softly; the kitten smiles and looks around. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468588800356567",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468591349895426"
+ },
+ "e_kizak_yan": {
+  "prompt": "The horse trots slowly from left to right pulling the sleigh, the kitten smiles, snowflakes drift. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468585325904185",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468586254893426"
+ },
+ "e_baslik": {
+  "prompt": "The kitten waves happily; snow falls softly and village lights twinkle. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468591226183936",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468590941114695"
+ },
+ "e_tarla": {
+  "prompt": "The sleigh moves slowly across the flat field, snow sparkles, clouds drift slowly. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468589841490259",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468591143653703"
+ },
+ "e_gulme": {
+  "prompt": "The kitten laughs joyfully and bounces a little in his seat, his scarf flutters, snowflakes drift by. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468590267818193",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468590526177490"
+ },
+ "e_canlar": {
+  "prompt": "The small golden bells swing and jingle gently as the horse walks, snowflakes sparkle. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468590605983949",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468591452188869"
+ },
+ "e_yildiz": {
+  "prompt": "Stars twinkle softly, a few snowflakes drift, the tiny lantern glow moves slowly along the road. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468589322473696",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468591821734081"
+ },
+ "e_kasaba_kizak": {
+  "prompt": "The sleigh moves slowly along the street, everyone waves and smiles, lights twinkle. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468591724331267",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468587966652699"
+ },
+ "e_zil_yakin": {
+  "prompt": "The kitten rings the handbell to the beat and sways his head while singing. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468589082202454",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468590911578320"
+ },
+ "e_agac": {
+  "prompt": "The tree lights twinkle and shimmer, snowflakes drift, the kitten looks up in wonder. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468589470400750",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468592102154436"
+ },
+ "e_kar": {
+  "prompt": "Big snowflakes fall slowly, the kitten catches them in his paws and giggles. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468588100174125",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468589288603882"
+ },
+ "e_sarki": {
+  "prompt": "The friends sway together from side to side while singing happily. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468590104531174",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468588065644778"
+ },
+ "e_final": {
+  "prompt": "Everyone waves goodbye happily; lights twinkle and snow falls gently. Smooth, gentle 3D cartoon animation, slow calm camera movement. No new characters or objects appear, no text.",
+  "task_id": "468586066698491",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468589082202468"
+ },
+ "e_kasaba": {
+  "prompt": "The kitten stays facing away from the camera looking at the village, only his tail sways gently and his scarf ends move in the breeze; village lights twinkle and snow falls gently. He does not turn around. Static camera. No new characters or objects appear, no text.",
+  "task_id": "468591452188900",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468591019225340"
+ },
+ "e_dans": {
+  "prompt": "The three friends sway gently side to side in place, holding paws and laughing. Their faces, big dark brown eyes and colors stay exactly as in the first frame for the whole clip. All three always fully visible at the same distance. Static wide camera. No new characters or objects appear, no text.",
+  "task_id": "468593534595285",
+  "resp": {
+   "status_code": 0,
+   "status_msg": "success"
+  },
+  "status": "done",
+  "file_id": "468593148154071"
+ }
+}

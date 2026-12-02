@@ -1,0 +1,12 @@
+{
+ "tamam": true,
+ "yanit": "- **VERSE (00:08 - 00:36):** **TRADITIONAL TUNE**  \n- **CHORUS (00:37 - 01:03):** **TRADITIONAL TUNE**",
+ "model": "gemini-3.5-flash",
+ "dosyalar": [
+  "d1.mp3"
+ ],
+ "bas": null,
+ "sure": null,
+ "yol": "openai-uyumlu",
+ "zaman": "2026-11-29 05:36:58"
+}

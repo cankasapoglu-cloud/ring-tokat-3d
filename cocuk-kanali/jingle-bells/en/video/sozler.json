@@ -1,0 +1,190 @@
+{
+ "baslik": "Jingle Bells (New Tune) | Christmas Sing-Along for Kids",
+ "baslik_yazi": "Jingle Bells",
+ "baslik_karesi": "e_baslik",
+ "baslik_y": -40,
+ "soz_yazisi": true,
+ "son_klip_sn": 5.8,
+ "yazilar": {
+  "satir_0": [
+   "Dashing through the snow",
+   "beyaz",
+   0,
+   120
+  ],
+  "satir_1": [
+   "In a one-horse open sleigh",
+   "beyaz",
+   0,
+   120
+  ],
+  "satir_2": [
+   "O'er the fields we go",
+   "beyaz",
+   0,
+   120
+  ],
+  "satir_3": [
+   "Laughing all the way",
+   "beyaz",
+   0,
+   120
+  ],
+  "satir_4": [
+   "Bells on bobtail ring",
+   "beyaz",
+   0,
+   120
+  ],
+  "satir_5": [
+   "Making spirits bright",
+   "beyaz",
+   0,
+   120
+  ],
+  "satir_6": [
+   "Jingle bells, jingle bells, jingle all the way!",
+   "beyaz",
+   0,
+   120
+  ],
+  "satir_7": [
+   "Oh what fun it is to ride in a one-horse open sleigh, hey!",
+   "beyaz",
+   0,
+   120
+  ],
+  "satir_8": [
+   "Jingle bells, jingle bells, jingle all the way!",
+   "beyaz",
+   0,
+   120
+  ],
+  "satir_9": [
+   "Oh what fun it is to ride in a one-horse open sleigh, hey!",
+   "beyaz",
+   0,
+   120
+  ],
+  "satir_10": [
+   "Jingle bells, jingle bells, jingle all the way!",
+   "beyaz",
+   0,
+   120
+  ],
+  "satir_11": [
+   "Oh what fun it is to ride in a one-horse open sleigh, hey!",
+   "beyaz",
+   0,
+   120
+  ],
+  "satir_12": [
+   "Jingle bells, jingle bells, jingle all the way!",
+   "beyaz",
+   0,
+   120
+  ],
+  "satir_13": [
+   "Oh what fun it is to ride in a one-horse open sleigh, hey!",
+   "beyaz",
+   0,
+   120
+  ],
+  "kapanis": [
+   "Merry Christmas & Happy New Year! / DuDeK Stüdyo",
+   "altin"
+  ]
+ },
+ "bolumler": [
+  {
+   "ad": "Kıta",
+   "etiket": "Verse",
+   "satirlar": [
+    "Dashing through the snow",
+    "In a one-horse open sleigh",
+    "O'er the fields we go",
+    "Laughing all the way",
+    "Bells on bobtail ring",
+    "Making spirits bright"
+   ],
+   "sahneler": [
+    "e_kizak_yol",
+    "e_kizak_yan",
+    "e_tarla",
+    "e_gulme",
+    "e_canlar",
+    "e_yildiz"
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "satirlar": [
+    "Jingle bells, jingle bells, jingle all the way!",
+    "Oh what fun it is to ride in a one-horse open sleigh, hey!"
+   ],
+   "sahneler": [
+    "e_arkadas_zil",
+    "e_kasaba_kizak"
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "satirlar": [
+    "Jingle bells, jingle bells, jingle all the way!",
+    "Oh what fun it is to ride in a one-horse open sleigh, hey!"
+   ],
+   "sahneler": [
+    "e_zil_yakin",
+    "e_dans"
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "satirlar": [
+    "Jingle bells, jingle bells, jingle all the way!",
+    "Oh what fun it is to ride in a one-horse open sleigh, hey!"
+   ],
+   "sahneler": [
+    "e_sarki",
+    "e_kasaba_kizak"
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "etiket": "Chorus",
+   "satirlar": [
+    "Jingle bells, jingle bells, jingle all the way!",
+    "Oh what fun it is to ride in a one-horse open sleigh, hey!"
+   ],
+   "sahneler": [
+    "e_zil_yakin",
+    "e_dans"
+   ]
+  }
+ ],
+ "aralar": [
+  {
+   "satir": 5,
+   "sahneler": [
+    "e_kasaba",
+    "e_canlar"
+   ]
+  },
+  {
+   "satir": 9,
+   "sahneler": [
+    "e_agac",
+    "e_kar"
+   ]
+  },
+  {
+   "satir": 13,
+   "sahneler": [
+    "e_final"
+   ]
+  }
+ ]
+}

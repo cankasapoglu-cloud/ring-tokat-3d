@@ -1,0 +1,83 @@
+{
+ "model_id": "music_v2_5",
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]",
+    "duration_ms": 3000,
+    "positive_styles": [
+     "upbeat English children's song",
+     "130 BPM",
+     "joyful warm female lead vocal, native English singer",
+     "clear natural English pronunciation",
+     "ukulele, hand claps, sleigh bells, bouncy bass, live drums",
+     "glockenspiel",
+     "kids choir on the chorus",
+     "sing-along, danceable, bouncy",
+     "great production quality",
+     "the traditional melody of the 1857 public-domain Christmas song Jingle Bells by James Lord Pierpont, sung exactly as the well-known tune",
+     "festive winter Christmas song",
+     "sleigh bells throughout"
+    ],
+    "negative_styles": [
+     "lullaby",
+     "slow",
+     "ballad",
+     "foreign accent"
+    ]
+   },
+   {
+    "text": "[Verse]\nDashing through the snow\nIn a one-horse open sleigh\nO'er the fields we go\nLaughing all the way\nBells on bobtail ring\nMaking spirits bright\nWhat fun it is to ride and sing\nA sleighing song tonight!",
+    "duration_ms": 29540,
+    "positive_styles": [
+     "upbeat English children's song",
+     "130 BPM",
+     "joyful warm female lead vocal, native English singer",
+     "clear natural English pronunciation",
+     "the familiar Jingle Bells verse melody",
+     "sleigh bells"
+    ],
+    "negative_styles": [
+     "lullaby",
+     "slow",
+     "ballad",
+     "foreign accent"
+    ]
+   },
+   {
+    "text": "[Chorus]\nJingle bells, jingle bells, jingle all the way!\nOh what fun it is to ride in a one-horse open sleigh, hey!\nJingle bells, jingle bells, jingle all the way!\nOh what fun it is to ride in a one-horse open sleigh!",
+    "duration_ms": 29540,
+    "positive_styles": [
+     "upbeat English children's song",
+     "130 BPM",
+     "joyful warm female lead vocal, native English singer",
+     "clear natural English pronunciation",
+     "the famous Jingle Bells chorus melody",
+     "kids choir singing along",
+     "sleigh bells"
+    ],
+    "negative_styles": [
+     "lullaby",
+     "slow",
+     "ballad",
+     "foreign accent"
+    ]
+   },
+   {
+    "text": "[Instrumental Outro]",
+    "duration_ms": 3000,
+    "positive_styles": [
+     "short happy ending, final hit"
+    ],
+    "negative_styles": [
+     "lullaby",
+     "slow",
+     "ballad",
+     "foreign accent"
+    ]
+   }
+  ]
+ },
+ "with_timestamps": true,
+ "seed": 23
+}

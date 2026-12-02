@@ -1,0 +1,10 @@
+{
+ "not": "İki yılbaşı videosunun (Jingle Bells EN, Hop Hop Yeni Yıl TR) ortak ana karesi. ref 1 = Pıtır (El Yıkama karesi).",
+ "kalite": "high",
+ "ref": ["el-yikama/kare/01_giris.png"],
+ "stil": "The orange kitten is exactly the same character as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose). He wears a knitted solid red scarf wrapped once around his neck with the ends hanging in front, and a knitted solid red beanie hat with a small red pom-pom; no other clothes. Elegant, cozy winter evening: warm golden light, deep red and pine green accents, night-blue sky, sparkling snow, warm house light glowing from windows, soft bokeh fairy lights. High-quality 3D CGI render in the style of modern 3D preschool nursery-rhyme cartoons, soft rounded toy-like shapes, smooth plush toy materials, rich saturated colors, cinematic soft lighting, wide 16:9 composition, no text, no letters, no numbers, no logos, no signs, no watermark.",
+ "sahneler": [
+  {"ad": "ana_1", "prompt": "Full-body view of the orange kitten standing on a snowy cobblestone street in a small cozy village at dusk, facing the viewer with a big happy smile and one paw waving. Snow gently falling. Behind him, softly blurred, little houses with glowing warm windows and strings of golden fairy lights. The kitten is centered and fully visible."},
+  {"ad": "ana_2", "prompt": "Full-body view of the orange kitten standing in fresh snow in front of a softly blurred little village street at blue hour, smiling warmly at the viewer with both paws held together in front of his chest. Snowflakes sparkle in the air; warm golden window light and bokeh fairy lights behind him. The kitten is centered and fully visible."}
+ ]
+}

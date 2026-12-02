@@ -1,0 +1,78 @@
+{
+ "model_id": "music_v2_5",
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]",
+    "duration_ms": 3000,
+    "positive_styles": [
+     "coşkulu Türkçe çocuk şarkısı",
+     "hızlı tempo, dakikada 130 vuruş",
+     "neşeli ve enerjik kadın vokal",
+     "net ve doğal Türkçe telaffuz",
+     "ukulele, alkış, tef, zıplayan bas, canlı davul",
+     "glockenspiel",
+     "nakaratta çocuk korosu",
+     "zıplatan, dans ettiren, birlikte söylenen",
+     "yüksek prodüksiyon kalitesi",
+     "Türkçe sözlerle geleneksel Jingle Bells ezgisi (1857, James Lord Pierpont, kamu malı), bilinen ezgi aynen söylenir",
+     "neşeli yılbaşı şarkısı",
+     "baştan sona kızak çanları"
+    ],
+    "negative_styles": [
+     "ninni",
+     "yavaş",
+     "hüzünlü"
+    ]
+   },
+   {
+    "text": "[Verse]\nBembeyaz karda\nKızakla kayıyoruz\nOrmandan geçip\nKahkahalarla\nÇanlar çalıyor\nYıldızlar parlar\nNe güzel şarkı söylemek\nBu karlı gecede",
+    "duration_ms": 29540,
+    "positive_styles": [
+     "coşkulu Türkçe çocuk şarkısı",
+     "hızlı tempo, dakikada 130 vuruş",
+     "neşeli ve enerjik kadın vokal",
+     "net ve doğal Türkçe telaffuz",
+     "Jingle Bells kıtasının bilinen ezgisi",
+     "kızak çanları"
+    ],
+    "negative_styles": [
+     "ninni",
+     "yavaş",
+     "hüzünlü"
+    ]
+   },
+   {
+    "text": "[Chorus]\nÇan çan çan, çan çan çan, çalsın her yerde\nKar yağıyor lapa lapa, kızakla gidelim, hey!\nÇan çan çan, çan çan çan, çalsın her yerde\nYeni yıla hep beraber neşeyle girelim",
+    "duration_ms": 29540,
+    "positive_styles": [
+     "coşkulu Türkçe çocuk şarkısı",
+     "hızlı tempo, dakikada 130 vuruş",
+     "neşeli ve enerjik kadın vokal",
+     "net ve doğal Türkçe telaffuz",
+     "Jingle Bells nakaratının bilinen ezgisi",
+     "çocuk korosu eşlik eder",
+     "kızak çanları"
+    ],
+    "negative_styles": [
+     "ninni",
+     "yavaş",
+     "hüzünlü"
+    ]
+   },
+   {
+    "text": "[Instrumental Outro]",
+    "duration_ms": 3000,
+    "positive_styles": [
+     "kısa, neşeli bitiş, son vuruş"
+    ],
+    "negative_styles": [
+     "ninni",
+     "yavaş",
+     "hüzünlü"
+    ]
+   }
+  ]
+ },
+ "with_timestamps": true
+}
