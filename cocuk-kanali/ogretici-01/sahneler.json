@@ -519,6 +519,27 @@
    "video": "Both wave goodbye happily; snow falls gently. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
    "ilk_kare": "kare/o_veda__2.png",
    "sure": 6
+  },
+  {
+   "ad": "o_kagit_katla__2",
+   "prompt": "Evening at a cozy kitchen table with warm lamp light: the orange kitten folds a square sheet of white paper into a small triangle, Pıtır's mom sits beside him helping. Pıtır's mom looks exactly like the cream-and-orange cat with the blue neckerchief in the family reference image.",
+   "video": "The kitten folds the paper carefully while mom watches and smiles. Both cats stay calm and keep their faces fully visible and unchanged; the beanie stays in place above the eyes. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_kagit_katla__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_kar_yeme__2",
+   "prompt": "In the snowy garden, the brown owl gently shakes its head and lifts a wing like saying no, while the orange kitten, wearing red mittens, holds a handful of snow and nods understandingly. The owl, Bilge Baykuş, looks exactly like the owl in the owl reference image: a cute round brown owl with huge round yellow eyes, a cream face and belly, small ear tufts and a small orange beak; no clothes.",
+   "video": "The owl shakes its head kindly; the kitten nods and lets the snow fall from his mitten. The snowball stays pure white; the mittens stay red. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_kar_yeme__2.png",
+   "sure": 6
+  },
+  {
+   "ad": "o_kar_yagar__2",
+   "prompt": "Heavy soft snowfall in a snowy garden; the orange kitten cheers with both paws up, snowflakes everywhere; grey-white sky.",
+   "video": "Snow falls thickly; the kitten cheers and spins happily. The kitten stays facing the camera the whole time and does not turn around; his face stays fully visible. The scene continues calmly with small natural movements, the camera drifts slowly. Smooth, gentle 3D cartoon animation, slow calm camera. No new characters or objects appear, no text.",
+   "ilk_kare": "kare/o_kar_yagar__2.png",
+   "sure": 6
   }
  ]
 }
