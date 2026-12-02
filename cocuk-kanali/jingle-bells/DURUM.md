@@ -117,3 +117,9 @@ Yöntem: `uretim/benzerlik_denetle.py paket` (ayrılmış vokalin perdesi, yarı
 - Sınır: ölçü "ezgi kalıbı" benzerliğini ölçer (adım adım inip çıkan çocuk ezgileri doğal olarak yakın çıkar); "aynı şarkı" yargısı için kulakla dinlenmeli.
 - Tam liste: `cocuk-kanali/dinleme/onbellek/benzerlik/paket_rapor.json`; müzik kaydı: `cocuk-kanali/MUZIK_KAYDI.md`, `cocuk-kanali/muzik_kaydi.json`.
 - Tekrar yasağı denendi (`--kuru`): vals/erkek/96 BPM geçti; 125 BPM "Diş Fırçalama 129 BPM, fark en az 15" diye durdu.
+
+## Ek deneme (2 Aralık 2026, öbür üretim oturumu; yukarıdaki kayıttan habersiz yapıldı)
+- Composition plan, stilde şarkı ve besteci adı, Türkçe sözler ("Jingle bells, jingle bells, yeni yıl geldi!"): aynı plan iki kez gönderildi; biri REDDEDİLDİ
+  (copyrighted_material_detected), biri kabul edildi → `teshis/H_2aralik_adli_plan/deneme_2.mp3` (104 sn).
+- Hece perdesi ölçümü (karışımdan, ayrılmamış vokal): %34 isabet. Nakaratın ilk yedi hecesi tek perdede (bilinen açılış gibi), devamı ve kıtalar farklı → bilinen ezgi DEĞİL.
+- Yukarıdaki sonuçla aynı yönde: ElevenLabs Music ile bilinen ezgi tutturulamıyor. Yeniden denenmedi. Harcanan: yaklaşık 1.600 kredi.
