@@ -30,3 +30,7 @@ Tahmini maliyet: konuşma ~6.000 kredi, kareler ~18.000 kredi, müzik ~2.000 kre
 ## Diğer seçenekler
 2. Pıtır ve Duygular: "Kızınca ne yaparım?" — sosyal-duygusal; Bluey tarzı aile hikâyesi, nefes alma oyunu.
 3. Pıtır'ın Saat Macerası — günün bölümleri ve saati okuma (tam/yarım saatler), sabah rutini hikâyesi.
+
+## Kanal sahibinin geri bildirimi (3 Aralık 2026)
+- "Kar Nereden Gelir?" onaylandı; ancak sonraki öğretici bölümler bu kadar bilimsel olmasın.
+- Yön: hikâye ve oyun önde, öğretici kısım hikâyenin içinde ve hafif (duygular, günlük hayat, arkadaşlık, paylaşma). Bilgi anlatımı kısa tutulur, deney/terim yüklemesi yapılmaz.
