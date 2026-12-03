@@ -14,3 +14,10 @@
 - Hailuo bakiyesi 21 devam klibinin 10'unda bitti; kanal sahibinin onayıyla kalan 18 klip ElevenLabs Veo 3.1 Fast ile üretildi.
 - Hatalı bulunup yeniden üretilen klipler: o_sincap (kuyruk sincap kuyruğuna dönüşüyordu), o_kar_yagar, o_eve, o_bahar (yüz kayboluyordu), o_kagit_katla (yüz bozuluyordu), o_kar_yeme (kartopu pembeleşiyordu), o_kagit_kes (makas yüze yakın).
 - o_kartanesi ve o_kristal kareden yavaş yakınlaşma (klipte kamera kayıyordu; sayma rakamları kolların üstünde kalsın diye).
+
+## Seslendirme yenilendi (3 Aralık 2026) — kanal sahibi onayladı
+- Eski sesler (multilingual_v2: Deniz / Zuu / Aras) beğenilmedi: Pıtır tekdüze ve yavaş (tonlama 2,7 yarım ton, 3,5 hece/sn).
+- Yeni: model eleven_v3 + duygu etiketleri; anlatıcı Derya (NNn9dv8zq2kUo7d3JSGG), Pıtır Michael Mouse (dfZGXKiIzjizWtJ0NgPy), Bilge Baykuş Emin (j9K9HnBcmgA6xNWqjlX0).
+- Denenip elenenler ve nedenleri: Emma Kids Educator (Derya'yla aynı perde, benzerlik 0,89), kedi tasarımları (33 satır testinde doğruluk %71-79), Gigi/Gözde/Nihat vb. (kulak testi).
+- Kural: yeni karakter sesi seçerken diğer seslerle perde farkı ve benzerlik (resemblyzer) ölçülür; tüm satırlarla doğruluk testi yapılır (`ses_denetle.py`).
+- Süre 9:13; paket 21 yenilendi (92 MB). Oyundaki "Kar!" cevabı "Kar yağar!" oldu.
