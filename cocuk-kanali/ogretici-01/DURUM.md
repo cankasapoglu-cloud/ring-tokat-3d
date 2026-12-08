@@ -21,3 +21,19 @@
 - Denenip elenenler ve nedenleri: Emma Kids Educator (Derya'yla aynı perde, benzerlik 0,89), kedi tasarımları (33 satır testinde doğruluk %71-79), Gigi/Gözde/Nihat vb. (kulak testi).
 - Kural: yeni karakter sesi seçerken diğer seslerle perde farkı ve benzerlik (resemblyzer) ölçülür; tüm satırlarla doğruluk testi yapılır (`ses_denetle.py`).
 - Süre 9:13; paket 21 yenilendi (92 MB). Oyundaki "Kar!" cevabı "Kar yağar!" oldu.
+
+## Kalite taraması düzeltmeleri (8 Aralık 2026, yükleme oturumunun 48 bulgusu) — paket 21 yenilendi, 9:33
+A) Bilgi: kar tanesi "yıldız gibi olanların altı kolu vardır" (b20, q4, b30); kâğıt "ikiye, sonra üçe" katlanıyor (e1) → 6 kol ile tutarlı; çorba buharı
+   "Çok yakın! … beyaz duman, havada soğuyup minicik damlacık olan buhardır. Asıl su buharını göremeyiz." (b09); "su da soğukta donar" (b25), "Buluttaki su soğukta donar" (b16);
+   "çok yukarılara" (b10). Değişen 13 satır aynı seslerle (Derya, Michael Mouse, Emin) yeniden üretildi; anlatım doğruluğu %98,3.
+B) Görüntü-söz: o_yagmur gri bulut ve görünür yağmur; o_kardanadam_gunes ve o_bulut_soru gündüz-güneşli (gece/yıldız yok); b24 başına 2,5 sn eriyen buz ara görüntüsü (o_eriyor, `on_klip`);
+   q5 yeni kare o_kar_eriyor (tabakta eriyen kar), "ERİR, SU OLUR" üstte, tabağa binmiyor.
+C) Yazılar: "MASADAKİ mi, / BUZLUKTAKİ mi?" tek yazı, iki satır, sol altta; su döngüsü zinciri "GÜNEŞ → BUHAR → BULUT → KAR" alt bantta söylenen sözcükle büyüyor
+   (önceki sözcük-dizin kayması düzeldi); GÜNEŞ / SU BUHARI / KAR boş gökyüzünde, Pıtır'ın başına binmiyor; "6 KOL" kar tanelerinin üstünde. Sayma 1-6 doğru (3 yerinde 5 görülmedi).
+D) Karakter: ikinci kedi = Pıtır'ın annesi; b22'de adıyla tanıtılıyor ("Pıtır'ın annesi…"); o_buz, o_buzluk, o_kagit_kes kâğıt katlama sahnesindeki anne tasarımıyla (anne_ref.png) yeniden üretildi.
+   o_kus'ta anne yok, kardinal yerine kızılgerdan ve büyük baştankara. g2'de elde beliren nesne aralığı kesildi (`klip_atla`). o_kardan_adam_yap baykuş esas tasarımla yeniden.
+   o_buz yeniden üretildiği için bere kaybolması da gitti.
+E) Güvenlik: b25 başına "Buzluğu her zaman bir büyüğümüzle birlikte açıyoruz."; e2 "Bir büyüğümüzle birlikte, çocuk makasıyla keselim."; makas sahnesi mavi çocuk makası, el masada.
+F) Gündüzden geceye geçiş (b20a → b20b) yumuşak kararmayla. Diğer tempo önerileri uygulanmadı (süre 9:33).
+G) o_giyin'deki bot ve eldiven bırakıldı: anlatım "bere, atkı, eldiven ve bot" diyor; kareler arasında tutarlı (6:18-6:22 karşılığı tarandı, bozulma görülmedi).
+Klip: 15 yeni klip ElevenLabs Veo 3.1 Fast ile (MiniMax bakiyesi hâlâ boş); o_kar_eriyor__2 karın geri gelmesi yüzünden atıldı. Kare: 10 yeni.

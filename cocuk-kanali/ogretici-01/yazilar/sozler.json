@@ -23,7 +23,7 @@
    "SU BUHARI",
    "turkuaz",
    0,
-   150
+   105
   ],
   "bulut": [
    "BULUT",
@@ -41,7 +41,7 @@
    "BUZ KRİSTALİ",
    "turkuaz",
    0,
-   150
+   105
   ],
   "kar": [
    "KAR",
@@ -49,35 +49,35 @@
    0,
    150
   ],
-  "d1": [
+  "satir_z1": [
    "GÜNEŞ",
-   "sari",
+   "altin",
    0,
-   150
+   120
   ],
-  "d2": [
-   "BUHAR",
-   "turkuaz",
+  "satir_z2": [
+   "GÜNEŞ → BUHAR",
+   "altin",
    0,
-   150
+   120
   ],
-  "d3": [
-   "BULUT",
-   "mavi",
+  "satir_z3": [
+   "GÜNEŞ → BUHAR → BULUT",
+   "altin",
    0,
-   150
+   120
   ],
-  "d4": [
-   "KAR",
-   "beyaz",
+  "satir_z4": [
+   "GÜNEŞ → BUHAR → BULUT → KAR",
+   "altin",
    0,
-   150
+   120
   ],
   "dongu": [
    "SU DÖNGÜSÜ",
    "renkli",
    0,
-   150
+   105
   ],
   "bb_19": [
    "Altı Kollu Sır",
@@ -139,17 +139,11 @@
    0,
    150
   ],
-  "masa": [
-   "MASADAKİ?",
-   "kirmizi",
+  "satir_soru2": [
+   "MASADAKİ mi, / BUZLUKTAKİ mi?",
+   "beyaz",
    0,
-   150
-  ],
-  "buzluk": [
-   "BUZLUKTAKİ?",
-   "mavi",
-   0,
-   150
+   105
   ],
   "bb_35": [
    "Kâğıttan Kar Tanesi",
@@ -193,11 +187,11 @@
    0,
    150
   ],
-  "satir_c5": [
+  "c5": [
    "ERİR, SU OLUR",
    "mavi",
    0,
-   120
+   105
   ],
   "bb_49": [
    "Neler Öğrendik?",

@@ -156,16 +156,16 @@
   "B",
   1.0,
   false,
-  "Aynen öyle!",
-  "Aynen öyle."
+  "Çok yakın! Çorbanın üstündeki beyaz duman, havada soğuyup minicik damlacık olan buhardır. Asıl su buharını göremeyiz.",
+  "Çok yakın. Çorbanın üstündeki beyaz duman havada soğuyup minicik damlacık olan buhardır. Asıl su buharını göremeyiz."
  ],
  [
   "b10_0",
   "A",
   1.0,
   false,
-  "Su buharı yukarı, daha yukarı, en yukarıya çıkar. Gökyüzünün yukarısı çok soğuktur.",
-  "Su buharı yukarı, daha yukarı, en yukarıya çıkar. Gökyüzünün yukarısı çok soğuktur."
+  "Su buharı yukarı, daha yukarı, çok yukarılara çıkar. Gökyüzünün yukarısı çok soğuktur.",
+  "Su buharı yukarı, daha yukarı, çok yukarılara çıkar. Gökyüzünün yukarısı çok soğuktur."
  ],
  [
   "b11_0",
@@ -244,8 +244,8 @@
   "B",
   1.0,
   false,
-  "Hadi bir kez daha söyleyelim: Güneş suyu ısıtır. Su buharı yükselir. Bulut olur. Soğukta donar. Ve kar yağar.",
-  "Hadi bir kez daha söyleyelim. Güneş suyu ısıtır, su buharı yükselir, bulut olur, soğukta donar ve kar yağar."
+  "Hadi bir kez daha söyleyelim: Güneş suyu ısıtır. Su buharı yükselir. Bulut olur. Buluttaki su soğukta donar. Ve kar yağar.",
+  "Hadi bir kez daha söyleyelim. Güneş suyu ısıtır. Su buharı yükselir, bulut olur. Buluttaki su soğukta donar ve kar yağar."
  ],
  [
   "b17_0",
@@ -292,8 +292,8 @@
   "B",
   1.0,
   false,
-  "Kar tanelerinin hep altı kolu vardır.",
-  "Kar tanelerinin hep altı kolu vardır."
+  "Yıldız gibi kar tanelerinin altı kolu vardır.",
+  "Yıldız gibi kar tanelerinin altı kolu vardır."
  ],
  [
   "b20_1",
@@ -308,8 +308,8 @@
   "B",
   1.0,
   false,
-  "Evet! Ama bak, şekilleri birbirinden farklı. Her kar tanesi kendine özgüdür, tıpkı senin gibi.",
-  "Evet. Ama bak, şekilleri birbirinden farklı. Her kar tanesi kendine özgüdür. Tıpkı senin gibi."
+  "Kar taneleri hep altıgen olur; yıldız gibi olanların altı kolu vardır! Ama bak, şekilleri birbirinden farklı. Her kar tanesi kendine özgüdür, tıpkı senin gibi.",
+  "Kar taneleri hep altıgen olur. Yıldız gibi olanların altı kolu vardır. Ama bak, şekilleri birbirinden farklı. Her kar tanesi kendine özgüdür. Tıpkı senin gibi."
  ],
  [
   "b20a_0",
@@ -410,10 +410,10 @@
  [
   "b22_0",
   "A",
-  1.0,
+  0.9,
   false,
-  "Annesi gülümsedi ve buzluktan iki buz küpü çıkardı.",
-  "Annesi gülümsedi ve buzluktan iki buz küpü çıkardı."
+  "Pıtır'ın annesi gülümsedi ve buzluktan iki buz küpü çıkardı.",
+  "Peter'ın annesi gülümsedi ve buzluktan iki buz küpü çıkardı."
  ],
  [
   "b23_0",
@@ -457,22 +457,30 @@
  ],
  [
   "b25_0",
-  "P",
-  1.0,
-  false,
-  "Buzluktaki ise hâlâ buz!",
-  "Buzluktaki ise hâlâ buz."
- ],
- [
-  "b25_1",
   "A",
   1.0,
   false,
-  "Çünkü oda sıcak, buzluk soğuk. Kar ve buz, sıcakta erir; soğukta donar.",
-  "Çünkü oda sıcak, buzluk soğuk. Kar ve buz sıcakta erir, soğukta donar."
+  "Buzluğu her zaman bir büyüğümüzle birlikte açıyoruz.",
+  "Buzluğu her zaman bir büyüğümüzle birlikte açıyoruz."
+ ],
+ [
+  "b25_1",
+  "P",
+  0.571,
+  false,
+  "Buzluktaki ise hâlâ buz!",
+  "Buzluktakiyse hâlâ buz."
  ],
  [
   "b25_2",
+  "A",
+  1.0,
+  false,
+  "Çünkü oda sıcak, buzluk soğuk. Kar ve buz sıcakta erir; su da soğukta donar.",
+  "Çünkü oda sıcak, buzluk soğuk. Kar ve buz sıcakta erir, su da soğukta donar."
+ ],
+ [
+  "b25_3",
   "A",
   1.0,
   false,
@@ -492,16 +500,16 @@
   "P",
   1.0,
   false,
-  "Önce beyaz kâğıdı ikiye katlıyoruz. Sonra bir daha, bir daha.",
-  "Önce beyaz kâğıdı ikiye katlıyoruz. Sonra bir daha, bir daha."
+  "Önce beyaz kâğıdı ikiye katlıyoruz. Sonra üçe katlıyoruz.",
+  "Önce beyaz kâğıdı ikiye katlıyoruz. Sonra üçe katlıyoruz."
  ],
  [
   "e2_0",
   "A",
   1.0,
   false,
-  "Kenarlarından küçük şekiller kesiyoruz. Makası kullanırken mutlaka bir büyüğümüz yanımızda olmalı.",
-  "Kenarlarından küçük şekiller kesiyoruz. Makası kullanırken mutlaka bir büyüğümüz yanımızda olmalı."
+  "Kenarlarından küçük şekiller kesiyoruz. Bir büyüğümüzle birlikte, çocuk makasıyla keselim.",
+  "Kenarlarından küçük şekiller kesiyoruz. Bir büyüğümüzle birlikte çocuk makasıyla keselim."
  ],
  [
   "e3_0",
@@ -644,8 +652,8 @@
   "B",
   1.0,
   false,
-  "Dördüncü soru: Bir kar tanesinin kaç kolu vardır?",
-  "Dördüncü soru: Bir kar tanesinin kaç kolu vardır?"
+  "Dördüncü soru: Yıldız gibi bir kar tanesinin kaç kolu vardır?",
+  "Dördüncü soru: Yıldız gibi bir kar tanesinin kaç kolu vardır?"
  ],
  [
   "q4_1",
@@ -692,8 +700,8 @@
   "A",
   1.0,
   false,
-  "Bugün neler öğrendik? Kar, donmuş sudur. Su buharı yükselir ve bulut olur. Hava soğuksa kar yağar. Ve her kar tanesinin altı kolu vardır.",
-  "Bugün neler öğrendik? Kar, donmuş sudur. Su buharı yükselir ve bulut olur. Hava soğuksa kar yağar ve her kar tanesinin altı kolu vardır."
+  "Bugün neler öğrendik? Kar, donmuş sudur. Su buharı yükselir ve bulut olur. Hava soğuksa kar yağar. Ve yıldız gibi kar tanelerinin altı kolu vardır.",
+  "Bugün neler öğrendik? Kar, donmuş sudur. Su buharı yükselir ve bulut olur. Hava soğuksa kar yağar ve yıldız gibi kar tanelerinin altı kolu vardır."
  ],
  [
   "b31_0",

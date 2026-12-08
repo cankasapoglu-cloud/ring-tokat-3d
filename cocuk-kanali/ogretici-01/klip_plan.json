@@ -103,10 +103,6 @@
   "o_buyutec": [
    10
   ],
-  "o_kartanesi": [
-   10,
-   6
-  ],
   "o_iki_kartanesi": [
    10,
    6
@@ -127,7 +123,7 @@
   ],
   "o_kus": [
    10,
-   6
+   10
   ],
   "o_eve": [
    10
@@ -170,11 +166,11 @@
   ],
   "o_kardanadam_gunes": [
    10,
-   6
+   10
   ],
   "o_bulut_soru": [
    10,
-   6
+   10
   ],
   "o_kar_yagar": [
    10,
@@ -190,6 +186,10 @@
   "o_veda": [
    10,
    6
+  ],
+  "o_kar_eriyor": [
+   10,
+   10
   ]
  }
 }
