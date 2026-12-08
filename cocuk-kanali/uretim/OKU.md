@@ -21,6 +21,9 @@ python3 uretim/kontrol.py <video> <çıktı.jpg> [saniyeler]   # kontrol sayfas�
 Kurgu için isteğe bağlı alanlar (8 Aralık 2026, `hop-hop-yeni-yil/video_bando/hazirla.py` örnek): bölümde `kesim: [sn | null, ...]` satırın sahne geçişini elle verir
 (ör. geri sayımdan konfetiye tam "MUTLU" anında); `aralar` satırında `klip_bas`; `en_az_hiz` (varsayılan 0,85) uzun sahnede sonda donma olmasın diye düşürülebilir;
 `baslik_boy` başlık puntosu (yazi.mjs, varsayılan 170). Sahne geçişleri kare ızgarasına yuvarlanır; `zamanli` yazılar aynı kareye verilirse sahneyle birlikte değişir.
+Dikey Shorts (8 Aralık 2026): `python3 uretim/shorts.py buyume/yukleme-paketi/shorts/shorts.json [ad ya da no]`. Uzun videonun kurgusundan bir satır aralığını
+1080x1920 kurar (önceki Shorts düzeni: bulanık zemin + ortada 1080x1150 net alan); sözler alt bantta karaoke, `zamanli` yazılar (rakamlar) üst bantta.
+Gövde `kurgu.py --yazisiz` ile çıkar (yazısız 16:9 + `<çıktı>.kurgu.json`). Sahne sahne çerçeve (kaydırma ya da geniş plan) tarif dosyasındaki `cerceve` alanında. Kredi harcamaz.
 Hazır görüntüyle başka bir kayda klip kurmak için: Scribe dökümü → `hazirla.py` benzeri bir betik (`sarki.mp3`, `sarki.json`, `sozler.json` üretir) → yazi.mjs → yazi_temizle.py → kurgu.py.
 
 Bilinen sınırlar:

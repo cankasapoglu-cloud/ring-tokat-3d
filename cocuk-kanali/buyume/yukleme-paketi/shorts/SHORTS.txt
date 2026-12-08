@@ -1,0 +1,44 @@
+DuDeK Stüdyo – dikey Shorts (8 Aralık 2026)
+
+Dört uzun videonun Shorts'u. Düzen önceki 16 Shorts ile aynı: 1080x1920, üstte ve altta bulanık zemin, ortada net alan.
+Hepsi nakaratla açılır, ilk karede Pıtır var; sözler alt bantta kelime kelime yanar. Yeni görüntü ya da şarkı üretilmedi, kredi harcanmadı.
+Yayın sırası önerisi (yılbaşı olanlar önce): 22, 20, 19, 18. Günde en çok bir tane.
+
+AYARLAR (hepsi için)
+- Kitle: Evet, çocuklara özel
+- Değiştirilmiş ya da yapay içerik sorusu: Evet
+
+1) DOSYA: 22-mutlu-yillar-shorts.mp4   (23 sn, 17.2 MB)
+   BAŞLIK: Mutlu Yıllar! Hop Hop Yeni Yıl 🎵 Pıtır #Shorts
+   UZUN VİDEO: 22-mutlu-yillar-hop-hop.mp4
+   BÖLÜM: 3. nakarat + 10'dan geri sayım + "MUTLU YILLAR!"
+   AÇIKLAMA:
+   10'dan geriye say, yeni yıla Pıtır'la gir! Şarkının tamamı kanalımızda: "Mutlu Yıllar! Hop Hop Yeni Yıl".
+   #Shorts #yılbaşışarkısı #çocukşarkıları #DuDeKStüdyo
+
+2) DOSYA: 20-yeni-yil-dilegi-shorts.mp4   (20 sn, 14.6 MB)
+   BAŞLIK: Yeni Yıl Dileği 🎵 Pıtır #Shorts
+   UZUN VİDEO: 20-yeni-yil-dilegi.mp4
+   BÖLÜM: son nakarat + şarkının bitişi
+   AÇIKLAMA:
+   Pıtır yeni yıl için bir dilek tutuyor. Şarkının tamamı kanalımızda: "Yeni Yıl Dileği".
+   #Shorts #yılbaşışarkısı #çocukşarkıları #DuDeKStüdyo
+
+3) DOSYA: 19-jingle-bells-shorts.mp4   (28 sn, 16.4 MB)
+   BAŞLIK: Jingle Bells (New Tune) 🎵 Pıtır #Shorts
+   UZUN VİDEO: 19-jingle-bells-en.mp4
+   BÖLÜM: ilk nakarat (iki tur)
+   AÇIKLAMA:
+   Sing along with Pıtır and friends! Full song on our channel: "Jingle Bells (New Tune)".
+   #Shorts #jinglebells #christmassongs #kidssongs #DuDeKStüdyo
+
+4) DOSYA: 18-oyuncaklari-toplama-shorts.mp4   (22 sn, 9.4 MB)
+   BAŞLIK: Oyuncakları Toplama Şarkısı 🎵 Pıtır #Shorts
+   UZUN VİDEO: 18-oyuncak-toplama-sarkisi.mp4
+   BÖLÜM: ilk nakarat + 1. kıta (toplar sepete)
+   AÇIKLAMA:
+   Pıtır odasını topluyor: toplar sepete! Şarkının tamamı kanalımızda: "Oyuncakları Toplama Şarkısı".
+   #Shorts #çocukşarkıları #toplanmaşarkısı #DuDeKStüdyo
+
+Yeniden üretmek için: python3 uretim/shorts.py buyume/yukleme-paketi/shorts/shorts.json [22|20|19|18]
+Kesit, çerçeve ve başlıklar shorts.json içinde.

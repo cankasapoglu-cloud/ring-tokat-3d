@@ -1,0 +1,122 @@
+{
+ "not": "Dikey Shorts tarifleri. Üretim: python3 uretim/shorts.py buyume/yukleme-paketi/shorts/shorts.json [ad ya da no]. Yeni görüntü ya da şarkı üretilmez (kredi harcamaz).",
+ "shorts": [
+  {
+   "ad": "22-mutlu-yillar-shorts",
+   "no": "22",
+   "baslik": "Mutlu Yıllar! Hop Hop Yeni Yıl 🎵 Pıtır #Shorts",
+   "uzun_video": "22-mutlu-yillar-hop-hop.mp4",
+   "bolum": "3. nakarat + 10'dan geri sayım + \"MUTLU YILLAR!\"",
+   "klasor": "hop-hop-yeni-yil/video_bando",
+   "sarki": "sarki",
+   "ilk_satir": 16,
+   "son_satir": 21,
+   "ek_sn": 0.3,
+   "ust_y": {
+    "mutlu": 500
+   },
+   "cerceve": {
+    "t_hop": 0.48,
+    "t_cirp": [
+     0.4,
+     0.46
+    ],
+    "t_don": 0.52,
+    "t_dans_arkadas": [
+     0.34,
+     0.68
+    ],
+    "t_geri_sayim": [
+     0.4,
+     0.47
+    ],
+    "t_konfeti": {
+     "genis": 0.86
+    }
+   },
+   "aciklama": "10'dan geriye say, yeni yıla Pıtır'la gir! Şarkının tamamı kanalımızda: \"Mutlu Yıllar! Hop Hop Yeni Yıl\".\n#Shorts #yılbaşışarkısı #çocukşarkıları #DuDeKStüdyo",
+   "sure_sn": 23.4
+  },
+  {
+   "ad": "20-yeni-yil-dilegi-shorts",
+   "no": "20",
+   "baslik": "Yeni Yıl Dileği 🎵 Pıtır #Shorts",
+   "uzun_video": "20-yeni-yil-dilegi.mp4",
+   "bolum": "son nakarat + şarkının bitişi",
+   "klasor": "yeni-yil-dilegi/video",
+   "sarki": "sarki",
+   "ilk_satir": 29,
+   "son_satir": 32,
+   "bit_sn": 147.7,
+   "cerceve": {
+    "t_dilek": [
+     0.3,
+     0.4
+    ],
+    "t_kar_yakin": 0.48,
+    "t_dans_arkadas": [
+     0.34,
+     0.68
+    ],
+    "t_baslik": 0.5,
+    "t_final": {
+     "genis": 0.68,
+     "merkez": 0.49
+    }
+   },
+   "aciklama": "Pıtır yeni yıl için bir dilek tutuyor. Şarkının tamamı kanalımızda: \"Yeni Yıl Dileği\".\n#Shorts #yılbaşışarkısı #çocukşarkıları #DuDeKStüdyo",
+   "sure_sn": 20.1
+  },
+  {
+   "ad": "19-jingle-bells-shorts",
+   "no": "19",
+   "baslik": "Jingle Bells (New Tune) 🎵 Pıtır #Shorts",
+   "uzun_video": "19-jingle-bells-en.mp4",
+   "bolum": "ilk nakarat (iki tur)",
+   "klasor": "jingle-bells/en/video",
+   "sarki": "sarki_kart",
+   "ilk_satir": 6,
+   "son_satir": 9,
+   "cerceve": {
+    "e_arkadas_zil": [
+     0.34,
+     0.66
+    ],
+    "e_kasaba_kizak": [
+     0.52,
+     0.64
+    ],
+    "e_zil_yakin": 0.46,
+    "e_dans": [
+     0.34,
+     0.64
+    ]
+   },
+   "aciklama": "Sing along with Pıtır and friends! Full song on our channel: \"Jingle Bells (New Tune)\".\n#Shorts #jinglebells #christmassongs #kidssongs #DuDeKStüdyo",
+   "sure_sn": 27.5
+  },
+  {
+   "ad": "18-oyuncaklari-toplama-shorts",
+   "no": "18",
+   "baslik": "Oyuncakları Toplama Şarkısı 🎵 Pıtır #Shorts",
+   "uzun_video": "18-oyuncak-toplama-sarkisi.mp4",
+   "bolum": "ilk nakarat + 1. kıta (toplar sepete)",
+   "klasor": "oyuncak-toplama-sarkisi",
+   "sarki": "deneme_3",
+   "ilk_satir": 0,
+   "son_satir": 5,
+   "cerceve": {
+    "h1": 0.45,
+    "h2": [
+     0.45,
+     0.52
+    ],
+    "k1a": 0.52,
+    "k1b": 0.5,
+    "k1c": 0.52
+   },
+   "aciklama": "Pıtır odasını topluyor: toplar sepete! Şarkının tamamı kanalımızda: \"Oyuncakları Toplama Şarkısı\".\n#Shorts #çocukşarkıları #toplanmaşarkısı #DuDeKStüdyo",
+   "sure_sn": 22.1
+  }
+ ]
+}

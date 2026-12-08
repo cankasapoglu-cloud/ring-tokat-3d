@@ -11,11 +11,12 @@ Her satır başlamadan 0,25 sn önce o satırın sahnesine geçilir; ilk satıra
 sozler.json içinde "en_az_hiz": klibin en çok ne kadar yavaşlatılabileceği (varsayılan 0.85; uzun sahnede sonda donma olmasın diye düşürülebilir).
 sozler.json içinde "baslik_y": başlık yazısının düşey yeri (varsayılan -40 = üstte; 660 = altta, Pıtır'ın yüzü üstteyse).
 Gerekenler: <klasör>/<şarkı>.mp3 ve .json (sözcük zamanları), kare/<ad>.png, klip/<ad>.mp4, yazi/<anahtar>.png, yazi/baslik.png
-Kullanım: python3 kurgu.py <şarkı klasörü> <şarkı adı (örn. deneme_2)> <çıktı adı (örn. banyo-sarkisi)>"""
+Kullanım: python3 kurgu.py <şarkı klasörü> <şarkı adı (örn. deneme_2)> <çıktı adı (örn. banyo-sarkisi)> [--yazisiz]
+  --yazisiz: ekran yazısı konmaz (dikey Shorts gibi başka bir kurgunun gövdesi); yanına <çıktı>.kurgu.json yazılır (sahne ve satır zamanları). Çıktı adı tam yol olabilir."""
 import json, os, re, subprocess, sys
 D = os.path.abspath(sys.argv[1]); SARKI = sys.argv[2]; CIKTI = os.path.join(D, sys.argv[3] + ".mp4")
 S = json.load(open(os.path.join(D, "sozler.json"), encoding="utf8")); W = json.load(open(os.path.join(D, SARKI + ".json"), encoding="utf8"))["words_timestamps"]
-SES = os.path.join(D, SARKI + ".mp3"); FPS, KLIP_SN = 24, 5.8
+SES = os.path.join(D, SARKI + ".mp3"); FPS, KLIP_SN = 24, 5.8; YAZISIZ = "--yazisiz" in sys.argv
 SON = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", SES], capture_output=True, text=True).stdout)
 
 # ---- satır zamanları -----------------------------------------------------------------------------------------------
@@ -77,6 +78,11 @@ for z in S.get("zamanli", []):                            # [anahtar, başla, bi
 son_yazi = "kapanis" if os.path.exists(os.path.join(D, "yazi", "kapanis.png")) else "baslik"
 yazi.append((son_yazi, max([s_["bit"] for s_ in satirlar if not s_.get("ara")][-1] + 0.3, SON - 3.4), SON, None))
 
+if YAZISIZ:                                               # gövde kurgusu: yazı yok; zamanlar başka kurguya (uretim/shorts.py) aktarılır
+    json.dump({"son": SON, "kes": kes, "sahne": sahne, "zamanli": S.get("zamanli", []),
+               "satirlar": [{k_: s_.get(k_) for k_ in ("metin", "bas", "bit", "soz", "sira", "ara", "sahne", "yazi")} for s_ in satirlar]},
+              open(CIKTI[:-4] + ".kurgu.json", "w", encoding="utf8"), ensure_ascii=False)
+    yazi = []
 girdi, filtre = [], []; n = len(sahne)
 for k, (ad, t0, t1, bas, efekt) in enumerate(sahne):
     hedef = t1 - t0 + (0.4 if k == n - 1 else 0)
@@ -116,6 +122,6 @@ I = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", olc)[-1]); kazanc = max(-8.0, min(
 girdi += ["-i", SES]
 subprocess.run(["ffmpeg", "-y", "-v", "error", *girdi, "-filter_complex", ";".join(filtre), "-map", "[v]", "-map", f"{n + len(yazi)}:a",
                 "-af", f"volume={kazanc:.2f}dB,alimiter=limit=0.89:level=disabled,afade=in:d=0.2,afade=out:st={SON - 1.0:.2f}:d=1.0", "-t", f"{SON}",
-                "-c:v", "libx264", "-profile:v", "main", "-level", "4.0", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+                "-c:v", "libx264", "-profile:v", "main", "-level", "4.0", "-preset", "veryfast" if YAZISIZ else "medium", "-crf", "16" if YAZISIZ else "20", "-pix_fmt", "yuv420p",
                 "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", CIKTI], check=True)
 print("video:", CIKTI, f"{os.path.getsize(CIKTI) / 1e6:.1f} MB, {SON:.1f} sn, ses {I:.1f} LUFS -> kazanç {kazanc:+.1f} dB")
