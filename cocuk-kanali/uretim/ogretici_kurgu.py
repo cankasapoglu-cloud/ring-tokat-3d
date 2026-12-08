@@ -40,12 +40,14 @@ TOPLAM = t; print("toplam süre %.1f sn (%d:%02d), parça %d" % (TOPLAM, TOPLAM 
 # --- ekran yazıları (yazi.mjs ile şeffaf PNG)
 YD = os.path.join(D, "yazilar"); os.makedirs(YD, exist_ok=True)
 yaz = {}
+def alt(y): return len(y) <= 4 or y[4] is None                     # konumsuz yazı: alt bant
+def yk(y): return "satir_" + y[0] if alt(y) and not y[0].startswith("satir_") else y[0]
 for i, z in enumerate(Z):
     if z["tur"] == "kart": z["anahtar"] = f"bb_{i}"; yaz[z["anahtar"]] = [z["baslik"], "renkli", 0, 150]
     if z["tur"] == "blok":
         for y in z["b"].get("yazi", []):
             assert y[0] not in yaz, "yinelenen yazı anahtarı: " + y[0]
-            yaz[(y[0] if len(y) > 4 else "satir_" + y[0])] = [y[1], y[2], 0, 150 if len(y) > 4 else 120]   # alt banttakiler "satir_": arkasına koyu şerit (okunurluk)
+            yaz[yk(y)] = [y[1], y[2], 0, 120 if alt(y) else (150 if len(y[1]) <= 6 else 105)]   # alt banttakiler "satir_": arkasına koyu şerit (okunurluk)
 yaz["satir_baslik"] = [S.get("baslik_iki", S.get("baslik", AD).replace(": ", ": / ")), "renkli", 0, 140]
 yaz["kapanis"] = [S.get("kapanis", "Mutlu Yıllar! / DuDeK Stüdyo"), "renkli", 0, 130]
 json.dump({"baslik_yazi": S.get("baslik_yazi", S.get("baslik", AD)), "yazilar": yaz}, open(os.path.join(YD, "sozler.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
@@ -74,17 +76,29 @@ def parca(i):
     if z["tur"] == "blok":
         if not gir:
             L = klipler(z["b"]["kare"]); assert L, "klip yok: " + z["b"]["kare"]
+            on = z["b"].get("on_klip")                                  # [kare, sn]: bloğun başında başka bir klibin ilk sn'si (ör. eriyen buz ara görüntüsü)
             for f in L: gir += ["-i", f]
             topl = sum(sure(f) for f in L)
-            fg = "".join(f"[{k}:v]{OLC},setpts=PTS-STARTPTS[c{k}];" for k in range(len(L))) + "".join(f"[c{k}]" for k in range(len(L))) + f"concat=n={len(L)}:v=1:a=0[cc];"
-            yav = min(max(1.0, (d + 0.1) / topl), 1.6)                # klip kısa kalırsa en çok 1,6 kat ağır çekim (devam klibi yoksa), kalanı son kare
-            fg += f"[cc]setpts={yav:.4f}*(PTS-STARTPTS),fps={FPS},tpad=stop_mode=clone:stop_duration={max(0, d - topl * yav) + 0.5:.3f},trim=duration={d:.3f},setpts=PTS-STARTPTS,format=yuv420p[v0]"
+            fg = "".join(f"[{k}:v]{OLC},setpts=PTS-STARTPTS[c{k}];" for k in range(len(L))) + "".join(f"[c{k}]" for k in range(len(L))) + f"concat=n={len(L)}:v=1:a=0[cc0];"
+            atla = z["b"].get("klip_atla", [])                           # [[a, b], ...]: klipten çıkarılacak aralıklar (sn)
+            if atla:
+                fg += f"[cc0]select='not(" + "+".join(f"between(t,{a},{b})" for a, b in atla) + f")',setpts=N/{FPS}/TB[cc];"; topl -= sum(b - a for a, b in atla)
+            else: fg += "[cc0]null[cc];"
+            dd = d - (on[1] if on else 0)
+            yav = min(max(1.0, (dd + 0.1) / topl), 1.6)               # klip kısa kalırsa en çok 1,6 kat ağır çekim (devam klibi yoksa), kalanı son kare
+            fg += f"[cc]setpts={yav:.4f}*(PTS-STARTPTS),fps={FPS},tpad=stop_mode=clone:stop_duration={max(0, dd - topl * yav) + 0.5:.3f},trim=duration={dd:.3f},setpts=PTS-STARTPTS,format=yuv420p[ana]"
             n = len(L)
+            if on:
+                gir += ["-i", os.path.join(D, "klip", on[0] + ".mp4")]
+                fg += f";[{n}:v]{OLC},trim=duration={on[1]:.3f},setpts=PTS-STARTPTS,format=yuv420p[onk];[onk][ana]concat=n=2:v=1:a=0[v0]"; n += 1
+            else: fg += ";[ana]null[v0]"
+        def an(k):                                                   # 'satir:i' ya da 'kelime:i:k' -> blok içi saniye
+            konum = k.split(":"); s = z["satir"][int(konum[1])]
+            return s["t"] + (s["w"][int(konum[2])]["s"] if konum[0] == "kelime" else 0)
         for y in z["b"].get("yazi", []):
-            konum = y[3].split(":"); s = z["satir"][int(konum[1])]
-            t0 = s["t"] + (s["w"][int(konum[2])]["s"] if konum[0] == "kelime" else 0)
-            x, yy = (y[4] - 960, y[5] - 190) if len(y) > 4 else (0, 900 - 190)
-            katman.append((ypng(y[0] if len(y) > 4 else "satir_" + y[0]), t0, d, x, yy))
+            t0 = an(y[3]); t1 = an(y[6]) if len(y) > 6 and y[6] else d     # 7. öğe: yazının kalktığı an (zincir yazılar için)
+            x, yy = (0, 900 - 190) if alt(y) else (y[4] - 960, y[5] - 190)
+            katman.append((ypng(yk(y)), t0, t1, x, yy))
     else:
         png = {"acilis": os.path.join(D, "kare", S.get("acilis_kare", "o_kristal") + ".png"), "kapanis": os.path.join(D, "kare", S.get("kapanis_kare", "o_veda") + ".png")}.get(z["tur"]) or os.path.join(D, "kare", z["kare"] + ".png")
         g, fg = durgun(png, d, karart=z["tur"] != "acilis"); gir += g; n = 1
@@ -94,10 +108,15 @@ def parca(i):
     son = "v0"
     for j, (png, t0, t1, x, yy) in enumerate(katman):
         gir += ["-loop", "1", "-framerate", str(FPS), "-t", f"{d + 0.2:.3f}", "-i", png]
-        fg += f";[{n + j}:v]format=rgba" + (f",fade=in:st={t0:.3f}:d=0.25:alpha=1" if t0 > 0 else "") + f"[y{j}];[{son}][y{j}]overlay=x={x}:y={yy}:enable='gte(t,{t0:.3f})':eof_action=pass[k{j}]"; son = f"k{j}"
+        fg += f";[{n + j}:v]format=rgba" + (f",fade=in:st={t0:.3f}:d=0.25:alpha=1" if t0 > 0 else "") + f"[y{j}];[{son}][y{j}]overlay=x={x}:y={yy}:enable='between(t,{t0:.3f},{t1:.3f})':eof_action=pass[k{j}]"; son = f"k{j}"
     if z["tur"] in ("kart", "kapanis", "acilis"):
         fg += (f";[{son}]fade=in:st=0:d=0.35,fade=out:st={d - 0.35:.3f}:d=0.35[son]" if z["tur"] == "kart" else f";[{son}]fade=out:st={d - 0.35:.3f}:d=0.35[son]") if z["tur"] != "kapanis" else f";[{son}]fade=in:st=0:d=0.35,fade=out:st={d - 1.2:.3f}:d=1.2[son]"
         son = "son"
+    if z["tur"] == "blok":                                          # yumuşak geçiş (ör. gündüzden geceye): bu blok kararmadan açılır, önceki kararır
+        sonraki = Z[i + 1] if i + 1 < len(Z) else None
+        f_in = z["b"].get("yumusak_giris"); f_out = sonraki and sonraki["tur"] == "blok" and sonraki["b"].get("yumusak_giris")
+        if f_in or f_out:
+            fg += f";[{son}]" + ",".join(([f"fade=in:st=0:d=0.45"] if f_in else []) + ([f"fade=out:st={d - 0.45:.3f}:d=0.45"] if f_out else [])) + "[yg]"; son = "yg"
     calistir(["ffmpeg", "-y", "-v", "error", *gir, "-filter_complex", fg, "-map", f"[{son}]", "-t", f"{d:.3f}", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", cikti])
     return cikti
 

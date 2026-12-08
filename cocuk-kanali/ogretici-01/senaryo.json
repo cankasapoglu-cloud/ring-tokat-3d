@@ -158,8 +158,8 @@
      "GÜNEŞ",
      "sari",
      "kelime:0:2",
-     960,
-     260
+     1200,
+     270
     ]
    ],
    "bolum_basligi": "Kar Nereden Gelir?"
@@ -180,7 +180,7 @@
     ],
     [
      "B",
-     "Aynen öyle!",
+     "Çok yakın! Çorbanın üstündeki beyaz duman, havada soğuyup minicik damlacık olan buhardır. Asıl su buharını göremeyiz.",
      0.6
     ]
    ],
@@ -190,8 +190,8 @@
      "SU BUHARI",
      "turkuaz",
      "kelime:0:14",
-     960,
-     260
+     1500,
+     130
     ]
    ]
   },
@@ -201,7 +201,7 @@
    "satirlar": [
     [
      "A",
-     "Su buharı yukarı, daha yukarı, en yukarıya çıkar. Gökyüzünün yukarısı çok soğuktur.",
+     "Su buharı yukarı, daha yukarı, çok yukarılara çıkar. Gökyüzünün yukarısı çok soğuktur.",
      0.6
     ]
    ]
@@ -316,8 +316,8 @@
      "KAR",
      "beyaz",
      "kelime:0:1",
-     960,
-     260
+     1500,
+     120
     ]
    ]
   },
@@ -327,42 +327,43 @@
    "satirlar": [
     [
      "B",
-     "Hadi bir kez daha söyleyelim: Güneş suyu ısıtır. Su buharı yükselir. Bulut olur. Soğukta donar. Ve kar yağar.",
+     "Hadi bir kez daha söyleyelim: Güneş suyu ısıtır. Su buharı yükselir. Bulut olur. Buluttaki su soğukta donar. Ve kar yağar.",
      0.8
     ]
    ],
    "yazi": [
     [
-     "d1",
+     "satir_z1",
      "GÜNEŞ",
-     "sari",
-     "kelime:0:4",
-     420,
-     230
+     "altin",
+     "kelime:0:5",
+     null,
+     null,
+     "kelime:0:9"
     ],
     [
-     "d2",
-     "BUHAR",
-     "turkuaz",
-     "kelime:0:7",
-     960,
-     230
+     "satir_z2",
+     "GÜNEŞ → BUHAR",
+     "altin",
+     "kelime:0:9",
+     null,
+     null,
+     "kelime:0:11"
     ],
     [
-     "d3",
-     "BULUT",
-     "mavi",
-     "kelime:0:10",
-     1500,
-     230
+     "satir_z3",
+     "GÜNEŞ → BUHAR → BULUT",
+     "altin",
+     "kelime:0:11",
+     null,
+     null,
+     "kelime:0:18"
     ],
     [
-     "d4",
-     "KAR",
-     "beyaz",
-     "kelime:0:16",
-     960,
-     470
+     "satir_z4",
+     "GÜNEŞ → BUHAR → BULUT → KAR",
+     "altin",
+     "kelime:0:18"
     ]
    ]
   },
@@ -476,7 +477,7 @@
    "satirlar": [
     [
      "B",
-     "Kar tanelerinin hep altı kolu vardır.",
+     "Yıldız gibi kar tanelerinin altı kolu vardır.",
      0.3
     ],
     [
@@ -486,7 +487,7 @@
     ],
     [
      "B",
-     "Evet! Ama bak, şekilleri birbirinden farklı. Her kar tanesi kendine özgüdür, tıpkı senin gibi.",
+     "Kar taneleri hep altıgen olur; yıldız gibi olanların altı kolu vardır! Ama bak, şekilleri birbirinden farklı. Her kar tanesi kendine özgüdür, tıpkı senin gibi.",
      0.8
     ]
    ],
@@ -495,9 +496,9 @@
      "alti",
      "6 KOL",
      "altin",
-     "kelime:0:3",
+     "kelime:0:4",
      960,
-     230
+     80
     ]
    ]
   },
@@ -531,7 +532,8 @@
      "Şşş... Gerçekten de her yer sessiz.",
      0.8
     ]
-   ]
+   ],
+   "yumusak_giris": true
   },
   {
    "ad": "h1",
@@ -605,7 +607,7 @@
    "satirlar": [
     [
      "A",
-     "Annesi gülümsedi ve buzluktan iki buz küpü çıkardı.",
+     "Pıtır'ın annesi gülümsedi ve buzluktan iki buz küpü çıkardı.",
      0.6
     ]
    ]
@@ -632,20 +634,12 @@
    ],
    "yazi": [
     [
-     "masa",
-     "MASADAKİ?",
-     "kirmizi",
+     "satir_soru2",
+     "MASADAKİ mi, / BUZLUKTAKİ mi?",
+     "beyaz",
      "kelime:2:4",
-     600,
-     260
-    ],
-    [
-     "buzluk",
-     "BUZLUKTAKİ?",
-     "mavi",
-     "kelime:2:6",
-     1320,
-     260
+     540,
+     930
     ]
    ]
   },
@@ -663,6 +657,10 @@
      "Bakın! Masadaki buz eriyip su oldu.",
      0.5
     ]
+   ],
+   "on_klip": [
+    "o_eriyor",
+    2.5
    ]
   },
   {
@@ -670,13 +668,18 @@
    "kare": "o_buzluk",
    "satirlar": [
     [
+     "A",
+     "Buzluğu her zaman bir büyüğümüzle birlikte açıyoruz.",
+     0.4
+    ],
+    [
      "P",
      "Buzluktaki ise hâlâ buz!",
      0.3
     ],
     [
      "A",
-     "Çünkü oda sıcak, buzluk soğuk. Kar ve buz, sıcakta erir; soğukta donar.",
+     "Çünkü oda sıcak, buzluk soğuk. Kar ve buz sıcakta erir; su da soğukta donar.",
      0.5
     ],
     [
@@ -697,7 +700,7 @@
     ],
     [
      "P",
-     "Önce beyaz kâğıdı ikiye katlıyoruz. Sonra bir daha, bir daha.",
+     "Önce beyaz kâğıdı ikiye katlıyoruz. Sonra üçe katlıyoruz.",
      0.8
     ]
    ],
@@ -709,7 +712,7 @@
    "satirlar": [
     [
      "A",
-     "Kenarlarından küçük şekiller kesiyoruz. Makası kullanırken mutlaka bir büyüğümüz yanımızda olmalı.",
+     "Kenarlarından küçük şekiller kesiyoruz. Bir büyüğümüzle birlikte, çocuk makasıyla keselim.",
      0.8
     ]
    ]
@@ -765,6 +768,12 @@
      "P",
      "Tamam Bilge Baykuş, söz!",
      0.8
+    ]
+   ],
+   "klip_atla": [
+    [
+     8.9,
+     10.6
     ]
    ]
   },
@@ -873,7 +882,7 @@
    "satirlar": [
     [
      "B",
-     "Dördüncü soru: Bir kar tanesinin kaç kolu vardır?",
+     "Dördüncü soru: Yıldız gibi bir kar tanesinin kaç kolu vardır?",
      3.5
     ],
     [
@@ -900,7 +909,7 @@
   },
   {
    "ad": "q5",
-   "kare": "o_eridi_tabak",
+   "kare": "o_kar_eriyor",
    "satirlar": [
     [
      "B",
@@ -923,7 +932,9 @@
      "c5",
      "ERİR, SU OLUR",
      "mavi",
-     "satir:1"
+     "satir:1",
+     960,
+     130
     ]
    ]
   },
@@ -933,7 +944,7 @@
    "satirlar": [
     [
      "A",
-     "Bugün neler öğrendik? Kar, donmuş sudur. Su buharı yükselir ve bulut olur. Hava soğuksa kar yağar. Ve her kar tanesinin altı kolu vardır.",
+     "Bugün neler öğrendik? Kar, donmuş sudur. Su buharı yükselir ve bulut olur. Hava soğuksa kar yağar. Ve yıldız gibi kar tanelerinin altı kolu vardır.",
      0.8
     ]
    ],

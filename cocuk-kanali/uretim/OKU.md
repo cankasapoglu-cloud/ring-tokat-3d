@@ -60,3 +60,7 @@ Klip sağlayıcısı (`klip_uret.py --saglayici=oto|minimax|eleven`):
    Yayınlanmış şarkılarla ezgi uzaklığı ölçülür; en yakın şarkı eşiğin altındaysa (çıkış kodu 2) yeni tohum ya da yeni kimlikle yeniden üretilir.
    Yayınlanan her şarkıdan sonra `python3 uretim/benzerlik_denetle.py paket` yeniden çalıştırılır (eşik ve rapor güncellenir).
 4. **Melodi kancası.** Sözlerde her şarkıda farklı bir kalıp: soru-cevap, sayma, el çırpma bölümü, yankı ("tekrar et"), hızlanan son nakarat… `muzik.kanca` alanına yazılır.
+
+## Görsel istem kuralı (8 Aralık 2026, yükleme oturumu kararı)
+Yeni bölümlerin kare istemlerine şunlar eklenir: "no wreaths, no ribbons, no bows, no string lights, no fairy lights". Pıtır'ın kıyafeti tek ana kareye sabitlenir
+(kırmızı bere + kırmızı atkı; ek giysi yalnız senaryo isterse). Gündüz sahneleri için stil satırındaki "winter evening / night-blue sky" ifadesi gündüz sürümüyle değiştirilir.
