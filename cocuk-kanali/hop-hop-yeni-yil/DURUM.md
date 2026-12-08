@@ -40,3 +40,25 @@ Paket 19 (Jingle Bells EN): 00:22-00:28 çalgı arası ikiye bölündü (Pıtır
 (solarak gelmez); "bells; jingle" görünümü leke temizliğiyle düzeldi (metin zaten virgüllü); kapanış kartı koyu şeritli ve ~3,5 sn tam görünür;
 finalde son sahne donması giderildi (son satır dans planı, kart el sallama planında).
 Kredi: bu düzeltmelerde yalnız Scribe (birkaç kredi).
+
+## Mutlu Yıllar! (Suno bando sürümü) — paket 22 (8 Aralık 2026)
+İş metni: `MUTLU_YILLAR_KLIP_IS_METNI.md` (kanal sahibi, 8 Aralık). Yeni görüntü üretilmedi; bu klasörün 15 karesi ve 15 klibi `ses/suno_bando.mp3` ile yeniden kurgulandı.
+- Klasör: `video_bando/`. Sıra: `python3 hazirla.py` → `node ../../uretim/yazi.mjs .` → `python3 ../../uretim/yazi_temizle.py .` → `python3 ../../uretim/kurgu.py . sarki mutlu-yillar-hop-hop` → `python3 kapak.py`.
+- Ses: özgün dosya 2:05,6; çalgı girişi 16,5 sn sürüyordu, ölçü başından kesildi (12,89. sn; ilk söz artık 3,57. sn'de, iki ölçü giriş kaldı). Sona 2 sn kapanış kartı payı.
+  Hız, perde, sıkıştırma yok. Ölçülen tempo 136 BPM (iş metninde 132), ton Si♭ majör. Yükseklik: -14,3 LUFS, tepe -1,7 dBTP.
+- Sözcük zamanları: Scribe (özgün dosya, `ham.scribe.json`): 126 sözcük, sözlerle birebir (0 sapma). Zamanlar kesime göre kaydırılıp `sarki.json`a yazıldı.
+- Kurgu: sahne geçişleri şarkının vuruşunda (librosa) ve kare ızgarasında; sözler alt bantta, hepsi 120 px, koyu şeritli, kelime kelime yanıyor (uzun satırlar iki satır).
+  Başlık "Mutlu Yıllar!" da alt bantta, aynı puntoda (Pıtır'ın üstüne binmiyor).
+- Geri sayım: her sayı tek, 380 px, ekranın ortasında (960, 430); sesteki sayının başlangıcında belirir (vuruşa 0,12 sn'den yakınsa vuruşa oturtuldu), bir sonraki gelince silinir.
+  10 75,25 · 9 75,87 · 8 76,75 · 7 77,66 · 6 78,79 · 5 79,66 · 4 80,12 · 3 80,54 · 2 81,00 · 1 81,45 → "MUTLU YILLAR!" 82,33 (kesilmiş dosyanın saniyeleri).
+  Pencere sahnesi "On" ile, konfeti sahnesi "MUTLU" ile aynı karede açılır; konfeti klibi 4. nakaratın ilk satırında kaldığı yerden sürer.
+  "MUTLU YILLAR!" yazısı alt bantta (ortada annenin, Pıtır'ın ve babanın yüzünü kapatıyordu). Sayılar iş metni gereği ortada; pencere sahnesinde annenin yüzünün üstüne geliyor (paket 20'deki gibi).
+- Yüz kapatan iki yer değiştirildi: finalde "mutlu yıllar babama," satırı pencere sahnesi yerine sofra sahnesinde; kapanış kartı konfeti yerine üç arkadaşın dans sahnesinde (klibin 2. saniyesinden).
+- Bitiş: 1,6 sn yumuşak kararma, son kare yarı karanlık (simsiyah değil).
+- Denetim: 29 satırın her biri + başlık + geri sayımın 10 sayısı + sahne sınırları + bitiş kontak sayfasında bakıldı (`uretim/kontrol.py`); 15 klip ayrıca altışar karede tarandı.
+- Paket: `buyume/yukleme-paketi/22-mutlu-yillar-hop-hop.mp4` (1:55, 72 MB; kurgu çıktısı 110 MB, crf 23,5 ile sıkıştırıldı), `-kapak.jpg` (konfeti karesi + başlık), `.txt`, `paket.json` (sıra 22).
+  Önerilen yayın iş metninde 6 Aralık 18:00'di; video 8 Aralık'ta hazırlandığı için 8 Aralık 18:00 yazıldı, kesin gün kanal sahibinin kararı.
+- Kredi: bu oturumda yalnız Scribe (bir döküm). Görüntü ve müzik üretimi yapılmadı.
+- `uretim/kurgu.py`ye eklenenler (eski videoları etkilemez, isteğe bağlı alanlar): satır başına `kesim` (sahne geçişini elle verme), `aralar` satırında `klip_bas`, `en_az_hiz`;
+  ayrıca sahne geçişleri artık kare ızgarasına yuvarlanıyor (yazı ile sahne aynı karede değişsin). `uretim/yazi.mjs`: `baslik_boy` (başlık puntosu, varsayılan 170).
+

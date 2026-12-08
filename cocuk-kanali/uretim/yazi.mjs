@@ -61,5 +61,5 @@ const iki = async (metin, renk, boy) => {
 };
 for (const [ad, [metin, renk, dx, boy]] of Object.entries(R))
   fs.writeFileSync(path.join(D, 'yazi', ad + '.png'), Buffer.from(ad.startsWith('satir_') || ad.startsWith('k_') || ad === 'kapanis' ? await iki(metin, renk, boy) : await ciz(harfle(metin, renk), boy || 150, dx || 0), 'base64'));
-fs.writeFileSync(path.join(D, 'yazi', 'baslik.png'), Buffer.from(await ciz(harfle(AYAR.baslik_yazi, 'renkli'), 170), 'base64'));
+fs.writeFileSync(path.join(D, 'yazi', 'baslik.png'), Buffer.from(await ciz(harfle(AYAR.baslik_yazi, 'renkli'), AYAR.baslik_boy || 170), 'base64'));
 await tarayici.close(); console.log(fs.readdirSync(path.join(D, 'yazi')).join(' '));

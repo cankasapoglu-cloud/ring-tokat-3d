@@ -1,0 +1,1229 @@
+{
+ "baslik": "Mutlu Yıllar! Hop Hop Yeni Yıl | Yılbaşı Dans Şarkısı | 10'dan Geri Sayım | DuDeK Stüdyo",
+ "baslik_yazi": "Mutlu Yıllar!",
+ "baslik_boy": 120,
+ "baslik_karesi": "t_baslik",
+ "baslik_y": 770,
+ "soz_yazisi": "kelime",
+ "vurus_hizala": true,
+ "son_klip_sn": 5.8,
+ "en_az_hiz": 0.8,
+ "muzik": {
+  "tur": "bando",
+  "tempo": 132,
+  "olculen_tempo": 136,
+  "ton": "majör",
+  "olcu": "4/4",
+  "solist": "erkek+çocuk korosu",
+  "imza_calgi": "trumpet, trombone, tuba",
+  "kaynak": "Suno (Pro hesap)"
+ },
+ "yazilar": {
+  "n1": [
+   "1",
+   "altin",
+   0,
+   380
+  ],
+  "n2": [
+   "2",
+   "altin",
+   0,
+   380
+  ],
+  "n3": [
+   "3",
+   "altin",
+   0,
+   380
+  ],
+  "n4": [
+   "4",
+   "altin",
+   0,
+   380
+  ],
+  "n5": [
+   "5",
+   "altin",
+   0,
+   380
+  ],
+  "n6": [
+   "6",
+   "altin",
+   0,
+   380
+  ],
+  "n7": [
+   "7",
+   "altin",
+   0,
+   380
+  ],
+  "n8": [
+   "8",
+   "altin",
+   0,
+   380
+  ],
+  "n9": [
+   "9",
+   "altin",
+   0,
+   380
+  ],
+  "n10": [
+   "10",
+   "altin",
+   0,
+   380
+  ],
+  "mutlu": [
+   "MUTLU YILLAR!",
+   "renkli",
+   0,
+   190
+  ],
+  "kapanis": [
+   "Mutlu Yıllar! / DuDeK Stüdyo",
+   "altin"
+  ],
+  "kapak": [
+   "Mutlu Yıllar!",
+   "renkli",
+   0,
+   250
+  ],
+  "k_0_0": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_0_1": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_0_2": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_0_3": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_0_4": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_0_5": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:5",
+   0,
+   120
+  ],
+  "k_1_0": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_1_1": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_1_2": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_1_3": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_1_4": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_2_0": [
+   "Sağa dön, sola dön",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_2_1": [
+   "Sağa dön, sola dön",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_2_2": [
+   "Sağa dön, sola dön",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_2_3": [
+   "Sağa dön, sola dön",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_2_4": [
+   "Sağa dön, sola dön",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_3_0": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_3_1": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_3_2": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_3_3": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_3_4": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_3_5": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:5",
+   0,
+   120
+  ],
+  "k_3_6": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:6",
+   0,
+   120
+  ],
+  "k_4_0": [
+   "Lapa lapa kar yağıyor",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_4_1": [
+   "Lapa lapa kar yağıyor",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_4_2": [
+   "Lapa lapa kar yağıyor",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_4_3": [
+   "Lapa lapa kar yağıyor",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_4_4": [
+   "Lapa lapa kar yağıyor",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_5_0": [
+   "Sokaklar ışıl ışıl",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_5_1": [
+   "Sokaklar ışıl ışıl",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_5_2": [
+   "Sokaklar ışıl ışıl",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_5_3": [
+   "Sokaklar ışıl ışıl",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_6_0": [
+   "Kardan adam kapıda",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_6_1": [
+   "Kardan adam kapıda",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_6_2": [
+   "Kardan adam kapıda",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_6_3": [
+   "Kardan adam kapıda",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_7_0": [
+   "Havuç burnu turuncu",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_7_1": [
+   "Havuç burnu turuncu",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_7_2": [
+   "Havuç burnu turuncu",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_7_3": [
+   "Havuç burnu turuncu",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_8_0": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_8_1": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_8_2": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_8_3": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_8_4": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_8_5": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:5",
+   0,
+   120
+  ],
+  "k_9_0": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_9_1": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_9_2": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_9_3": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_9_4": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_10_0": [
+   "Sağa dön, sola dön",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_10_1": [
+   "Sağa dön, sola dön",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_10_2": [
+   "Sağa dön, sola dön",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_10_3": [
+   "Sağa dön, sola dön",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_10_4": [
+   "Sağa dön, sola dön",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_11_0": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_11_1": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_11_2": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_11_3": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_11_4": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_11_5": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:5",
+   0,
+   120
+  ],
+  "k_11_6": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:6",
+   0,
+   120
+  ],
+  "k_12_0": [
+   "Annem, babam, kardeşim",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_12_1": [
+   "Annem, babam, kardeşim",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_12_2": [
+   "Annem, babam, kardeşim",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_12_3": [
+   "Annem, babam, kardeşim",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_13_0": [
+   "Sofrada gülen yüzler",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_13_1": [
+   "Sofrada gülen yüzler",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_13_2": [
+   "Sofrada gülen yüzler",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_13_3": [
+   "Sofrada gülen yüzler",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_14_0": [
+   "Gözümü kapar, dilek tutarım",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_14_1": [
+   "Gözümü kapar, dilek tutarım",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_14_2": [
+   "Gözümü kapar, dilek tutarım",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_14_3": [
+   "Gözümü kapar, dilek tutarım",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_14_4": [
+   "Gözümü kapar, dilek tutarım",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_15_0": [
+   "Herkes mutlu, herkes güler",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_15_1": [
+   "Herkes mutlu, herkes güler",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_15_2": [
+   "Herkes mutlu, herkes güler",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_15_3": [
+   "Herkes mutlu, herkes güler",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_15_4": [
+   "Herkes mutlu, herkes güler",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_16_0": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_16_1": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_16_2": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_16_3": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_16_4": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_16_5": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:5",
+   0,
+   120
+  ],
+  "k_17_0": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_17_1": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_17_2": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_17_3": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_17_4": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_18_0": [
+   "Sağa dön, sola dön",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_18_1": [
+   "Sağa dön, sola dön",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_18_2": [
+   "Sağa dön, sola dön",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_18_3": [
+   "Sağa dön, sola dön",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_18_4": [
+   "Sağa dön, sola dön",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_19_0": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_19_1": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_19_2": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_19_3": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_19_4": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_19_5": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:5",
+   0,
+   120
+  ],
+  "k_19_6": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:6",
+   0,
+   120
+  ],
+  "k_22_0": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_22_1": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_22_2": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_22_3": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_22_4": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_22_5": [
+   "Hop hop hop, zıpla zıpla!",
+   "karaoke:5",
+   0,
+   120
+  ],
+  "k_23_0": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_23_1": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_23_2": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_23_3": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_23_4": [
+   "Çırp çırp çırp, ellerle!",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_24_0": [
+   "Sağa dön, sola dön",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_24_1": [
+   "Sağa dön, sola dön",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_24_2": [
+   "Sağa dön, sola dön",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_24_3": [
+   "Sağa dön, sola dön",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_24_4": [
+   "Sağa dön, sola dön",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_25_0": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_25_1": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_25_2": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_25_3": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_25_4": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_25_5": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:5",
+   0,
+   120
+  ],
+  "k_25_6": [
+   "Yeni yıl geldi, hey, mutlu yıllar!",
+   "karaoke:6",
+   0,
+   120
+  ],
+  "k_26_0": [
+   "Mutlu yıllar anneme,",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_26_1": [
+   "Mutlu yıllar anneme,",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_26_2": [
+   "Mutlu yıllar anneme,",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_26_3": [
+   "Mutlu yıllar anneme,",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_27_0": [
+   "mutlu yıllar babama,",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_27_1": [
+   "mutlu yıllar babama,",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_27_2": [
+   "mutlu yıllar babama,",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_27_3": [
+   "mutlu yıllar babama,",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_28_0": [
+   "Mutlu yıllar sana, bana, hepimize!",
+   "karaoke:0",
+   0,
+   120
+  ],
+  "k_28_1": [
+   "Mutlu yıllar sana, bana, hepimize!",
+   "karaoke:1",
+   0,
+   120
+  ],
+  "k_28_2": [
+   "Mutlu yıllar sana, bana, hepimize!",
+   "karaoke:2",
+   0,
+   120
+  ],
+  "k_28_3": [
+   "Mutlu yıllar sana, bana, hepimize!",
+   "karaoke:3",
+   0,
+   120
+  ],
+  "k_28_4": [
+   "Mutlu yıllar sana, bana, hepimize!",
+   "karaoke:4",
+   0,
+   120
+  ],
+  "k_28_5": [
+   "Mutlu yıllar sana, bana, hepimize!",
+   "karaoke:5",
+   0,
+   120
+  ]
+ },
+ "bolumler": [
+  {
+   "ad": "Nakarat",
+   "satirlar": [
+    "Hop hop hop, zıpla zıpla!",
+    "Çırp çırp çırp, ellerle!",
+    "Sağa dön, sola dön",
+    "Yeni yıl geldi, hey, mutlu yıllar!"
+   ],
+   "sahneler": [
+    "t_hop",
+    "t_cirp",
+    "t_don",
+    "t_dans_arkadas"
+   ],
+   "klip_bas": [
+    null,
+    null,
+    null,
+    2.0
+   ],
+   "yazi": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "ad": "Kıta 1",
+   "satirlar": [
+    "Lapa lapa kar yağıyor",
+    "Sokaklar ışıl ışıl",
+    "Kardan adam kapıda",
+    "Havuç burnu turuncu"
+   ],
+   "sahneler": [
+    "t_sokak",
+    "t_kar_yakin",
+    "t_kardan_adam",
+    "t_havuc"
+   ],
+   "yazi": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "satirlar": [
+    "Hop hop hop, zıpla zıpla!",
+    "Çırp çırp çırp, ellerle!",
+    "Sağa dön, sola dön",
+    "Yeni yıl geldi, hey, mutlu yıllar!"
+   ],
+   "sahneler": [
+    "t_baslik",
+    "t_cirp",
+    "t_don",
+    "t_dans_arkadas"
+   ],
+   "klip_bas": [
+    null,
+    null,
+    null,
+    2.0
+   ],
+   "yazi": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "ad": "Kıta 2",
+   "satirlar": [
+    "Annem, babam, kardeşim",
+    "Sofrada gülen yüzler",
+    "Gözümü kapar, dilek tutarım",
+    "Herkes mutlu, herkes güler"
+   ],
+   "sahneler": [
+    "t_sofra",
+    "t_sofra_yakin",
+    "t_dilek",
+    "t_sofra"
+   ],
+   "yazi": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "satirlar": [
+    "Hop hop hop, zıpla zıpla!",
+    "Çırp çırp çırp, ellerle!",
+    "Sağa dön, sola dön",
+    "Yeni yıl geldi, hey, mutlu yıllar!"
+   ],
+   "sahneler": [
+    "t_hop",
+    "t_cirp",
+    "t_don",
+    "t_dans_arkadas"
+   ],
+   "klip_bas": [
+    null,
+    null,
+    null,
+    2.0
+   ],
+   "yazi": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "ad": "Köprü",
+   "satirlar": [
+    "On, dokuz, sekiz, yedi, altı, beş, dört, üç, iki, bir...",
+    "MUTLU YILLAR!"
+   ],
+   "sahneler": [
+    "t_geri_sayim",
+    "t_konfeti"
+   ],
+   "yazi": [
+    [],
+    []
+   ],
+   "kesim": [
+    75.25,
+    82.33333333333333
+   ]
+  },
+  {
+   "ad": "Nakarat",
+   "satirlar": [
+    "Hop hop hop, zıpla zıpla!",
+    "Çırp çırp çırp, ellerle!",
+    "Sağa dön, sola dön",
+    "Yeni yıl geldi, hey, mutlu yıllar!"
+   ],
+   "sahneler": [
+    "t_konfeti",
+    "t_cirp",
+    "t_don",
+    "t_dans_arkadas"
+   ],
+   "klip_bas": [
+    1.63,
+    null,
+    null,
+    2.0
+   ],
+   "kesim": [
+    83.75,
+    null,
+    null,
+    null
+   ],
+   "yazi": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "ad": "Final",
+   "satirlar": [
+    "Mutlu yıllar anneme,",
+    "mutlu yıllar babama,",
+    "Mutlu yıllar sana, bana, hepimize!"
+   ],
+   "sahneler": [
+    "t_sofra_yakin",
+    "t_sofra",
+    "t_final"
+   ],
+   "yazi": [
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "aralar": [
+  {
+   "satir": 28,
+   "sahneler": [
+    "t_dans_arkadas"
+   ],
+   "klip_bas": 2.0
+  }
+ ],
+ "zamanli": [
+  [
+   "n10",
+   75.245,
+   75.855,
+   960,
+   430
+  ],
+  [
+   "n9",
+   75.87,
+   76.73,
+   960,
+   430
+  ],
+  [
+   "n8",
+   76.745,
+   77.647,
+   960,
+   430
+  ],
+  [
+   "n7",
+   77.662,
+   78.772,
+   960,
+   430
+  ],
+  [
+   "n6",
+   78.787,
+   79.647,
+   960,
+   430
+  ],
+  [
+   "n5",
+   79.662,
+   80.105,
+   960,
+   430
+  ],
+  [
+   "n4",
+   80.12,
+   80.522,
+   960,
+   430
+  ],
+  [
+   "n3",
+   80.537,
+   80.98,
+   960,
+   430
+  ],
+  [
+   "n2",
+   80.995,
+   81.438,
+   960,
+   430
+  ],
+  [
+   "n1",
+   81.453,
+   82.313,
+   960,
+   430
+  ],
+  [
+   "mutlu",
+   82.328,
+   83.82,
+   960,
+   890
+  ]
+ ],
+ "not": "Ses: Suno bando sürümü (kanal sahibinin seçtiği). Görüntüler Hop Hop Yeni Yıl'ın hazır kare ve klipleri. Çalgı girişi ölçü başından kısaltıldı (özgün 16,5 sn -> 2 ölçü); hız/perde/sıkıştırma yok."
+}

@@ -6,6 +6,9 @@ Her satır başlamadan 0,25 sn önce o satırın sahnesine geçilir; ilk satıra
   yazi: [her satır için: null | "anahtar" (satır başında 1,7 sn) | [[sıra, "anahtar"(, x, y)], ...]]
         sıra 0,1,2.. = o sözcük söylenirken belirir; -1 = satır başında; 0-1 arası kesir = satırın o oranında. x,y verilirse yazının merkezi oraya konur (1920x1080).
   efekt (isteğe bağlı): [her satır için: null | "kare" (klip yerine duran kare) | "kare+" (duran kare, yavaş yakınlaşma; klip üretmeden) | "duz" (klip yakınlaştırmasız)]  -> nesnelerin üstüne etiket koymak için
+  klip_bas (isteğe bağlı): [her satır için: null | sn] klibin kaçıncı saniyesinden başlanacağı;  kesim (isteğe bağlı): [her satır için: null | sn] sahne geçişinin anı (elle).
+  "aralar" satırlarında da "klip_bas" verilebilir (tek sayı; o aranın sahnelerine uygulanır).
+sozler.json içinde "en_az_hiz": klibin en çok ne kadar yavaşlatılabileceği (varsayılan 0.85; uzun sahnede sonda donma olmasın diye düşürülebilir).
 sozler.json içinde "baslik_y": başlık yazısının düşey yeri (varsayılan -40 = üstte; 660 = altta, Pıtır'ın yüzü üstteyse).
 Gerekenler: <klasör>/<şarkı>.mp3 ve .json (sözcük zamanları), kare/<ad>.png, klip/<ad>.mp4, yazi/<anahtar>.png, yazi/baslik.png
 Kullanım: python3 kurgu.py <şarkı klasörü> <şarkı adı (örn. deneme_2)> <çıktı adı (örn. banyo-sarkisi)>"""
@@ -20,7 +23,7 @@ satirlar, i = [], 0
 for b in S["bolumler"]:
     for j, satir in enumerate(b["satirlar"]):
         n = len(satir.split()); bas, bit = W[i]["start_ms"] / 1000, W[i + n - 1]["end_ms"] / 1000; i += n
-        satirlar.append({"metin": satir, "bas": bas, "bit": bit, "sahne": b["sahneler"][j], "yazi": (b.get("yazi") or [None] * 99)[j], "efekt": (b.get("efekt") or [None] * 99)[j], "klip_bas": (b.get("klip_bas") or [None] * 99)[j],
+        satirlar.append({"metin": satir, "bas": bas, "bit": bit, "sahne": b["sahneler"][j], "yazi": (b.get("yazi") or [None] * 99)[j], "efekt": (b.get("efekt") or [None] * 99)[j], "klip_bas": (b.get("klip_bas") or [None] * 99)[j], "kesim": (b.get("kesim") or [None] * 99)[j],
                          "soz": [w["start_ms"] / 1000 for w in W[i - n:i]]})
 assert i == len(W), (i, len(W))
 for k, s_ in enumerate(satirlar): s_["sira"] = k
@@ -29,7 +32,7 @@ for a in sorted(S.get("aralar", []), key=lambda a: -a["satir"]):
     i0 = a["satir"]; t0 = satirlar[i0]["bit"] + a.get("sonra_sn", 0.4); t1 = satirlar[i0 + 1]["bas"] - 0.25 if i0 + 1 < len(satirlar) else SON
     adim = (t1 - t0) / len(a["sahneler"])
     for n, ad in reversed(list(enumerate(a["sahneler"]))):
-        satirlar.insert(i0 + 1, {"metin": "", "bas": t0 + n * adim, "bit": t0 + n * adim, "sahne": ad, "yazi": None, "efekt": None, "soz": [], "ara": True})
+        satirlar.insert(i0 + 1, {"metin": "", "bas": t0 + n * adim, "bit": t0 + n * adim, "sahne": ad, "yazi": None, "efekt": None, "klip_bas": a.get("klip_bas"), "soz": [], "ara": True})
 kes = [max(0.0, s["bas"] - (0 if s.get("ara") else 0.25)) for s in satirlar] + [SON]
 if S.get("vurus_hizala"):                                  # sahne geçişleri şarkının vuruşuna: satır başından önceki en yakın vuruş (en çok 0,6 sn önce)
     import librosa, numpy as np
@@ -38,6 +41,9 @@ if S.get("vurus_hizala"):                                  # sahne geçişleri �
         aday = [b for b in _v if s_["bas"] - 0.6 <= b <= s_["bas"] - 0.02]
         if aday and k > 0: kes[k] = float(aday[-1])
     for k in range(1, len(kes) - 1): kes[k] = max(kes[k], kes[k - 1] + 0.5)
+for k, s_ in enumerate(satirlar):                          # "kesim": [sn | null, ...] = o satırın sahne geçişi elle (ör. geri sayımdan konfetiye tam "MUTLU" anında)
+    if s_.get("kesim") is not None and k > 0: kes[k] = float(s_["kesim"])
+kes = [round(k_ * FPS) / FPS for k_ in kes[:-1]] + [SON]   # geçişler kare ızgarasına: yazılar sahneyle aynı karede değişir, yuvarlama kayması birikmez
 
 # ---- sahne ve yazı listesi -------------------------------------------------------------------------------------------
 BAS = [0, 1.5, 0.6, 1.0]; EFEKT = ["duz", "yaklas", "uzaklas", "yaklas"]; kullanim = {}
@@ -81,7 +87,7 @@ for k, (ad, t0, t1, bas, efekt) in enumerate(sahne):
         girdi += ["-loop", "1", "-framerate", str(FPS), "-t", f"{hedef:.3f}", "-i", os.path.join(D, "kare", ad[5:] + ".png")]
         filtre.append(f"[{k}:v]scale=1920:1080:flags=lanczos,fps={FPS},setpts=PTS-STARTPTS,{zoom},setsar=1,trim=0:{hedef:.3f},setpts=PTS-STARTPTS[v{k}]"); continue
     ham = (min(KLIP_SN, S.get("son_klip_sn", 4.4)) if k == n - 1 else KLIP_SN) - bas     # son sahne: klibin sonu (el sallama bittikten sonrası) kullanılmaz, son iyi karede durur
-    hiz = min(1.15, max(0.85, ham / hedef)); eksik = max(0.0, hedef - ham / hiz)
+    hiz = min(1.15, max(S.get("en_az_hiz", 0.85), ham / hedef)); eksik = max(0.0, hedef - ham / hiz)
     girdi += ["-i", os.path.join(D, "klip", ad + ".mp4")]
     filtre.append(f"[{k}:v]trim={bas}:{bas + min(ham, hedef * hiz):.3f},setpts=(PTS-STARTPTS)/{hiz:.4f},fps={FPS},scale=1920:1080:flags=lanczos,"
                   f"tpad=stop_mode=clone:stop_duration={eksik + 0.1:.2f},trim=0:{hedef:.3f},setpts=PTS-STARTPTS,{zoom},setsar=1[v{k}]")

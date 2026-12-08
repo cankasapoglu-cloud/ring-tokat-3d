@@ -25,8 +25,11 @@ Yayındaki şarkılar 29.11.2026'da geriye dönük dolduruldu. Tempo ve ton öl�
 | 18 | Oyuncakları Toplama Şarkısı | coşkulu pop (sabit stil) | 129 | Re majör | kadın | bouncy ukulele and claps, playful toy piano |
 | 19 | Jingle Bells (New Tune) [İngilizce] | coşkulu pop (d1 ElevenLabs denemesi) | 141 | Re majör civarı | kadın | ukulele, alkış, kızak çanı |
 | 20 | Yeni Yıl Dileği | kalipso | 108 | Do majör | çocuk (+ koro) | steel drum, ukulele |
+| 22 | Mutlu Yıllar! (Hop Hop Yeni Yıl, bando sürümü) [Suno] | bando | 132 (ölçülen 136) | Si♭ majör | erkek + çocuk korosu | trompet, trombon, tuba |
 
 Gözlem: 17 şarkının 11'i ölçümde aynı tempoda (129 BPM), hepsi kadın solistli ve aynı "coşkulu pop" stilinde. Son 5 şarkı 129 BPM olduğu için
 bir sonraki şarkı 114-144 BPM aralığının dışında olmalı ve sabit stili kullanmamalı.
 
 Jingle Bells ve We Wish You a Merry Christmas bilinen ezgiyle üretilemedi (bkz. jingle-bells/DURUM.md); yerine 19 (yeni ezgili İngilizce Jingle Bells) ve 20 (özgün Hop Hop Yeni Yıl!) geldi.
+
+22 (8 Aralık 2026): Suno Pro hesabıyla üretilen, kanal sahibinin seçtiği bando kaydı (ticari kullanım hakkı var); sözler Hop Hop Yeni Yıl ile aynı. Tür + solist birleşimi son 5 şarkıda yok. Tempo ise 16-19 numaralı şarkılara (129 ve 141 BPM) 15 BPM'den yakın; tempo kuralı bu şarkıda sağlanmıyor, sıradaki şarkı 117-147 BPM aralığının dışında seçilmeli. 21 numara şarkı değil (öğretici çizgi film), bu yüzden tabloda yok.

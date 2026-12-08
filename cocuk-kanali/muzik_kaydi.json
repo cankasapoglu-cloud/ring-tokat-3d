@@ -266,6 +266,22 @@
    "imza_calgi": "steel drums and ukulele",
    "kanca": "anlatı + dilek nakaratı + 10'dan geri sayım",
    "motor": "ElevenLabs Music"
+  },
+  {
+   "sira": 22,
+   "ad": "Mutlu Yıllar! (Hop Hop Yeni Yıl, bando sürümü)",
+   "klasor": "hop-hop-yeni-yil/video_bando",
+   "tur": "bando",
+   "tempo": 132,
+   "tempo_kaynak": "Suno'ya verilen tempo 132; karışımda ölçülen 136 (librosa)",
+   "ton": "Si♭ majör",
+   "ton_kaynak": "ölçüm (kroma + Krumhansl)",
+   "solist": "erkek+çocuk korosu",
+   "solist_kaynak": "iş metni (8 Aralık 2026)",
+   "imza_calgi": "trompet, trombon, tuba",
+   "kanca": "hareket nakaratı (zıpla, çırp, dön) + 10'dan geri sayım",
+   "motor": "Suno (Pro hesap, ticari kullanım hakkı)",
+   "not": "Kanal sahibinin seçtiği kayıt. Tür+solist son 5 şarkıda yok. Tempo 16-19 numaralı şarkılara (129 ve 141 BPM) 15 BPM'den yakın: tempo kuralı bu şarkıda sağlanmıyor; sıradaki şarkı 117-147 BPM aralığının dışında seçilmeli."
   }
  ]
 }

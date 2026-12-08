@@ -18,6 +18,11 @@ python3 uretim/kurgu.py <klasör> deneme_1 <çıktı adı>  # video (1080p); kes
 python3 uretim/kontrol.py <video> <çıktı.jpg> [saniyeler]   # kontrol sayfası
 ```
 
+Kurgu için isteğe bağlı alanlar (8 Aralık 2026, `hop-hop-yeni-yil/video_bando/hazirla.py` örnek): bölümde `kesim: [sn | null, ...]` satırın sahne geçişini elle verir
+(ör. geri sayımdan konfetiye tam "MUTLU" anında); `aralar` satırında `klip_bas`; `en_az_hiz` (varsayılan 0,85) uzun sahnede sonda donma olmasın diye düşürülebilir;
+`baslik_boy` başlık puntosu (yazi.mjs, varsayılan 170). Sahne geçişleri kare ızgarasına yuvarlanır; `zamanli` yazılar aynı kareye verilirse sahneyle birlikte değişir.
+Hazır görüntüyle başka bir kayda klip kurmak için: Scribe dökümü → `hazirla.py` benzeri bir betik (`sarki.mp3`, `sarki.json`, `sozler.json` üretir) → yazi.mjs → yazi_temizle.py → kurgu.py.
+
 Bilinen sınırlar:
 
 - ElevenLabs hesabı aynı anda en çok 2 şarkı isteğine izin veriyor.
