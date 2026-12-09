@@ -1,0 +1,1 @@
+{ "name": "panelim", "version": "0.1.0", "description": "Sohbetin yanında kendi panelin: yapılacaklar ve cevaplanacak mesajlar", "types": "./types/index.d.ts" }
