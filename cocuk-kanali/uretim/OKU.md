@@ -67,3 +67,7 @@ Klip sağlayıcısı (`klip_uret.py --saglayici=oto|minimax|eleven`):
 ## Görsel istem kuralı (8 Aralık 2026, yükleme oturumu kararı)
 Yeni bölümlerin kare istemlerine şunlar eklenir: "no wreaths, no ribbons, no bows, no string lights, no fairy lights". Pıtır'ın kıyafeti tek ana kareye sabitlenir
 (kırmızı bere + kırmızı atkı; ek giysi yalnız senaryo isterse). Gündüz sahneleri için stil satırındaki "winter evening / night-blue sky" ifadesi gündüz sürümüyle değiştirilir.
+
+## Kapanış yazısı (10 Aralık 2026)
+Yeni videolarda `hazirla.py` içinde kapanış yazısı tanımlanır: `yazilar["kapanis"] = ["<Şarkı adı> / Abone olun: DuDeK Stüdyo", "altin"]`.
+Yazı anne babaya dönüktür; Pıtır'a ya da şarkıya "abone ol" dedirtilmez. Gerekçe ve sınırlar: `buyume/BUYUME-PLANI.md` 7. bölüm. Yayınlanmış videolar bunun için yeniden kurulmaz.

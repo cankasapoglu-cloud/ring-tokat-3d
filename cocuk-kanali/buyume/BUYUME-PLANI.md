@@ -172,3 +172,32 @@ Dayanak türü: (O) sayfanın kendisi okundu; (Ö) yalnız arama özeti; (H) haf
 4. Gezegenler sınır açılınca yüklenir.
 5. YouTube Kids Türkiye'de var: Google'ın Türkiye blogu Nisan 2021'de duyurdu, Google'ın ülke listelerinde Türkiye geçiyor (arama özeti). 1. bölümdeki "doğrulanamadı" notu bu kadarıyla kapandı; videolarımızı gösterip göstermeyeceği hâlâ YouTube'un kararı.
 6. Yeni şarkılar: Alfabe (29 harf) sırada. Video servisi bakiyesi yaklaşık iki videoya yetiyor.
+
+## 7. Ek: 10 Aralık (abone ve beğeni, izlenen videodaki ayarlar, okul takvimi)
+
+**Durum (10 Aralık, dışarıdan okundu).** 29 abone; 21 uzun video, toplam 757 izlenme (video başına 28-54; bir gün önce çıkan Mutlu Yıllar 2); 17 Shorts. Kabaca her 26 izlenmede bir abone: abone oranı düşük değil, eksik olan izlenme. Beğeni sayıları dışarıdan görünmüyor.
+
+**Sahibinin gönderdiği video ("Bu 3 ayarı hemen kapat", Dijitalistbey; dökümü okundu).** Bizim kanal için sonuç:
+- Kartları kapat, yalnız bitiş ekranı kullan: çocuklara özel videoda ikisi de yok [kurallar-2]. Yapılacak bir şey yok.
+- "Abonelik feed'inde yayınla ve abonelere bildir"i kapat: uygulanmaz. Bildirim çocuk videosunda zaten gitmiyor [kurallar-1]; bu ayarı kapatmak videoyu abonelerin Abonelikler sayfasından da çıkarır. Videodaki gerekçenin (aboneler izlemezse video cezalanır) resmî dayanağı görülmedi.
+- Önce özel yükle, işlenmesini bekle, sonra yayınla: zaten böyle yapılıyor (özel yükleme, 18:00'e planlama).
+- "Otomatik bölümler ve önemli anlar"ı kapat: 1-2 dakikalık şarkıda etkisi beklenmez; uzun videolarda (12, 21) bölümleri açıklamaya kendimiz yazıyoruz. Kapatmanın zararı yok, faydası kanıtsız; isteğe bağlı.
+- Dosya adını başlıkla aynı yap: etkisine dayanak yok.
+
+**Arama taraması** (`buyume/arastirma-ozel-gunler/`: 26 arama, ilk sayfa, oturum açmadan, tek gün; arama hacmi ölçülemez).
+- Kendi şarkı adlarımızla yapılan 12 aramanın 11'inde ilk sayfada yokuz; ilk sayfalar milyonlarca izlenmeli eski videolarda. Tek istisna "kedi ailesi şarkısı" (1. sıradayız; arayan az).
+- Belirli gün ve hafta aramalarında ilk sayfa küçük kanallara açık: "enerji tasarrufu haftası şarkısı" ilk 8'de 28, 292, 489, 621 ve 830 aboneli kanallar var (videoları 17 ile 6.465 izlenme arası); "kütüphane haftası" ve "yaşlılar haftası" aramalarında da ilk 6-8 sonucun çoğu 5 binden az aboneli kanallarda (videoları çoğunlukla 2-19 bin izlenme). Abone sayıları: `kanal-aboneleri.txt`.
+- "Yerli malı haftası şarkısı": 8 bin aboneli bir kanalın 7 günlük videosu 2.070, 26 bin aboneli bir kanalın 9 günlük videosu 55.853 izlenmede. Yani hafta yaklaşırken yeni video izleniyor.
+- Çıkarım (kanıt değil): bu şarkıları her yıl haftasından önce öğretmenler arıyor; yeni bir video ilk sayfaya girebiliyor. İzlenme küçük, ama şimdiki 30-50'nin çok üstünde ve her yıl yinelenir.
+
+**Yapılanlar (parasız).**
+1. 22 videonun açıklamasına anne babaya dönük beğeni ve abone satırı, doğrudan abone bağlantısıyla eklendi (`yukleme-paketi/*.txt`, `paket.json`). Yayındaki videolara işlenmesi yükleme oturumunun işi.
+2. Studio rakamları (gösterim, tıklanma oranı, trafik ve abone kaynağı, beğeniler) yükleme oturumundan istendi; kapak ve başlık kararı o rakamlarla verilir (4. bölüm).
+
+**Bundan sonrası.**
+1. Sıradaki ücretli şarkılar okul takvimine göre seçilir; video, haftasından 7-10 gün önce yayında olur. Sıra (tarihler hafızadan, MEB'in belirli gün ve haftalar listesinden doğrulanacak): Yerli Malı Haftası (12-18 Aralık; yetişirse), Enerji Tasarrufu Haftası (Ocak'ın ikinci haftası), karne günü (Ocak ortası), Sivil Savunma Günü (28 Şubat), Yaşlılar Haftası (18-24 Mart), Orman Haftası (21-26 Mart), Kütüphaneler Haftası (Mart sonu), 23 Nisan, Trafik Haftası (Mayıs başı), Anneler Günü (Mayıs'ın ikinci pazarı).
+2. Paylaşım: sahibi, çocuğu olan yakınlarına ve okul öncesi öğretmenlerine oynatma listesi ve abone bağlantısını bir kez gönderir. Karşılıklı abonelik ve "tekrar tekrar izleyin" ricası yok (5. bölüm).
+3. Kanal ana sayfası: dışarıdan bakınca "Ana sayfa" sekmesi yok (yalnız Videolar, Shorts, Oynatma listeleri). Studio > Özelleştirme'den bölümler (Yılbaşı Şarkıları, Tüm Şarkılar, Shorts) ve abone olmayanlara gösterilecek video eklenebilir.
+4. Kapanış yazısı: yeni videolarda son saniyelerdeki yazının ikinci satırı "Abone olun: DuDeK Stüdyo" olur (yazıyla, anne babaya; Pıtır söylemez). 5. bölümdeki "abone ricası yalnız açıklamada" cümlesi bu kadar gevşetildi; denenecek, kanıt yok.
+5. Dikey videolar Instagram, TikTok ve Facebook'ta da paylaşılabilir (dosyalar hazır); hesap açmak sahibinin kararı.
+6. Reklam: 6. bölümdeki karar geçerli (şimdi hayır); 20 Aralık'ta rakamlarla yeniden bakılır.
