@@ -201,3 +201,16 @@ Dayanak türü: (O) sayfanın kendisi okundu; (Ö) yalnız arama özeti; (H) haf
 4. Kapanış yazısı: yeni videolarda son saniyelerdeki yazının ikinci satırı "Abone olun: DuDeK Stüdyo" olur (yazıyla, anne babaya; Pıtır söylemez). 5. bölümdeki "abone ricası yalnız açıklamada" cümlesi bu kadar gevşetildi; denenecek, kanıt yok.
 5. Dikey videolar Instagram, TikTok ve Facebook'ta da paylaşılabilir (dosyalar hazır); hesap açmak sahibinin kararı.
 6. Reklam: 6. bölümdeki karar geçerli (şimdi hayır); 20 Aralık'ta rakamlarla yeniden bakılır.
+
+## 8. Ek: 13 Aralık (kısa çizgi film araştırması ve Soru Shorts denemesi)
+
+**Durum (13 Aralık, dışarıdan görünen):** 29 abone; 22 uzun video toplam 900 izlenme; 20 Shorts'un izlenmeleri 1-15, ortancası 5.
+
+**Araştırma** (`buyume/arastirma-kisa-cizgi-film/OKU.md`: 38 arama, 671 video, 169 kanal). Öne çıkanlar: iş makineleri en çok aranan konu ve küçük kanallar da izleniyor; "X ne iş yapar" aramalarının ilk sayfası küçük kanallara açık ama izlenme düşük; küçük kanalların en çok izlenen Shorts'ları tek soruluk bilgi videoları.
+
+**Yapılan (seslendirme dışında parasız):** üç Soru Shorts'u (`buyume/yukleme-paketi/shorts/soru/`): "İtfaiye Aracında Neler Var?", "En Büyük Gezegen Hangisi?", "Makinist Ne İş Yapar?". Eldeki şarkı kliplerinden kuruldu; araç `uretim/soru_shorts.py`.
+
+**Ölçü ve sonraki adım.** Yayından 14 gün sonra bu üç videonun izlenmesi şarkı Shorts'larıyla karşılaştırılır.
+- Belirgin fark varsa (örneğin her biri 50 izlenmenin üstünde): eldeki kliplerden yeni sorular çıkarılır (parasız) ve iş makineleri konulu, üç sorudan oluşan 2 dakikalık şarkısız bölüm sahibine maliyetiyle önerilir.
+- Fark yoksa bu türe devam edilmez; okul takvimi şarkıları (7. bölüm) sırada kalır.
+Bu bir denemedir; işe yarayacağına dair kanıt yalnız başka kanalların sonuçlarıdır.

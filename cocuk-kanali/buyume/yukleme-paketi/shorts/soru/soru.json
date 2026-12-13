@@ -1,0 +1,283 @@
+{
+ "sesler_kaynak": "ogretici-01/senaryo.json",
+ "muzik": "ogretici-01/muzik/oyun.mp3",
+ "muzik_fark": 17,
+ "shorts": [
+  {
+   "ad": "s01-itfaiye-aracinda-neler-var",
+   "klasor": "itfaiye-sarkisi",
+   "soru": "İtfaiye aracında / neler var?",
+   "baslik": "İtfaiye Aracında Neler Var? 🚒 Pıtır Soruyor #Shorts",
+   "satirlar": [
+    {
+     "k": "P",
+     "metin": "İtfaiye aracında neler var?",
+     "sahne": [
+      [
+       "h1",
+       [
+        0.46,
+        0.52
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "A",
+     "metin": "Tepesinde mavi ışıklı siren var! Ni no, ni no! Siren çalınca herkes yol verir.",
+     "sahne": [
+      [
+       "k2b",
+       0.52,
+       null,
+       1.0,
+       905
+      ],
+      [
+       "k2d",
+       [
+        0.36,
+        0.68
+       ]
+      ]
+     ],
+     "etiket": "Siren"
+    },
+    {
+     "k": "A",
+     "metin": "Uzun bir hortumu var. Suyu fışkırtır, ateşi söndürür!",
+     "sahne": [
+      [
+       "k3a",
+       0.62
+      ],
+      [
+       "k3b",
+       [
+        0.46,
+        0.66
+       ]
+      ]
+     ],
+     "etiket": "Hortum"
+    },
+    {
+     "k": "A",
+     "metin": "Bir de upuzun merdiveni var. Yükseklere kadar uzanır!",
+     "sahne": [
+      [
+       "k4a",
+       [
+        0.42,
+        0.68
+       ]
+      ],
+      [
+       "k4b",
+       0.47
+      ]
+     ],
+     "etiket": "Merdiven"
+    },
+    {
+     "k": "P",
+     "metin": "Yavru kuşlara bile yetişir!",
+     "sahne": [
+      [
+       "k4d",
+       0.52
+      ]
+     ]
+    },
+    {
+     "k": "A",
+     "metin": "Peki sen hangisini seçerdin? Siren mi, hortum mu, merdiven mi?",
+     "sahne": [
+      [
+       "k2c",
+       0.5
+      ],
+      [
+       "veda",
+       0.42
+      ]
+     ],
+     "etiket": "Sen seç!"
+    }
+   ]
+  },
+  {
+   "ad": "s02-en-buyuk-gezegen-hangisi",
+   "klasor": "gezegenler-sarkisi",
+   "soru": "En büyük gezegen / hangisi?",
+   "baslik": "En Büyük Gezegen Hangisi? 🪐 Pıtır Soruyor #Shorts",
+   "satirlar": [
+    {
+     "k": "P",
+     "metin": "En büyük gezegen hangisi?",
+     "sahne": [
+      [
+       "h1",
+       0.46
+      ]
+     ]
+    },
+    {
+     "k": "A",
+     "metin": "Jüpiter! Güneş sisteminin en büyük gezegeni.",
+     "sahne": [
+      [
+       "k3a",
+       [
+        0.46,
+        0.68
+       ]
+      ]
+     ],
+     "etiket": "Jüpiter"
+    },
+    {
+     "k": "A",
+     "metin": "O kadar büyük ki, içine binden fazla Dünya sığar!",
+     "sahne": [
+      [
+       "k2a",
+       0.6
+      ],
+      [
+       "son",
+       [
+        0.36,
+        0.58
+       ]
+      ]
+     ],
+     "etiket": "1000+ Dünya"
+    },
+    {
+     "k": "A",
+     "metin": "Üstündeki kırmızı leke, dev bir fırtına. Dünya'dan bile büyük!",
+     "sahne": [
+      [
+       "k3b",
+       [
+        0.4,
+        0.66
+       ]
+      ]
+     ],
+     "etiket": "Dev fırtına"
+    },
+    {
+     "k": "P",
+     "metin": "Vaay! Peki halkalı gezegen hangisi?",
+     "sahne": [
+      [
+       "k3c",
+       0.58
+      ]
+     ],
+     "etiket": "Halkalı gezegen?"
+    },
+    {
+     "k": "A",
+     "metin": "Bil bakalım! Evet, Satürn!",
+     "sahne": [
+      [
+       "k3d",
+       0.52
+      ]
+     ],
+     "etiket": "Satürn",
+     "etiket_gecikme": 1.2
+    }
+   ]
+  },
+  {
+   "ad": "s03-makinist-ne-is-yapar",
+   "klasor": "tren-sarkisi",
+   "soru": "Makinist / ne iş yapar?",
+   "baslik": "Makinist Ne İş Yapar? 🚂 Pıtır Soruyor #Shorts",
+   "satirlar": [
+    {
+     "k": "P",
+     "metin": "Makinist ne iş yapar?",
+     "sahne": [
+      [
+       "k1c",
+       0.34
+      ]
+     ]
+    },
+    {
+     "k": "A",
+     "metin": "Makinist, treni süren kişidir.",
+     "sahne": [
+      [
+       "k2c",
+       [
+        0.46,
+        0.68
+       ]
+      ]
+     ],
+     "etiket": "Makinist"
+    },
+    {
+     "k": "A",
+     "metin": "Yolcular binince düdüğü çalar. Düt, düüt!",
+     "sahne": [
+      [
+       "k1b",
+       0.47
+      ],
+      [
+       "h2",
+       0.36
+      ]
+     ],
+     "etiket": "Düdük"
+    },
+    {
+     "k": "A",
+     "metin": "Karanlık tünelde ışığını yakar, dikkatle ilerler.",
+     "sahne": [
+      [
+       "k3a",
+       0.62
+      ],
+      [
+       "k3b",
+       0.6
+      ]
+     ],
+     "etiket": "Tünel"
+    },
+    {
+     "k": "A",
+     "metin": "Ve yolcularını güvenle istasyona ulaştırır.",
+     "sahne": [
+      [
+       "son",
+       [
+        0.32,
+        0.62
+       ]
+      ]
+     ],
+     "etiket": "İstasyon"
+    },
+    {
+     "k": "P",
+     "metin": "Sen de makinist olmak ister misin?",
+     "sahne": [
+      [
+       "veda",
+       0.62
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
