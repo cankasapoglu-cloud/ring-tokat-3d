@@ -214,3 +214,7 @@ Dayanak türü: (O) sayfanın kendisi okundu; (Ö) yalnız arama özeti; (H) haf
 - Belirgin fark varsa (örneğin her biri 50 izlenmenin üstünde): eldeki kliplerden yeni sorular çıkarılır (parasız) ve iş makineleri konulu, üç sorudan oluşan 2 dakikalık şarkısız bölüm sahibine maliyetiyle önerilir.
 - Fark yoksa bu türe devam edilmez; okul takvimi şarkıları (7. bölüm) sırada kalır.
 Bu bir denemedir; işe yarayacağına dair kanıt yalnız başka kanalların sonuçlarıdır.
+
+**Studio rakamları geldi (11 Kasım – 8 Aralık; `buyume/studio-28gun-10-aralik.md`).** 866 izlenme, 98 tekil izleyici; izlenmenin %80'i abonelerden, %50'si oynatma listelerinden. Göz atma 43, Önerilen 3 gösterim; Shorts akışından 28 günde 31 izlenme. Yani izleyen izliyor (ortalama %59) ama YouTube göstermiyor; yeni izleyicinin tek kapısı arama (1.898 gösterim, %3,4 tıklanma).
+Buna göre parasız adımlar: (1) Soru Shorts denemesi (Shorts akışında gösterilip gösterilmeyeceğini ölçer); (2) tıklanması en düşük dört videonun (Diş Fırçalama %2,5, Banyo %2,9, Gezegenler %3,1, Ali Baba %3,6) kapak ve başlığını yenilemek; (3) kanalın Ana Sayfa sekmesini açıp bölüm eklemek. (2) ve (3) yayındaki kanalı değiştirir; sahibinin yükleme oturumuna doğrudan söylemesi gerekir.
+
