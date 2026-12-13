@@ -73,9 +73,10 @@ Yeni videolarda `hazirla.py` içinde kapanış yazısı tanımlanır: `yazilar["
 Yazı anne babaya dönüktür; Pıtır'a ya da şarkıya "abone ol" dedirtilmez. Gerekçe ve sınırlar: `buyume/BUYUME-PLANI.md` 7. bölüm. Yayınlanmış videolar bunun için yeniden kurulmaz.
 
 ## Soru Shorts'u (13 Aralık 2026, deneme)
-`soru_shorts.py`: eldeki şarkı kliplerinden tek soruluk dikey Shorts kurar (Pıtır sorar, anlatıcı yanıtlar; üstte soru yazısı, altta etiket).
+`soru_shorts.py`: eldeki şarkı kliplerinden tek soruluk dikey Shorts kurar (Pıtır sorar, anlatıcı yanıtlar; üstte soru kartı, altta etiket).
 Yeni görüntü üretmez; yalnız seslendirme kredi harcar (harf başına yaklaşık 1). Tarif ve çıktılar: `buyume/yukleme-paketi/shorts/soru/` (`soru.json`, `SORU-SHORTS.txt`).
 - `python3 uretim/soru_shorts.py ses <tarif.json> [ad]`: seslendirir ve her satırı yazıya döküp metinle karşılaştırır. "SORUN" çıkan satırda farkın yalnız yazım mı (sayı, kesme işareti) yoksa yanlış okuma mı olduğuna bakılır.
 - `python3 uretim/soru_shorts.py kur <tarif.json> [ad]`: videoyu kurar (ses -14 LUFS, müzik konuşmanın 17 LU altında).
 - Pıtır sesi "c" harfini bir kez "k" okudu ("canına" -> "kanına"); Pıtır'ın satırları kısa tutulur ve denetimde bu tür sözcüklere bakılır.
 - Etiket bir sahnede yüzü örtüyorsa o sahneye beşinci öğe olarak etiket y'si verilir (örnek: `["k2b", 0.52, null, 1.0, 905]`).
+- Soru kartını `soru_kart.mjs` çizer (sarı zemin, lacivert, çerçevesiz yazı). `yazi.mjs`'nin "beyaz" rengi kullanılmaz: beyaz dolgu ile beyaz iç çerçeve birleşip harflerin içini dolduruyor, telefonda bulanık görünüyor (sahibinin 13 Aralık uyarısı).

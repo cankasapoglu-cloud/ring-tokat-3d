@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
 """Soru Shorts'u (1080x1920): tek soruluk, kendi başına anlaşılır kısa video. Eldeki şarkı kliplerinden kurulur; yeni görüntü üretilmez.
-Pıtır soruyu sorar, anlatıcı kısa cümlelerle yanıtlar. Üstte soru yazısı, altta her adımın tek sözcüklük etiketi durur.
+Pıtır soruyu sorar, anlatıcı kısa cümlelerle yanıtlar. Üstte soru kartı (sarı zemin, lacivert yazı), altta her adımın tek sözcüklük etiketi durur.
 
 Tarif dosyası (json):
   {"sesler_kaynak": "ogretici-01/senaryo.json",          # ses kimlikleri ve ses modeli buradan okunur (P = Pıtır, A = anlatıcı)
    "muzik": "ogretici-01/muzik/oyun.mp3",                # alttaki çalgı müziği (kanalın kendi kaydı)
    "shorts": [{"ad": "s01-...", "klasor": "itfaiye-sarkisi", "soru": "İtfaiye aracında / neler var?",
                "satirlar": [{"k": "P", "metin": "...", "sahne": [["h1", 0.49]], "etiket": "Siren", "sonra": 0.3}]}]}
-  sahne: [klip adı, çerçeve, klipte başlangıç sn, pay, etiket y] (son üçü isteğe bağlı; boş geçmek için null). Çerçeve: sayı = kırpma merkezi (0-1, yatay),
+  sahne: [klip adı, çerçeve, klipte başlangıç sn, pay, etiket y, etiket] (son dördü isteğe bağlı; boş geçmek için null) ya da
+         {"klip", "cerceve", "bas", "pay", "etiket_y", "etiket"}. Sahnenin kendi etiketi varsa o sahnede satırın etiketi yerine o görünür. Çerçeve: sayı = kırpma merkezi (0-1, yatay),
          [c0, c1] = kaydırma, {"genis": 0.9, "merkez": 0.5} = karenin o kadarı tam genişlikte gösterilir.
-  Bir satırda birden çok klip varsa satırın süresi paylara göre bölünür. "sonra": satırdan sonraki sessizlik (sn).
+  Bir satırda birden çok klip varsa satırın süresi paylara göre bölünür; "kes": [2, 4] verilirse sahneler o sıradaki sözcüklerin başında değişir
+  (sözcükler 0'dan sayılır). "sonra": satırdan sonraki sessizlik (sn). "kart": soru kartının stili (sari, beyaz, lacivert).
   Etiket bir sahnede yüzün üstüne geliyorsa o sahneye "etiket y" verilir (yazının orta noktası, 1920'lik karede).
 Kullanım:
   python3 uretim/soru_shorts.py ses <tarif.json> [ad ...]     # seslendirir (var olan ve metni değişmemiş satır yeniden üretilmez) ve yazıya dökerek denetler
@@ -22,7 +24,7 @@ KOMUT, TARIF = sys.argv[1], os.path.abspath(sys.argv[2]); KL = os.path.dirname(T
 R = json.load(open(TARIF, encoding="utf8")); SK = json.load(open(os.path.join(KOK, R["sesler_kaynak"]), encoding="utf8"))
 SESLER, MODEL = SK["sesler"], SK.get("ses_modeli", "eleven_v3"); SES_KL = os.path.join(KL, "ses"); os.makedirs(SES_KL, exist_ok=True)
 FPS = 24; G, Y = 1080, 1920; NET_Y, NET_H = 330, 1300; NET_G = 2 * round(NET_H * 16 / 9 / 2)   # net alan: klibin %47'si, y 330-1630
-UST_X, UST_Y, UST_EN, UST_BOY = 540, 205, 900, 215          # soru yazısı (üst bant)
+UST_X, UST_Y, UST_EN, UST_BOY = 540, 196, 1040, 292         # soru kartı (üst bant)
 ET_X, ET_Y, ET_EN, ET_BOY = 510, 1490, 800, 150             # etiket (resmin alt kısmı; sağdaki düğmelere ve alttaki başlık alanına girmez)
 BOSLUK, KUYRUK, ONCE = 0.28, 0.9, 0.12                      # satır arası sessizlik, son satırdan sonra, sahne geçişinin sözden önceliği
 norm = lambda s: re.findall(r"\w+", s.lower().replace("â", "a"))
@@ -75,25 +77,34 @@ def lufs(yol):
     r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", yol, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
     return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1]), float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r)[-1])
 
+def sah(x):                                                 # sahne tarifi: liste ya da sözlük
+    if isinstance(x, dict): return {"klip": x["klip"], "c": x.get("cerceve", 0.5), "bas": x.get("bas"), "pay": x.get("pay") or 1.0, "ey": x.get("etiket_y"), "et": x.get("etiket")}
+    x = list(x) + [None] * (6 - len(x)); return {"klip": x[0], "c": x[1], "bas": x[2], "pay": x[3] or 1.0, "ey": x[4], "et": x[5]}
+
 def kur(T):
     ad = T["ad"]; D = os.path.join(KOK, T["klasor"]); L = T["satirlar"]; GEC = tempfile.mkdtemp(); cikti = os.path.join(KL, ad + ".mp4")
     # ---- zaman çizgisi: her satırın sözü t[i]'de başlar; sesin başındaki sessizlik atlanır ---------------------------------
-    t, bas_k, zaman = 0.10, [], []
+    t, zaman, kelimeler = 0.10, [], []
     for i, s in enumerate(L):
         kel = json.load(open(os.path.join(SES_KL, f"{ad}_{i}.json"), encoding="utf8"))["kelimeler"]; s0, e1 = kel[0]["s"], kel[-1]["e"]
-        zaman.append((t, t + e1 - s0, s0)); bas_k.append(t); t += e1 - s0 + s.get("sonra", BOSLUK)
+        zaman.append((t, t + e1 - s0, s0)); kelimeler.append(kel); t += e1 - s0 + s.get("sonra", BOSLUK)
     kare = lambda x: round(x * FPS) / FPS
-    SURE = kare(zaman[-1][1] + T.get("kuyruk", KUYRUK)); sinir = [0.0] + [kare(b - ONCE) for b in bas_k[1:]] + [SURE]
-    # ---- sahneler: (klip, çerçeve, klipte başlangıç, ta, tb, satır) ----------------------------------------------------------
+    SURE = kare(zaman[-1][1] + T.get("kuyruk", KUYRUK)); sinir = [0.0] + [kare(z[0] - ONCE) for z in zaman[1:]] + [SURE]
+    # ---- sahneler: satırın süresi paylara göre, ya da "kes" verilmişse sözcük başlarına göre bölünür -------------------------
     sahne = []
     for i, s in enumerate(L):
-        a, b = sinir[i], sinir[i + 1]; pay = [(x[3] if len(x) > 3 else 1.0) for x in s["sahne"]]; top = sum(pay); x0 = a
-        for j, x in enumerate(s["sahne"]):
-            x1 = b if j == len(pay) - 1 else kare(x0 + (b - a) * pay[j] / top)
-            sahne.append((x[0], x[1], x[2] if len(x) > 2 and x[2] is not None else 0.25, x0, x1, i, x[4] if len(x) > 4 and x[4] else ET_Y)); x0 = x1
+        a, b = sinir[i], sinir[i + 1]; ss = [sah(x) for x in s["sahne"]]
+        if s.get("kes"):
+            kel = kelimeler[i]; ic = [kare(zaman[i][0] + kel[k]["s"] - kel[0]["s"] - ONCE) for k in s["kes"]]
+            if len(ic) != len(ss) - 1: raise SystemExit(f"{ad} satır {i}: 'kes' sayısı sahne sayısından bir eksik olmalı")
+        else:
+            top = sum(x["pay"] for x in ss); ic, x0 = [], a
+            for x in ss[:-1]: x0 = kare(x0 + (b - a) * x["pay"] / top); ic.append(x0)
+        kenar = [a] + ic + [b]
+        for j, x in enumerate(ss): sahne.append({**x, "bas": 0.25 if x["bas"] is None else x["bas"], "ta": kenar[j], "tb": kenar[j + 1], "i": i})
     parcalar = []
-    for n, (klip, c, kb, ta, tb, _, _) in enumerate(sahne):
-        d = tb - ta; yol = os.path.join(D, "klip", klip + ".mp4"); var = sure(yol) - kb - 0.08; hiz = min(1.0, var / d)
+    for n, q in enumerate(sahne):
+        klip, c, kb, d = q["klip"], q["c"], q["bas"], q["tb"] - q["ta"]; yol = os.path.join(D, "klip", klip + ".mp4"); var = sure(yol) - kb - 0.08; hiz = min(1.0, var / d)
         if hiz < 0.8: raise SystemExit(f"{ad}: {klip} sahnesi {d:.2f} sn istiyor, klipte {var:.2f} sn var; satıra bir klip daha ekleyin")
         if hiz < 1.0: print(f"   uyarı: {klip} {d:.2f} sn için %{round(hiz * 100)} hıza yavaşlatıldı")
         on = f"[0:v]fps={FPS},setpts=(PTS-STARTPTS)/{hiz:.5f},split[a][b];[a]crop=ih*9/16:ih,scale=270:480,gblur=sigma=7,scale={G}:{Y}:flags=bicubic,eq=brightness=-0.06:saturation=1.05,setsar=1[zemin];"
@@ -108,24 +119,31 @@ def kur(T):
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "12", "-pix_fmt", "yuv420p", "-r", str(FPS), p], check=True)
     open(os.path.join(GEC, "liste.txt"), "w").write("".join(f"file '{p}'\n" for p in parcalar))
     govde = os.path.join(GEC, "govde.mp4"); subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(GEC, "liste.txt"), "-c", "copy", govde], check=True)
-    # ---- yazılar ------------------------------------------------------------------------------------------------------------
-    yazilar = {"satir_soru": [T["soru"], "beyaz", 0, 128]}
-    for i, s in enumerate(L):
-        if s.get("etiket"): yazilar[f"et_{i}"] = [s["etiket"], "renkli", 0, 150]
-    json.dump({"yazilar": yazilar, "baslik_yazi": "-"}, open(os.path.join(GEC, "sozler.json"), "w", encoding="utf8"), ensure_ascii=False)
-    subprocess.run(["node", os.path.join(BETIK, "yazi.mjs"), GEC], check=True, stdout=subprocess.DEVNULL)
+    # ---- yazılar: üstte soru kartı (soru_kart.mjs), resmin altında renkli etiketler (yazi.mjs) ---------------------------------
     kap = []                                                    # (resim, x, y, başla, bitir, açılma, kapanma)
-    yol, w, h = kirp(os.path.join(GEC, "yazi", "satir_soru.png"), os.path.join(GEC, "soru.png"), UST_EN, UST_BOY); kap.append((yol, UST_X - w // 2, UST_Y - h // 2, 0.0, SURE, 0.0, 0.0))
+    kart = os.path.join(GEC, "kart_ham.png")
+    subprocess.run(["node", os.path.join(BETIK, "soru_kart.mjs"), kart, json.dumps({"satirlar": T["soru"].split(" / "), "stil": T.get("kart", R.get("kart", "sari")), "boy": 100, "en": 1000}, ensure_ascii=False)], check=True)
+    yol, w, h = kirp(kart, os.path.join(GEC, "kart.png"), UST_EN, UST_BOY); kap.append((yol, UST_X - w // 2, UST_Y - h // 2, 0.0, SURE, 0.0, 0.0))
+    metinler = {}                                               # etiket metni -> yazı anahtarı
     for i, s in enumerate(L):
-        if not s.get("etiket"): continue
-        yol, w, h = kirp(os.path.join(GEC, "yazi", f"et_{i}.png"), os.path.join(GEC, f"et_{i}.png"), ET_EN, ET_BOY)
-        e0, e1 = zaman[i][0] + s.get("etiket_gecikme", 0.15), sinir[i + 1] - 0.06; dilim = []      # etiket y'si aynı olan ardışık sahneler tek dilim
-        for _, _, _, ta, tb, si, ey in sahne:
-            if si != i or min(tb, e1) - max(ta, e0) < 0.2: continue
-            if dilim and dilim[-1][2] == ey: dilim[-1][1] = min(tb, e1)
-            else: dilim.append([max(ta, e0), min(tb, e1), ey])
-        for n, (a, b, ey) in enumerate(dilim): kap.append((yol, ET_X - w // 2, ey - h // 2, a, b, 0.1 if n == 0 else 0.0, 0.1 if n == len(dilim) - 1 else 0.0))
-    girdi, filtre, son = ["-i", govde], [f"[0:v]drawbox=x=0:y={UST_Y - 135}:w={G}:h=270:color=black@0.30:t=fill[v0]"], "v0"
+        for m in [s.get("etiket")] + [q["et"] for q in sahne if q["i"] == i]:
+            if m and m not in metinler: metinler[m] = f"et_{len(metinler)}"
+    if metinler:
+        json.dump({"yazilar": {k: [m, "renkli", 0, 150] for m, k in metinler.items()}, "baslik_yazi": "-"}, open(os.path.join(GEC, "sozler.json"), "w", encoding="utf8"), ensure_ascii=False)
+        subprocess.run(["node", os.path.join(BETIK, "yazi.mjs"), GEC], check=True, stdout=subprocess.DEVNULL)
+        resim = {m: kirp(os.path.join(GEC, "yazi", k + ".png"), os.path.join(GEC, k + ".png"), ET_EN, ET_BOY) for m, k in metinler.items()}
+    for i, s in enumerate(L):                                   # sahnenin kendi etiketi varsa o, yoksa satırın etiketi; aynı yazı ve y'li ardışık sahneler tek dilim
+        e0, e1 = zaman[i][0] + s.get("etiket_gecikme", 0.15), sinir[i + 1] - 0.06; dilim = []
+        for q in sahne:
+            m = q["et"] or s.get("etiket")
+            if q["i"] != i or not m: continue
+            a, b, ey = (q["ta"] if q["et"] else max(q["ta"], e0)), min(q["tb"], e1), q["ey"] or s.get("etiket_y") or ET_Y
+            if b - a < 0.2: continue
+            if dilim and dilim[-1][2:] == [ey, m]: dilim[-1][1] = b
+            else: dilim.append([a, b, ey, m])
+        for n, (a, b, ey, m) in enumerate(dilim):
+            yol, w, h = resim[m]; kap.append((yol, ET_X - w // 2, ey - h // 2, a, b, 0.1 if n == 0 else 0.0, 0.1 if n == len(dilim) - 1 else 0.0))
+    girdi, filtre, son = ["-i", govde], ["[0:v]null[v0]"], "v0"
     for k, (yol, x, y, t0, t1, ac, kapa) in enumerate(kap):
         d = max(0.1, t1 - t0); girdi += ["-loop", "1", "-framerate", str(FPS), "-t", f"{d + 0.2:.3f}", "-i", yol]
         sol = (f",fade=in:st=0:d={ac}:alpha=1" if ac else "") + (f",fade=out:st={max(0, d - kapa):.3f}:d={kapa}:alpha=1" if kapa else "")
@@ -153,8 +171,8 @@ def kur(T):
                     "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", cikti], check=True)
     shutil.rmtree(GEC, ignore_errors=True); sI, sT = lufs(cikti)
     print(f"{ad}.mp4  {SURE:.1f} sn  {os.path.getsize(cikti) / 1e6:.1f} MB  {sI:.1f} LUFS (tepe {sT:.1f} dB)  müzik {mg:+.1f} dB")
-    print("   satırlar:", " | ".join(f"{a:.2f}-{b:.2f}" for a, b, _ in zaman)); print("   sahneler:", " ".join(f"{k}@{ta:.2f}-{tb:.2f}" for k, _, _, ta, tb, _, _ in sahne))
-    return {"ad": ad, "sure_sn": SURE, "satirlar": [(round(a, 2), round(b, 2)) for a, b, _ in zaman], "sahneler": [(k, round(ta, 2), round(tb, 2)) for k, _, _, ta, tb, _, _ in sahne]}
+    print("   satırlar:", " | ".join(f"{a:.2f}-{b:.2f}" for a, b, _ in zaman)); print("   sahneler:", " ".join(f"{q['klip']}@{q['ta']:.2f}-{q['tb']:.2f}" for q in sahne))
+    return {"ad": ad, "sure_sn": SURE, "satirlar": [(round(a, 2), round(b, 2)) for a, b, _ in zaman], "sahneler": [(q["klip"], round(q["ta"], 2), round(q["tb"], 2)) for q in sahne]}
 
 if __name__ == "__main__":
     ozet = []

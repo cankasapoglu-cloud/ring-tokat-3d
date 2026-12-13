@@ -3,7 +3,7 @@ DuDeK Stüdyo – Soru Shorts'ları (13 Aralık 2026) – DENEME
 Üç tek soruluk dikey Shorts. Şarkı değil: Pıtır soruyu sorar, anlatıcı üç kısa bilgiyle yanıtlar, sonunda çocuğa bir soru kalır.
 Görüntüler İtfaiye, Gezegenler ve Tren şarkılarının kliplerinden kesildi; yeni görüntü ya da müzik üretilmedi. Yalnız seslendirme yapıldı
 (ElevenLabs, yaklaşık 1.000 harf). Alttaki çalgı müziği kanalın kendi kaydı (ogretici-01/muzik/oyun.mp3).
-Düzen: 1080x1920, 24 kare/sn, ses -14 LUFS. Üstte soru yazısı, resmin altında her bilginin tek sözcüklük etiketi. İlk karede Pıtır var, soru ilk saniyede sorulur.
+Düzen: 1080x1920, 24 kare/sn, ses -14 LUFS. Üstte sarı soru kartı (lacivert yazı), resmin altında her bilginin tek sözcüklük renkli etiketi. İlk karede Pıtır var, soru ilk saniyede sorulur.
 
 NEDEN DENEME: 13 Aralık taramasında (buyume/arastirma-kisa-cizgi-film/) küçük kanalların en çok izlenen Shorts'ları tek soruluk bilgi videoları çıktı
 ("Astronotlar Ne Yer?", "Doktor Ne Yapar?", "İnşaat Taşıtları"). Bizim 20 şarkı Shorts'unun ortancası 5 izlenme.
@@ -16,7 +16,7 @@ AYARLAR (hepsi için)
 - Değiştirilmiş ya da yapay içerik sorusu: Evet
 - Oynatma listesi: Pıtır Soruyor
 
-1) DOSYA: s01-itfaiye-aracinda-neler-var.mp4   (27 sn, 17.7 MB)
+1) DOSYA: s01-itfaiye-aracinda-neler-var.mp4   (27 sn, 17.4 MB)
    BAŞLIK: İtfaiye Aracında Neler Var? 🚒 Pıtır Soruyor #Shorts
    SÖZLER: Pıtır: İtfaiye aracında neler var? / Anlatıcı: Tepesinde mavi ışıklı siren var! Ni no, ni no! Siren çalınca herkes yol verir. /
            Uzun bir hortumu var. Suyu fışkırtır, ateşi söndürür! / Bir de upuzun merdiveni var. Yükseklere kadar uzanır! /
@@ -27,7 +27,7 @@ AYARLAR (hepsi için)
    💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.
    #Shorts #itfaiye #itfaiyearacı #çocuklariçin #DuDeKStüdyo
 
-2) DOSYA: s02-en-buyuk-gezegen-hangisi.mp4   (22 sn, 12.2 MB)
+2) DOSYA: s02-en-buyuk-gezegen-hangisi.mp4   (22 sn, 12.0 MB)
    BAŞLIK: En Büyük Gezegen Hangisi? 🪐 Pıtır Soruyor #Shorts
    SÖZLER: Pıtır: En büyük gezegen hangisi? / Anlatıcı: Jüpiter! Güneş sisteminin en büyük gezegeni. /
            O kadar büyük ki, içine binden fazla Dünya sığar! / Üstündeki kırmızı leke, dev bir fırtına. Dünya'dan bile büyük! /
@@ -47,6 +47,8 @@ AYARLAR (hepsi için)
    Şarkısı kanalımızda: "Tren Şarkısı".
    💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.
    #Shorts #makinist #tren #meslekler #çocuklariçin #DuDeKStüdyo
+
+SÜRÜM: 13 Aralık, ikinci kurgu. İlk kurgudaki beyaz, kalın çerçeveli soru yazısı sahibince beğenilmedi; sarı karta çevrildi. Ses aynı.
 
 DENETİM (13 Aralık)
 - Her satır ve bitmiş üç video yazıya dökülüp metinle karşılaştırıldı: sözcükler doğru (farklar yalnız yazım: "binden" -> "1000'den", "Ni no" -> "Nino").
