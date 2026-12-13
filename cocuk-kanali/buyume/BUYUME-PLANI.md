@@ -208,9 +208,9 @@ Dayanak türü: (O) sayfanın kendisi okundu; (Ö) yalnız arama özeti; (H) haf
 
 **Araştırma** (`buyume/arastirma-kisa-cizgi-film/OKU.md`: 38 arama, 671 video, 169 kanal). Öne çıkanlar: iş makineleri en çok aranan konu ve küçük kanallar da izleniyor; "X ne iş yapar" aramalarının ilk sayfası küçük kanallara açık ama izlenme düşük; küçük kanalların en çok izlenen Shorts'ları tek soruluk bilgi videoları.
 
-**Yapılan (seslendirme dışında parasız):** üç Soru Shorts'u (`buyume/yukleme-paketi/shorts/soru/`): "İtfaiye Aracında Neler Var?", "En Büyük Gezegen Hangisi?", "Makinist Ne İş Yapar?". Eldeki şarkı kliplerinden kuruldu; araç `uretim/soru_shorts.py`.
+**Yapılan (seslendirme dışında parasız):** on Soru Shorts'u (`buyume/yukleme-paketi/shorts/soru/`; liste, sözler ve yayın sırası `SORU-SHORTS.txt` içinde): itfaiye aracı, en büyük gezegen, makinist, gezegen sayısı, 112, kar tanesi, otobüs, Mars, kardan adam, diş fırçalama. Eldeki kliplerden kuruldu; araç `uretim/soru_shorts.py`. Sahibi 13 Aralık'ta "Shorta başla, sana mantıklı geliyorsa iznin var" dedi; üç video ile ölçüm zayıf kalacağı için sayı ona çıkarıldı (günde bir, on gün).
 
-**Ölçü ve sonraki adım.** Yayından 14 gün sonra bu üç videonun izlenmesi şarkı Shorts'larıyla karşılaştırılır.
+**Ölçü ve sonraki adım.** Her videonun yayından 14 gün sonraki izlenmesi şarkı Shorts'larıyla karşılaştırılır (on videonun ortancasına bakılır).
 - Belirgin fark varsa (örneğin her biri 50 izlenmenin üstünde): eldeki kliplerden yeni sorular çıkarılır (parasız) ve iş makineleri konulu, üç sorudan oluşan 2 dakikalık şarkısız bölüm sahibine maliyetiyle önerilir.
 - Fark yoksa bu türe devam edilmez; okul takvimi şarkıları (7. bölüm) sırada kalır.
 Bu bir denemedir; işe yarayacağına dair kanıt yalnız başka kanalların sonuçlarıdır.

@@ -9,7 +9,8 @@ Tarif dosyası (json):
                "satirlar": [{"k": "P", "metin": "...", "sahne": [["h1", 0.49]], "etiket": "Siren", "sonra": 0.3}]}]}
   sahne: [klip adı, çerçeve, klipte başlangıç sn, pay, etiket y, etiket] (son dördü isteğe bağlı; boş geçmek için null) ya da
          {"klip", "cerceve", "bas", "pay", "etiket_y", "etiket"}. Sahnenin kendi etiketi varsa o sahnede satırın etiketi yerine o görünür. Çerçeve: sayı = kırpma merkezi (0-1, yatay),
-         [c0, c1] = kaydırma, {"genis": 0.9, "merkez": 0.5} = karenin o kadarı tam genişlikte gösterilir.
+         [c0, c1] = kaydırma, {"genis": 0.9, "merkez": 0.5} = karenin o kadarı tam genişlikte gösterilir,
+         {"yakin": 1.5, "merkez": 0.2, "dikey": 0.4} = o nokta çevresine yakınlaştırılır (tek bir nesneyi göstermek için).
   Bir satırda birden çok klip varsa satırın süresi paylara göre bölünür; "kes": [2, 4] verilirse sahneler o sıradaki sözcüklerin başında değişir
   (sözcükler 0'dan sayılır). "sonra": satırdan sonraki sessizlik (sn). "kart": soru kartının stili (sari, beyaz, lacivert).
   Etiket bir sahnede yüzün üstüne geliyorsa o sahneye "etiket y" verilir (yazının orta noktası, 1920'lik karede).
@@ -77,6 +78,12 @@ def lufs(yol):
     r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", yol, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
     return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1]), float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r)[-1])
 
+def ses_sinir(yol, esik=-45.0):                             # sesin gerçekten başladığı ve bittiği an (20 ms'lik dilimlerin RMS'i, dB)
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", yol, "-af", "asetnsamples=882,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    ses = [float(t) for t, x in re.findall(r"pts_time:([\d.]+)\n.*RMS_level=(-?[\d.]+)", r) if float(x) > esik]
+    return (ses[0], ses[-1] + 0.02) if ses else (0.0, sure(yol))
+
 def sah(x):                                                 # sahne tarifi: liste ya da sözlük
     if isinstance(x, dict): return {"klip": x["klip"], "c": x.get("cerceve", 0.5), "bas": x.get("bas"), "pay": x.get("pay") or 1.0, "ey": x.get("etiket_y"), "et": x.get("etiket")}
     x = list(x) + [None] * (6 - len(x)); return {"klip": x[0], "c": x[1], "bas": x[2], "pay": x[3] or 1.0, "ey": x[4], "et": x[5]}
@@ -84,9 +91,12 @@ def sah(x):                                                 # sahne tarifi: list
 def kur(T):
     ad = T["ad"]; D = os.path.join(KOK, T["klasor"]); L = T["satirlar"]; GEC = tempfile.mkdtemp(); cikti = os.path.join(KL, ad + ".mp4")
     # ---- zaman çizgisi: her satırın sözü t[i]'de başlar; sesin başındaki sessizlik atlanır ---------------------------------
+    # Sözün başı ve sonu sesin kendisinden ölçülür: hizalama zamanı ilk sözcükte 0,1-0,5 sn geç kalabiliyor (etiket harfleri süreyi yiyor);
+    # ona göre kırpınca sözcüğün başı kesiliyordu ("Mars!" hiç duyulmadı).
     t, zaman, kelimeler = 0.10, [], []
     for i, s in enumerate(L):
-        kel = json.load(open(os.path.join(SES_KL, f"{ad}_{i}.json"), encoding="utf8"))["kelimeler"]; s0, e1 = kel[0]["s"], kel[-1]["e"]
+        kel = json.load(open(os.path.join(SES_KL, f"{ad}_{i}.json"), encoding="utf8"))["kelimeler"]; a, b = ses_sinir(os.path.join(SES_KL, f"{ad}_{i}.mp3"))
+        s0 = max(0.0, min(kel[0]["s"], a) - 0.02); e1 = b if b > s0 + 0.3 else kel[-1]["e"]
         zaman.append((t, t + e1 - s0, s0)); kelimeler.append(kel); t += e1 - s0 + s.get("sonra", BOSLUK)
     kare = lambda x: round(x * FPS) / FPS
     SURE = kare(zaman[-1][1] + T.get("kuyruk", KUYRUK)); sinir = [0.0] + [kare(z[0] - ONCE) for z in zaman[1:]] + [SURE]
@@ -95,7 +105,7 @@ def kur(T):
     for i, s in enumerate(L):
         a, b = sinir[i], sinir[i + 1]; ss = [sah(x) for x in s["sahne"]]
         if s.get("kes"):
-            kel = kelimeler[i]; ic = [kare(zaman[i][0] + kel[k]["s"] - kel[0]["s"] - ONCE) for k in s["kes"]]
+            kel = kelimeler[i]; ic = [kare(zaman[i][0] + kel[k]["s"] - zaman[i][2] - ONCE) for k in s["kes"]]
             if len(ic) != len(ss) - 1: raise SystemExit(f"{ad} satır {i}: 'kes' sayısı sahne sayısından bir eksik olmalı")
         else:
             top = sum(x["pay"] for x in ss); ic, x0 = [], a
@@ -108,7 +118,11 @@ def kur(T):
         if hiz < 0.8: raise SystemExit(f"{ad}: {klip} sahnesi {d:.2f} sn istiyor, klipte {var:.2f} sn var; satıra bir klip daha ekleyin")
         if hiz < 1.0: print(f"   uyarı: {klip} {d:.2f} sn için %{round(hiz * 100)} hıza yavaşlatıldı")
         on = f"[0:v]fps={FPS},setpts=(PTS-STARTPTS)/{hiz:.5f},split[a][b];[a]crop=ih*9/16:ih,scale=270:480,gblur=sigma=7,scale={G}:{Y}:flags=bicubic,eq=brightness=-0.06:saturation=1.05,setsar=1[zemin];"
-        if isinstance(c, dict):
+        if isinstance(c, dict) and "yakin" in c:                # yakınlaştırma: klibin bir bölgesi net alanı doldurur
+            W, H = 2 * round(NET_G * c["yakin"] / 2), 2 * round(NET_H * c["yakin"] / 2)
+            kx, ky = min(W - G, max(0, round(c.get("merkez", 0.5) * W - G / 2))), min(H - NET_H, max(0, round(c.get("dikey", 0.5) * H - NET_H / 2)))
+            f = on + f"[b]scale={W}:{H}:flags=lanczos,crop={G}:{NET_H}:{kx}:{ky},setsar=1[net];[zemin][net]overlay=0:{NET_Y}"
+        elif isinstance(c, dict):
             kw = 2 * round(1280 * c["genis"] / 2); kx = min(1280 - kw, max(0, round(c.get("merkez", 0.5) * 1280 - kw / 2))); h = 2 * round(G * 720 / kw / 2)
             f = on + f"[b]scale=1280:720,crop={kw}:720:{kx}:0,scale={G}:{h}:flags=lanczos,setsar=1[net];[zemin][net]overlay=0:{NET_Y + (NET_H - h) // 2}"
         else:
@@ -152,7 +166,7 @@ def kur(T):
     # ---- ses: konuşma + müzik; sonra -14 LUFS'e getirilir ----------------------------------------------------------------------
     sgirdi, sfiltre = [], []
     for i, s in enumerate(L):
-        t0, _, s0 = zaman[i]; sgirdi += ["-i", os.path.join(SES_KL, f"{ad}_{i}.mp3")]; kes = max(0.0, s0 - 0.04)
+        t0, _, s0 = zaman[i]; sgirdi += ["-i", os.path.join(SES_KL, f"{ad}_{i}.mp3")]; kes = max(0.0, s0 - 0.03)
         sfiltre.append(f"[{i}:a]atrim=start={kes:.3f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,adelay={round((t0 - (s0 - kes)) * 1000)}:all=1[s{i}]")
     konusma = os.path.join(GEC, "konusma.wav")
     subprocess.run(["ffmpeg", "-y", "-v", "error", *sgirdi, "-filter_complex", ";".join(sfiltre) + ";" + "".join(f"[s{i}]" for i in range(len(L))) + f"amix=inputs={len(L)}:normalize=0,apad,atrim=0:{SURE:.4f}[a]",

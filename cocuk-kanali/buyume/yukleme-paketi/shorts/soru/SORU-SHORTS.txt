@@ -1,61 +1,126 @@
 DuDeK Stüdyo – Soru Shorts'ları (13 Aralık 2026) – DENEME
 
-Üç tek soruluk dikey Shorts. Şarkı değil: Pıtır soruyu sorar, anlatıcı üç kısa bilgiyle yanıtlar, sonunda çocuğa bir soru kalır.
-Görüntüler İtfaiye, Gezegenler ve Tren şarkılarının kliplerinden kesildi; yeni görüntü ya da müzik üretilmedi. Yalnız seslendirme yapıldı
-(ElevenLabs, yaklaşık 1.000 harf). Alttaki çalgı müziği kanalın kendi kaydı (ogretici-01/muzik/oyun.mp3).
-Düzen: 1080x1920, 24 kare/sn, ses -14 LUFS. Üstte sarı soru kartı (lacivert yazı), resmin altında her bilginin tek sözcüklük renkli etiketi. İlk karede Pıtır var, soru ilk saniyede sorulur.
+On tek soruluk dikey Shorts. Şarkı değil: Pıtır soruyu sorar, anlatıcı birkaç kısa bilgiyle yanıtlar, sonunda çocuğa bir soru ya da görev kalır.
+Görüntüler eldeki şarkı ve öğretici video kliplerinden kesildi; yeni görüntü ya da müzik üretilmedi. Yalnız seslendirme yapıldı
+(ElevenLabs, toplam yaklaşık 2.400 harf). Alttaki çalgı müziği kanalın kendi kaydı (ogretici-01/muzik/oyun.mp3).
+Düzen: 1080x1920, 24 kare/sn, ses -14 LUFS. Üstte sarı soru kartı (lacivert yazı), resmin altında her bilginin renkli etiketi. İlk karede Pıtır var, soru ilk saniyede sorulur.
 
 NEDEN DENEME: 13 Aralık taramasında (buyume/arastirma-kisa-cizgi-film/) küçük kanalların en çok izlenen Shorts'ları tek soruluk bilgi videoları çıktı
 ("Astronotlar Ne Yer?", "Doktor Ne Yapar?", "İnşaat Taşıtları"). Bizim 20 şarkı Shorts'unun ortancası 5 izlenme.
-ÖLÇÜ: Yayından 14 gün sonra her birinin izlenmesi şarkı Shorts'larıyla (1-15 izlenme) karşılaştırılır. Belirgin fark yoksa bu türe devam edilmez.
+ÖLÇÜ: Her videonun yayından 14 gün sonraki izlenmesi şarkı Shorts'larıyla (1-15 izlenme) karşılaştırılır. On videonun ortancası belirgin biçimde yüksek değilse bu türe devam edilmez.
 
-YAYIN ÖNERİSİ: Günde en çok bir tane, sıra 1-2-3. Şarkı Shorts'u olan güne konmaz. Yayın kararı kanal sahibinindir.
+YAYIN ÖNERİSİ: Günde bir tane, on gün. Sıra (konular dönüşümlü, kış konuları öne): s01, s06, s07, s02, s09, s03, s05, s04, s10, s08. Yayın kararı kanal sahibinindir.
 
 AYARLAR (hepsi için)
 - Kitle: Evet, çocuklara özel
 - Değiştirilmiş ya da yapay içerik sorusu: Evet
 - Oynatma listesi: Pıtır Soruyor
 
-1) DOSYA: s01-itfaiye-aracinda-neler-var.mp4   (27 sn, 17.4 MB)
+1) DOSYA: s01-itfaiye-aracinda-neler-var.mp4   (27 sn, 16.9 MB)
    BAŞLIK: İtfaiye Aracında Neler Var? 🚒 Pıtır Soruyor #Shorts
-   SÖZLER: Pıtır: İtfaiye aracında neler var? / Anlatıcı: Tepesinde mavi ışıklı siren var! Ni no, ni no! Siren çalınca herkes yol verir. /
-           Uzun bir hortumu var. Suyu fışkırtır, ateşi söndürür! / Bir de upuzun merdiveni var. Yükseklere kadar uzanır! /
-           Pıtır: Yavru kuşlara bile yetişir! / Anlatıcı: Peki sen hangisini seçerdin? Siren mi, hortum mu, merdiven mi?
+   SÖZLER: Pıtır: İtfaiye aracında neler var? / Anlatıcı: Tepesinde mavi ışıklı siren var! Ni no, ni no! Siren çalınca herkes yol verir. / Anlatıcı: Uzun bir hortumu var. Suyu fışkırtır, ateşi söndürür! / Anlatıcı: Bir de upuzun merdiveni var. Yükseklere kadar uzanır! / Pıtır: Yavru kuşlara bile yetişir! / Anlatıcı: Peki sen hangisini seçerdin? Siren mi, hortum mu, merdiven mi?
    AÇIKLAMA:
    İtfaiye aracında neler var? Siren, hortum ve upuzun merdiven! Sen hangisini seçerdin?
    Şarkısı kanalımızda: "İtfaiye Şarkısı".
    💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.
    #Shorts #itfaiye #itfaiyearacı #çocuklariçin #DuDeKStüdyo
 
-2) DOSYA: s02-en-buyuk-gezegen-hangisi.mp4   (22 sn, 12.0 MB)
+2) DOSYA: s06-kar-tanesinin-kac-kolu-var.mp4   (20 sn, 13.8 MB)
+   BAŞLIK: Kar Tanesinin Kaç Kolu Var? ❄️ Pıtır Soruyor #Shorts
+   SÖZLER: Pıtır: Kar tanesinin kaç kolu var? / Anlatıcı: Altı! Hadi sayalım: bir, iki, üç, dört, beş, altı! / Anlatıcı: Ama bak, şekilleri birbirinden farklı! / Anlatıcı: Kar taneleri, bulutlarda donan minik buz kristalleridir. / Pıtır: Bir kar tanesi görünce sen de say!
+   AÇIKLAMA:
+   Kar tanesinin kaç kolu var? Altı! Ama her birinin şekli farklı.
+   Tamamı kanalımızda: "Kar Nereden Gelir?".
+   💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.
+   #Shorts #kartanesi #kar #kış #çocuklariçin #DuDeKStüdyo
+
+3) DOSYA: s07-otobuste-neler-var.mp4   (21 sn, 9.5 MB)
+   BAŞLIK: Otobüste Neler Var? 🚌 Pıtır Soruyor #Shorts
+   SÖZLER: Pıtır: Otobüste neler var? / Anlatıcı: Kapısı var. Açılır, yolcular biner. / Anlatıcı: Direksiyonu var. Şoför otobüsü onunla sürer. / Anlatıcı: Kornası var. Düt, düt! Ördekler yoldan çekilir. / Anlatıcı: Silecekleri var. Yağmurda camı siler. / Pıtır: Sen en çok hangisini sevdin?
+   AÇIKLAMA:
+   Otobüste neler var? Kapı, direksiyon, korna ve silecek! Sen en çok hangisini sevdin?
+   Şarkısı kanalımızda: "Otobüs Şarkısı".
+   💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.
+   #Shorts #otobüs #taşıtlar #çocuklariçin #DuDeKStüdyo
+
+4) DOSYA: s02-en-buyuk-gezegen-hangisi.mp4   (23 sn, 12.3 MB)
    BAŞLIK: En Büyük Gezegen Hangisi? 🪐 Pıtır Soruyor #Shorts
-   SÖZLER: Pıtır: En büyük gezegen hangisi? / Anlatıcı: Jüpiter! Güneş sisteminin en büyük gezegeni. /
-           O kadar büyük ki, içine binden fazla Dünya sığar! / Üstündeki kırmızı leke, dev bir fırtına. Dünya'dan bile büyük! /
-           Pıtır: Vaay! Peki halkalı gezegen hangisi? / Anlatıcı: Bil bakalım! Evet, Satürn!
+   SÖZLER: Pıtır: En büyük gezegen hangisi? / Anlatıcı: Jüpiter! Güneş sisteminin en büyük gezegeni. / Anlatıcı: O kadar büyük ki, içine binden fazla Dünya sığar! / Anlatıcı: Üstündeki kırmızı leke, dev bir fırtına. Dünya'dan bile büyük! / Pıtır: Vaay! Peki halkalı gezegen hangisi? / Anlatıcı: Bil bakalım! Evet, Satürn!
    AÇIKLAMA:
    En büyük gezegen hangisi? Jüpiter! İçine binden fazla Dünya sığar. Peki halkalı gezegen hangisi?
    Şarkısı kanalımızda: "Gezegenler Şarkısı".
    💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.
    #Shorts #gezegenler #jüpiter #uzay #çocuklariçin #DuDeKStüdyo
 
-3) DOSYA: s03-makinist-ne-is-yapar.mp4   (19 sn, 13.6 MB)
+5) DOSYA: s09-kardan-adam-neden-erir.mp4   (13 sn, 8.4 MB)
+   BAŞLIK: Kardan Adam Neden Erir? ⛄ Pıtır Soruyor #Shorts
+   SÖZLER: Pıtır: Kardan adam neden erir? / Anlatıcı: Çünkü kar, donmuş sudur. / Anlatıcı: Güneş çıkınca hava ısınır. / Anlatıcı: Kar ısınınca erir ve yeniden su olur. / Pıtır: Kar yağınca yenisini yaparız!
+   AÇIKLAMA:
+   Kardan adam neden erir? Çünkü kar donmuş sudur; ısınınca yeniden su olur.
+   Tamamı kanalımızda: "Kar Nereden Gelir?".
+   💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.
+   #Shorts #kardanadam #kar #kış #çocuklariçin #DuDeKStüdyo
+
+6) DOSYA: s03-makinist-ne-is-yapar.mp4   (19 sn, 14.1 MB)
    BAŞLIK: Makinist Ne İş Yapar? 🚂 Pıtır Soruyor #Shorts
-   SÖZLER: Pıtır: Makinist ne iş yapar? / Anlatıcı: Makinist, treni süren kişidir. / Yolcular binince düdüğü çalar. Düt, düüt! /
-           Karanlık tünelde ışığını yakar, dikkatle ilerler. / Ve yolcularını güvenle istasyona ulaştırır. / Pıtır: Sen de makinist olmak ister misin?
+   SÖZLER: Pıtır: Makinist ne iş yapar? / Anlatıcı: Makinist, treni süren kişidir. / Anlatıcı: Yolcular binince düdüğü çalar. Düt, düüt! / Anlatıcı: Karanlık tünelde ışığını yakar, dikkatle ilerler. / Anlatıcı: Ve yolcularını güvenle istasyona ulaştırır. / Pıtır: Sen de makinist olmak ister misin?
    AÇIKLAMA:
    Makinist ne iş yapar? Treni sürer, düdüğü çalar, yolcularını güvenle istasyona ulaştırır.
    Şarkısı kanalımızda: "Tren Şarkısı".
    💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.
    #Shorts #makinist #tren #meslekler #çocuklariçin #DuDeKStüdyo
 
-SÜRÜM: 13 Aralık, ikinci kurgu. İlk kurgudaki beyaz, kalın çerçeveli soru yazısı sahibince beğenilmedi; sarı karta çevrildi. Ses aynı.
+7) DOSYA: s05-yangin-gorunce-kimi-arariz.mp4   (17 sn, 12.0 MB)
+   BAŞLIK: Yangın Görünce Kimi Ararız? 📞 Pıtır Soruyor #Shorts
+   SÖZLER: Pıtır: Yangın görünce kimi ararız? / Anlatıcı: Yüz on ikiyi ararız! Bir, bir, iki. / Anlatıcı: Ateşe yaklaşmayız. Hemen bir büyüğümüze haber veririz. / Anlatıcı: İtfaiyeciler hemen yola çıkar ve yangını söndürür! / Pıtır: Numarayı unutma: yüz on iki!
+   AÇIKLAMA:
+   Yangın görünce kimi ararız? 112'yi! Ateşe yaklaşmayız, hemen bir büyüğümüze haber veririz.
+   Şarkısı kanalımızda: "İtfaiye Şarkısı".
+   💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.
+   #Shorts #112 #itfaiye #yangın #çocuklariçin #DuDeKStüdyo
 
-DENETİM (13 Aralık)
-- Her satır ve bitmiş üç video yazıya dökülüp metinle karşılaştırıldı: sözcükler doğru (farklar yalnız yazım: "binden" -> "1000'den", "Ni no" -> "Nino").
-  2. videoda müzikli karışımda "dev bir fırtına" bir kez "de bir fırtına" diye yazıya döküldü; aynı satır müziksiz halde doğru çıktı.
+8) DOSYA: s04-kac-gezegen-var.mp4   (16 sn, 7.7 MB)
+   BAŞLIK: Güneş Sisteminde Kaç Gezegen Var? 🪐 Pıtır Soruyor #Shorts
+   SÖZLER: Pıtır: Güneş sisteminde kaç gezegen var? / Anlatıcı: Sekiz gezegen var! Hadi, birlikte sayalım. / Anlatıcı: Merkür. Venüs. Dünya. Mars. Jüpiter. Satürn. Uranüs. Neptün! / Pıtır: Sekiz gezegen! Sen de sayabilir misin?
+   AÇIKLAMA:
+   Güneş sisteminde kaç gezegen var? Sekiz! Pıtır'la birlikte say: Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs, Neptün.
+   Şarkısı kanalımızda: "Gezegenler Şarkısı".
+   💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.
+   #Shorts #gezegenler #güneşsistemi #uzay #çocuklariçin #DuDeKStüdyo
+
+9) DOSYA: s10-dislerimizi-kac-kez-fircalariz.mp4   (23 sn, 14.0 MB)
+   BAŞLIK: Dişlerimizi Günde Kaç Kez Fırçalarız? 🦷 Pıtır Soruyor #Shorts
+   SÖZLER: Pıtır: Dişlerimizi günde kaç kez fırçalarız? / Anlatıcı: En az iki kez! Sabah kalkınca ve gece yatmadan önce. / Anlatıcı: Fırçamıza bezelye kadar macun süreriz. / Anlatıcı: İki dakika boyunca, bütün dişlerimizi tek tek fırçalarız. / Anlatıcı: Mikroplar kaçar, dişlerimiz pırıl pırıl olur! / Pıtır: Sen bugün dişlerini fırçaladın mı?
+   AÇIKLAMA:
+   Dişlerimizi günde kaç kez fırçalarız? En az iki kez, ikişer dakika!
+   Şarkısı kanalımızda: "Diş Fırçalama Şarkısı".
+   💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.
+   #Shorts #dişfırçalama #dişsağlığı #çocuklariçin #DuDeKStüdyo
+
+10) DOSYA: s08-kizil-gezegen-hangisi.mp4   (14 sn, 8.5 MB)
+   BAŞLIK: Kızıl Gezegen Hangisi? 🔴 Pıtır Soruyor #Shorts
+   SÖZLER: Pıtır: Kızıl gezegen hangisi, biliyor musun? / Anlatıcı: Mars! Dünya'nın komşusu. / Anlatıcı: Toprağı pas renginde olduğu için kıpkırmızı görünür. / Anlatıcı: Tepesinde de bembeyaz bir buz şapkası var! / Pıtır: Mars'a gitmek ister misin?
+   AÇIKLAMA:
+   Kızıl gezegen hangisi? Mars! Toprağı pas renginde, tepesinde buzdan bir şapka var.
+   Şarkısı kanalımızda: "Gezegenler Şarkısı".
+   💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.
+   #Shorts #mars #kızılgezegen #uzay #çocuklariçin #DuDeKStüdyo
+
+SÜRÜM: 13 Aralık, üçüncü kurgu.
+- İkinci kurguda beyaz, kalın çerçeveli soru yazısı sarı karta çevrildi (sahibi beğenmemişti).
+- Üçüncü kurguda ses hatası düzeltildi: satırların başı hizalama zamanına göre kırpılıyordu ve o zaman 0,1-0,5 sn geç kaldığı için sözcüklerin başı kesiliyordu
+  (52 satırın 35'inde; s08'de "Mars!" hiç duyulmuyordu). Artık sözün başı sesin kendisinden ölçülüyor. Commit 8bfaad7 ve c45089e'deki videolar hatalıdır, kullanılmaz.
+
+DENETİM (13 Aralık, üçüncü kurgu)
+- Her satır tek tek, sonra bitmiş on video yazıya dökülüp metinle karşılaştırıldı: on videoda da bütün sözcükler yerinde.
+  Yalnız yazım farkları var ("binden" -> "1000'den", "yüz on iki" -> "112"). s02'de "dev bir fırtına" müzik altında "de bir fırtına", s03'te "düdüğü" bir kez
+  "dıtdıy" diye yazıya döküldü; aynı satırlar müziksiz halde doğru çıktı. Bu iki yer kulakla dinlenmeli.
+- Pıtır sesi iki satırı yanlış okudu ("Kızıl gezegen hangisi?", "Kar yağınca sen de say!"); sözleri değiştirilip yeniden seslendirildi, yeni halleri doğru.
 - Her sahneden birer kare gözle bakıldı: yazılar yüzleri örtmüyor, siyah ya da donuk kare yok.
-- Ses kulakla dinlenmedi (ölçüm ve yazıya dökme ile denetlendi); yayından önce bir kez dinlenmesi iyi olur.
-- Bilgi: Jüpiter'in hacmi yaklaşık 1.300 Dünya; Büyük Kırmızı Leke bugün yaklaşık 1,3 Dünya çapında bir fırtına.
+- Ses kulakla dinlenmedi (ölçüm ve yazıya dökme ile denetlendi); yayından önce sahibinin bir kez dinlemesi gerekir.
+- Bilgiler: Jüpiter'in hacmi yaklaşık 1.300 Dünya; Büyük Kırmızı Leke yaklaşık 1,3 Dünya çapında bir fırtına. Türkiye'de itfaiye dahil bütün acil çağrılar 112'de toplandı.
+  Mars'ın rengi toprağındaki demir pasından gelir, kutuplarında buz örtüsü vardır. Yıldız biçimli kar tanelerinin altı kolu olur.
+  Diş hekimleri günde en az iki kez, ikişer dakika fırçalamayı ve 3-6 yaşta bezelye kadar macunu önerir.
 
 Yeniden üretmek için: python3 uretim/soru_shorts.py kur buyume/yukleme-paketi/shorts/soru/soru.json [ad]
 Sözü değiştirmek için soru.json'da metni değiştirip önce "ses", sonra "kur" çalıştırılır (yalnız değişen satır yeniden seslendirilir).

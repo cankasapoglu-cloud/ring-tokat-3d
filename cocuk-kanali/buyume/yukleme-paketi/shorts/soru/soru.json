@@ -1,4 +1,5 @@
 {
+ "not": "Soru Shorts tarifleri (deneme). Üretim: python3 uretim/soru_shorts.py ses|kur buyume/yukleme-paketi/shorts/soru/soru.json [ad]. Yeni görüntü üretilmez; yalnız seslendirme kredi harcar.",
  "sesler_kaynak": "ogretici-01/senaryo.json",
  "muzik": "ogretici-01/muzik/oyun.mp3",
  "muzik_fark": 17,
@@ -104,7 +105,9 @@
      ],
      "etiket": "Sen seç!"
     }
-   ]
+   ],
+   "aciklama": "İtfaiye aracında neler var? Siren, hortum ve upuzun merdiven! Sen hangisini seçerdin?\nŞarkısı kanalımızda: \"İtfaiye Şarkısı\".\n💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.\n#Shorts #itfaiye #itfaiyearacı #çocuklariçin #DuDeKStüdyo",
+   "yayin_sirasi": 1
   },
   {
    "ad": "s02-en-buyuk-gezegen-hangisi",
@@ -191,7 +194,9 @@
      "etiket": "Satürn",
      "etiket_gecikme": 1.2
     }
-   ]
+   ],
+   "aciklama": "En büyük gezegen hangisi? Jüpiter! İçine binden fazla Dünya sığar. Peki halkalı gezegen hangisi?\nŞarkısı kanalımızda: \"Gezegenler Şarkısı\".\n💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.\n#Shorts #gezegenler #jüpiter #uzay #çocuklariçin #DuDeKStüdyo",
+   "yayin_sirasi": 4
   },
   {
    "ad": "s03-makinist-ne-is-yapar",
@@ -277,7 +282,601 @@
       ]
      ]
     }
-   ]
+   ],
+   "aciklama": "Makinist ne iş yapar? Treni sürer, düdüğü çalar, yolcularını güvenle istasyona ulaştırır.\nŞarkısı kanalımızda: \"Tren Şarkısı\".\n💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.\n#Shorts #makinist #tren #meslekler #çocuklariçin #DuDeKStüdyo",
+   "yayin_sirasi": 6
+  },
+  {
+   "ad": "s04-kac-gezegen-var",
+   "klasor": "gezegenler-sarkisi",
+   "soru": "Güneş sisteminde / kaç gezegen var?",
+   "muzik_bas": 20,
+   "baslik": "Güneş Sisteminde Kaç Gezegen Var? 🪐 Pıtır Soruyor #Shorts",
+   "satirlar": [
+    {
+     "k": "P",
+     "metin": "Güneş sisteminde kaç gezegen var?",
+     "sahne": [
+      [
+       "veda",
+       0.5
+      ]
+     ]
+    },
+    {
+     "k": "A",
+     "metin": "Sekiz gezegen var! Hadi, birlikte sayalım.",
+     "sahne": [
+      [
+       "son",
+       {
+        "genis": 0.88,
+        "merkez": 0.48
+       }
+      ]
+     ],
+     "etiket": "8 gezegen"
+    },
+    {
+     "k": "A",
+     "metin": "Merkür. Venüs. Dünya. Mars. Jüpiter. Satürn. Uranüs. Neptün!",
+     "kes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "sahne": [
+      {
+       "klip": "k1a",
+       "cerceve": {
+        "yakin": 1.7,
+        "merkez": 0.15,
+        "dikey": 0.4
+       },
+       "etiket": "Merkür"
+      },
+      {
+       "klip": "k1a",
+       "cerceve": {
+        "yakin": 1.35,
+        "merkez": 0.385,
+        "dikey": 0.38
+       },
+       "bas": 1.3,
+       "etiket": "Venüs"
+      },
+      {
+       "klip": "k2a",
+       "cerceve": 0.7,
+       "etiket": "Dünya"
+      },
+      {
+       "klip": "k2c",
+       "cerceve": 0.72,
+       "etiket": "Mars"
+      },
+      {
+       "klip": "k3a",
+       "cerceve": 0.7,
+       "etiket": "Jüpiter"
+      },
+      {
+       "klip": "k3c",
+       "cerceve": 0.72,
+       "etiket": "Satürn"
+      },
+      {
+       "klip": "k4a",
+       "cerceve": 0.42,
+       "etiket": "Uranüs"
+      },
+      {
+       "klip": "k4a",
+       "cerceve": {
+        "yakin": 1.5,
+        "merkez": 0.83,
+        "dikey": 0.5
+       },
+       "bas": 1.5,
+       "etiket": "Neptün"
+      }
+     ]
+    },
+    {
+     "k": "P",
+     "metin": "Sekiz gezegen! Sen de sayabilir misin?",
+     "sahne": [
+      [
+       "h2",
+       0.3
+      ]
+     ]
+    }
+   ],
+   "aciklama": "Güneş sisteminde kaç gezegen var? Sekiz! Pıtır'la birlikte say: Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs, Neptün.\nŞarkısı kanalımızda: \"Gezegenler Şarkısı\".\n💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.\n#Shorts #gezegenler #güneşsistemi #uzay #çocuklariçin #DuDeKStüdyo",
+   "yayin_sirasi": 8
+  },
+  {
+   "ad": "s05-yangin-gorunce-kimi-arariz",
+   "klasor": "itfaiye-sarkisi",
+   "soru": "Yangın görünce / kimi ararız?",
+   "muzik_bas": 40,
+   "baslik": "Yangın Görünce Kimi Ararız? 📞 Pıtır Soruyor #Shorts",
+   "satirlar": [
+    {
+     "k": "P",
+     "metin": "Yangın görünce kimi ararız?",
+     "sahne": [
+      [
+       "k1b",
+       0.5
+      ]
+     ]
+    },
+    {
+     "k": "A",
+     "metin": "Yüz on ikiyi ararız! Bir, bir, iki.",
+     "sahne": [
+      {
+       "klip": "k1a",
+       "cerceve": {
+        "genis": 0.62,
+        "merkez": 0.52
+       },
+       "etiket_y": 1380
+      }
+     ],
+     "etiket": "112"
+    },
+    {
+     "k": "A",
+     "metin": "Ateşe yaklaşmayız. Hemen bir büyüğümüze haber veririz.",
+     "sahne": [
+      [
+       "k3b",
+       [
+        0.66,
+        0.74
+       ]
+      ]
+     ],
+     "etiket": "Büyüğüne söyle"
+    },
+    {
+     "k": "A",
+     "metin": "İtfaiyeciler hemen yola çıkar ve yangını söndürür!",
+     "sahne": [
+      [
+       "k1d",
+       0.52
+      ],
+      [
+       "k2a",
+       0.62
+      ],
+      [
+       "k3c",
+       0.36
+      ]
+     ],
+     "etiket": "İtfaiye"
+    },
+    {
+     "k": "P",
+     "metin": "Numarayı unutma: yüz on iki!",
+     "sahne": [
+      [
+       "veda",
+       0.4
+      ]
+     ],
+     "etiket": "112"
+    }
+   ],
+   "aciklama": "Yangın görünce kimi ararız? 112'yi! Ateşe yaklaşmayız, hemen bir büyüğümüze haber veririz.\nŞarkısı kanalımızda: \"İtfaiye Şarkısı\".\n💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.\n#Shorts #112 #itfaiye #yangın #çocuklariçin #DuDeKStüdyo",
+   "yayin_sirasi": 7
+  },
+  {
+   "ad": "s06-kar-tanesinin-kac-kolu-var",
+   "klasor": "ogretici-01",
+   "soru": "Kar tanesinin / kaç kolu var?",
+   "muzik_bas": 60,
+   "baslik": "Kar Tanesinin Kaç Kolu Var? ❄️ Pıtır Soruyor #Shorts",
+   "satirlar": [
+    {
+     "k": "P",
+     "metin": "Kar tanesinin kaç kolu var?",
+     "sahne": [
+      [
+       "o_yakala",
+       0.42
+      ]
+     ]
+    },
+    {
+     "k": "A",
+     "metin": "Altı! Hadi sayalım: bir, iki, üç, dört, beş, altı!",
+     "sahne": [
+      {
+       "klip": "o_kartanesi",
+       "cerceve": {
+        "genis": 0.6,
+        "merkez": 0.5
+       },
+       "etiket_y": 1560
+      }
+     ],
+     "etiket": "6 kol"
+    },
+    {
+     "k": "A",
+     "metin": "Ama bak, şekilleri birbirinden farklı!",
+     "sahne": [
+      [
+       "o_iki_kartanesi",
+       [
+        0.3,
+        0.7
+       ]
+      ]
+     ],
+     "etiket": "Hepsi farklı"
+    },
+    {
+     "k": "A",
+     "metin": "Kar taneleri, bulutlarda donan minik buz kristalleridir.",
+     "sahne": [
+      [
+       "o_kristal",
+       0.5
+      ],
+      [
+       "o_kar_yagar",
+       0.5
+      ]
+     ],
+     "etiket": "Buz kristali"
+    },
+    {
+     "k": "P",
+     "metin": "Bir kar tanesi görünce sen de say!",
+     "sahne": [
+      [
+       "o_buyutec",
+       0.42
+      ]
+     ]
+    }
+   ],
+   "aciklama": "Kar tanesinin kaç kolu var? Altı! Ama her birinin şekli farklı.\nTamamı kanalımızda: \"Kar Nereden Gelir?\".\n💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.\n#Shorts #kartanesi #kar #kış #çocuklariçin #DuDeKStüdyo",
+   "yayin_sirasi": 2
+  },
+  {
+   "ad": "s07-otobuste-neler-var",
+   "klasor": "otobus-sarkisi",
+   "soru": "Otobüste / neler var?",
+   "muzik_bas": 80,
+   "baslik": "Otobüste Neler Var? 🚌 Pıtır Soruyor #Shorts",
+   "satirlar": [
+    {
+     "k": "P",
+     "metin": "Otobüste neler var?",
+     "sahne": [
+      [
+       "01_kanca_a",
+       0.42
+      ]
+     ]
+    },
+    {
+     "k": "A",
+     "metin": "Kapısı var. Açılır, yolcular biner.",
+     "sahne": [
+      [
+       "04_kapi",
+       0.42
+      ],
+      [
+       "03_durak",
+       [
+        0.42,
+        0.6
+       ]
+      ]
+     ],
+     "etiket": "Kapı"
+    },
+    {
+     "k": "A",
+     "metin": "Direksiyonu var. Şoför otobüsü onunla sürer.",
+     "sahne": [
+      [
+       "07_direksiyon",
+       0.62
+      ]
+     ],
+     "etiket": "Direksiyon"
+    },
+    {
+     "k": "A",
+     "metin": "Kornası var. Düt, düt! Ördekler yoldan çekilir.",
+     "sahne": [
+      [
+       "10_korna",
+       0.62
+      ],
+      [
+       "09_ordekler",
+       [
+        0.5,
+        0.68
+       ]
+      ]
+     ],
+     "etiket": "Korna"
+    },
+    {
+     "k": "A",
+     "metin": "Silecekleri var. Yağmurda camı siler.",
+     "sahne": [
+      [
+       "13_silecek",
+       0.55
+      ],
+      [
+       "12_yagmur",
+       0.6
+      ]
+     ],
+     "etiket": "Silecek"
+    },
+    {
+     "k": "P",
+     "metin": "Sen en çok hangisini sevdin?",
+     "sahne": [
+      [
+       "16_guleguler",
+       0.56
+      ]
+     ]
+    }
+   ],
+   "aciklama": "Otobüste neler var? Kapı, direksiyon, korna ve silecek! Sen en çok hangisini sevdin?\nŞarkısı kanalımızda: \"Otobüs Şarkısı\".\n💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.\n#Shorts #otobüs #taşıtlar #çocuklariçin #DuDeKStüdyo",
+   "yayin_sirasi": 3
+  },
+  {
+   "ad": "s08-kizil-gezegen-hangisi",
+   "klasor": "gezegenler-sarkisi",
+   "soru": "Kızıl gezegen / hangisi?",
+   "muzik_bas": 100,
+   "baslik": "Kızıl Gezegen Hangisi? 🔴 Pıtır Soruyor #Shorts",
+   "satirlar": [
+    {
+     "k": "P",
+     "metin": "Kızıl gezegen hangisi, biliyor musun?",
+     "sahne": [
+      [
+       "k2b",
+       0.4
+      ]
+     ]
+    },
+    {
+     "k": "A",
+     "metin": "Mars! Dünya'nın komşusu.",
+     "sahne": [
+      [
+       "k2c",
+       [
+        0.5,
+        0.72
+       ]
+      ]
+     ],
+     "etiket": "Mars"
+    },
+    {
+     "k": "A",
+     "metin": "Toprağı pas renginde olduğu için kıpkırmızı görünür.",
+     "sahne": [
+      [
+       "k2d",
+       [
+        0.45,
+        0.74
+       ]
+      ]
+     ],
+     "etiket": "Pas rengi"
+    },
+    {
+     "k": "A",
+     "metin": "Tepesinde de bembeyaz bir buz şapkası var!",
+     "sahne": [
+      [
+       "k2c",
+       0.72,
+       2.6
+      ]
+     ],
+     "etiket": "Buz şapkası"
+    },
+    {
+     "k": "P",
+     "metin": "Mars'a gitmek ister misin?",
+     "sahne": [
+      [
+       "k2a",
+       0.36
+      ]
+     ]
+    }
+   ],
+   "aciklama": "Kızıl gezegen hangisi? Mars! Toprağı pas renginde, tepesinde buzdan bir şapka var.\nŞarkısı kanalımızda: \"Gezegenler Şarkısı\".\n💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.\n#Shorts #mars #kızılgezegen #uzay #çocuklariçin #DuDeKStüdyo",
+   "yayin_sirasi": 10
+  },
+  {
+   "ad": "s09-kardan-adam-neden-erir",
+   "klasor": "ogretici-01",
+   "soru": "Kardan adam / neden erir?",
+   "muzik_bas": 120,
+   "baslik": "Kardan Adam Neden Erir? ⛄ Pıtır Soruyor #Shorts",
+   "satirlar": [
+    {
+     "k": "P",
+     "metin": "Kardan adam neden erir?",
+     "sahne": [
+      [
+       "o_kardan_adam_yap",
+       0.44
+      ]
+     ]
+    },
+    {
+     "k": "A",
+     "metin": "Çünkü kar, donmuş sudur.",
+     "sahne": [
+      [
+       "o_kar_eriyor",
+       0.5
+      ]
+     ],
+     "etiket": "Donmuş su"
+    },
+    {
+     "k": "A",
+     "metin": "Güneş çıkınca hava ısınır.",
+     "sahne": [
+      [
+       "o_kardanadam_gunes",
+       0.4
+      ]
+     ],
+     "etiket": "Güneş"
+    },
+    {
+     "k": "A",
+     "metin": "Kar ısınınca erir ve yeniden su olur.",
+     "sahne": [
+      [
+       "o_eriyor",
+       0.5
+      ],
+      [
+       "o_eridi_tabak",
+       0.42
+      ]
+     ],
+     "etiket": "Su"
+    },
+    {
+     "k": "P",
+     "metin": "Kar yağınca yenisini yaparız!",
+     "sahne": [
+      [
+       "o_veda",
+       0.45
+      ]
+     ]
+    }
+   ],
+   "aciklama": "Kardan adam neden erir? Çünkü kar donmuş sudur; ısınınca yeniden su olur.\nTamamı kanalımızda: \"Kar Nereden Gelir?\".\n💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.\n#Shorts #kardanadam #kar #kış #çocuklariçin #DuDeKStüdyo",
+   "yayin_sirasi": 5
+  },
+  {
+   "ad": "s10-dislerimizi-kac-kez-fircalariz",
+   "klasor": "dis-fircalama-sarkisi",
+   "soru": "Dişlerimizi günde / kaç kez fırçalarız?",
+   "muzik_bas": 140,
+   "baslik": "Dişlerimizi Günde Kaç Kez Fırçalarız? 🦷 Pıtır Soruyor #Shorts",
+   "satirlar": [
+    {
+     "k": "P",
+     "metin": "Dişlerimizi günde kaç kez fırçalarız?",
+     "sahne": [
+      [
+       "k1b",
+       {
+        "genis": 0.66,
+        "merkez": 0.4
+       }
+      ]
+     ]
+    },
+    {
+     "k": "A",
+     "metin": "En az iki kez! Sabah kalkınca ve gece yatmadan önce.",
+     "sahne": [
+      [
+       "k2a",
+       0.38
+      ],
+      [
+       "k2b",
+       0.42
+      ]
+     ],
+     "etiket": "Günde 2 kez"
+    },
+    {
+     "k": "A",
+     "metin": "Fırçamıza bezelye kadar macun süreriz.",
+     "sahne": [
+      [
+       "k1a",
+       0.48
+      ]
+     ],
+     "etiket": "Azıcık macun"
+    },
+    {
+     "k": "A",
+     "metin": "İki dakika boyunca, bütün dişlerimizi tek tek fırçalarız.",
+     "sahne": [
+      [
+       "k2c",
+       0.42
+      ],
+      [
+       "k3c",
+       0.42
+      ]
+     ],
+     "etiket": "2 dakika"
+    },
+    {
+     "k": "A",
+     "metin": "Mikroplar kaçar, dişlerimiz pırıl pırıl olur!",
+     "sahne": [
+      [
+       "k3a",
+       0.5
+      ],
+      [
+       "son",
+       0.48
+      ]
+     ],
+     "etiket": "Pırıl pırıl"
+    },
+    {
+     "k": "P",
+     "metin": "Sen bugün dişlerini fırçaladın mı?",
+     "sahne": [
+      [
+       "veda",
+       0.44
+      ]
+     ]
+    }
+   ],
+   "aciklama": "Dişlerimizi günde kaç kez fırçalarız? En az iki kez, ikişer dakika!\nŞarkısı kanalımızda: \"Diş Fırçalama Şarkısı\".\n💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz.\n#Shorts #dişfırçalama #dişsağlığı #çocuklariçin #DuDeKStüdyo",
+   "yayin_sirasi": 9
   }
- ]
+ ],
+ "kart": "sari"
 }
