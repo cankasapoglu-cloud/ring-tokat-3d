@@ -13,5 +13,11 @@ Kanal sahibinin 13 Aralık fikri (2 dakikalık, şarkısız çizgi film; iş mak
 - Kurgu: `python3 uretim/ogretici_kurgu.py ogretici-02 --yazi` → `video/ogretici-02.mp4` (2:13). `--durgun`: klipsiz, kareli ön izleme.
 - Kapak: `kapak/` (ayrı kare + yazı) → `buyume/yukleme-paketi/23-is-makineleri-kapak.jpg`.
 - Klipler: 19 klip gerekiyor (6 sn). 17 Aralık'ta Hailuo API bakiyesi boş ("insufficient balance"; deneme para harcamadı).
-  Kural (ogretici-01'den): ElevenLabs Veo'ya kendiliğinden geçilmez; kanal sahibine soruldu (Veo / Hailuo site kredisi / API'ye bakiye), cevabı bekleniyor.
+  Kanal sahibine üç yol soruldu (ElevenLabs Veo / Hailuo site kredisi / API'ye bakiye). Cevabı (17 Aralık, aynen): "Hailuo nun 10500 kredisini kullanma iznin var gerekli girişleri yap".
+  Site kredisi API'den kullanılamıyor (ayrı cüzdan); üretim oturumu siteye giremiyor. Bu yüzden iş, sahibinin bilgisayarındaki Claude oturumuna verildi:
+  `HAILUO-SITE-ISI.md` (19 sahne, ayarlar, kredi sınırı 1.500, yapılmayacaklar, teslim). Bilgisayar oturumu: "DuDeK – Hailuo klip üretimi (İş Makineleri)"
+  (session_015utHQ6QG9GoA8UTcM1nvwt; ortam "Yapay Zeka Motoru" köprüsü). Sahibi orada da onayladı; oturum kareleri `D:\GelistirmeAraclari\gecici\hailuo-ogretici-02` klasörüne çekti.
+  17 Aralık 16:49 UTC: Chrome'da hailuoai.video site izni zamanında onaylanmadığı için durdu; sahibinin bilgisayar başında o oturuma "buradayım" yazıp izni onaylaması bekleniyor.
+  Klipler gelince: `python3 uretim/klip_denetle.py ogretici-02 <sayfa.jpg>` (ad karışıklığı ve süre denetimi) → `python3 uretim/ogretici_kurgu.py ogretici-02 --yazi --yeniden` → paket 23.
+  Site bedeli (Hailuo'nun kendi sayfası): Hailuo 2.3 768p 6 sn 25 kredi, 1080p 6 sn 50 kredi; üyelik kredisi aylık, devretmiyor (üçüncü taraf kaynak; sitede doğrulanmalı).
 - Harcanan (17 Aralık, klipler hariç): yaklaşık 15.000 ElevenLabs kredisi (20 kare + kapak karesi, sesler, müzik, efektler, denetimler).

@@ -82,3 +82,12 @@ Yeni görüntü üretmez; yalnız seslendirme kredi harcar (harf başına yakla�
 - Soru kartını `soru_kart.mjs` çizer (sarı zemin, lacivert, çerçevesiz yazı). `yazi.mjs`'nin "beyaz" rengi kullanılmaz: beyaz dolgu ile beyaz iç çerçeve birleşip harflerin içini dolduruyor, telefonda bulanık görünüyor (sahibinin 13 Aralık uyarısı).
 - ElevenLabs'in hizalama zamanı (eleven_v3, duygu etiketiyle) ilk sözcükte 0,1-0,5 sn geç kalabiliyor. Ses bu zamana göre kırpılırsa sözcüğün başı kesilir ("Mars!" hiç duyulmadı). `soru_shorts.py` sözün başını ve sonunu sesin kendisinden ölçer (`ses_sinir`); hizalamayı yalnız satır içi sözcük sırası için kullanır. Sesi hizalamaya göre kırpan başka bir araç yazılırsa aynı ölçüm kullanılmalı.
 - Bitmiş videonun sesi de yazıya dökülüp metinle karşılaştırılır (satır tek başına doğru çıksa bile kurguda başı kesilmiş olabilir).
+
+## Şarkısız kısa bölüm (17 Aralık 2026, `ogretici-02` İş Makineleri)
+- Seslendirme: `python3 uretim/ogretici_ses.py <klasör>` (üretir, Scribe ile denetler; `senaryo.json` içinde `tts_metni` ile satıra özel etiketli metin). Anlatıcı sesi cümle sonundaki
+  "dozer"i, Pıtır sesi cümle başındaki "Baretimi"yi bozdu; tek sözcüklük ünlemler ("Taşı, taşı, taşı!") da bozulabiliyor: satır yeniden yazılır ya da doğru çıkana dek yeniden üretilir.
+- Kurgu: `ogretici_kurgu.py` yeni seçenekler: `acilis_sure`, `baslik_y`, `tek_muzik`, blokta `efekt` (ses efekti), `--durgun` (klipsiz kareli ön izleme; sahibine taslak olarak gönderilir).
+  Aynı klip başka blokta yeniden kullanılabilir (özet blokları r1-r5).
+- Kare sırası: karakterin kıyafetli ana karesi → her nesnenin (makinenin) ana karesi → kalan kareler bu ikisine referansla. Model boş sahneye kendiliğinden nesne ekleyebiliyor; istemde "no vehicles…" denir.
+- Klip kaynağı kararı kanal sahibinindir (Hailuo API bakiyesi boşsa sorulur). Hailuo SİTE kredisi API'den kullanılamaz; sitede üretim sahibinin bilgisayarındaki Claude oturumuna
+  iş tarifiyle verilir (örnek: `ogretici-02/HAILUO-SITE-ISI.md`), gelen klipler `python3 uretim/klip_denetle.py <klasör> <sayfa.jpg>` ile denetlenir (ilk görüntü kareyle eşleşiyor mu).
