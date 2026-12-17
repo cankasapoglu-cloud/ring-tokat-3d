@@ -1,0 +1,579 @@
+{
+ "baslik": "Pıtır Soruyor: İş Makineleri Ne İş Yapar?",
+ "baslik_iki": "İş Makineleri / Ne İş Yapar?",
+ "kapanis": "İş Makineleri / Abone olun: DuDeK Stüdyo",
+ "acilis_kare": "i_hepsi",
+ "kapanis_kare": "i_park",
+ "acilis_sure": 3.0,
+ "sesler": {
+  "A": "NNn9dv8zq2kUo7d3JSGG",
+  "P": "dfZGXKiIzjizWtJ0NgPy"
+ },
+ "ses_adlari": {
+  "A": "Derya - Dynamic and Friendly Narrator (anlatıcı)",
+  "P": "Michael Mouse - Pitchy, Energetic Comic (Pıtır)"
+ },
+ "ses_modeli": "eleven_v3",
+ "tts_metni": {
+  "b03_0": "[excited] Aa! [curious] Bu kocaman sarı makine ne?",
+  "b09_0": "[excited] Bak, bak! Turuncu bir makine geliyor! [curious] Bu ne?",
+  "b12_0": "[excited] Aa! Bunun arkası dönüyor! [curious] Bu ne?",
+  "b15_0": "[excited] Vaay! Bunun kolu ne kadar uzun! [curious] Bu ne?",
+  "r1_0": "[cheerfully] Ekskavatör kazdı.",
+  "r2_0": "[cheerfully] Kamyon taşıdı.",
+  "r3_0": "[cheerfully] Dozer düzledi.",
+  "r4_0": "[cheerfully] Mikser beton döktü.",
+  "r5_0": "[cheerfully] Ve vinç kaldırdı.",
+  "b09_1": "[excited] Bu bir dozer!"
+ },
+ "not": "Satır: [konuşan, metin, sonra bekleme sn]. Yazı: [anahtar, metin, renk, 'satir:i' ya da 'kelime:i:k', x, y]; x,y yoksa alt bant. tts_metni: seslendirmeye gidecek etiketli metin (yoksa etiket kendiliğinden). r1-r5 özet blokları makinelerin iş kliplerini yeniden kullanır. efekt: [dosya, blok içi başlangıç sn, dB].",
+ "durgun_kareler": [],
+ "bolumler": [
+  {
+   "ad": "b01",
+   "kare": "i_santiye",
+   "satirlar": [
+    [
+     "A",
+     "Pıtır bugün şantiyede! Bu boş arsaya bir oyun parkı yapılacak.",
+     0.3
+    ]
+   ]
+  },
+  {
+   "ad": "b02",
+   "kare": "i_baret",
+   "satirlar": [
+    [
+     "P",
+     "Sarı baretim başımda! Çitin arkasından izliyorum. Hadi iş makineleri, iş başına!",
+     0.3
+    ]
+   ]
+  },
+  {
+   "ad": "b03",
+   "kare": "i_eks_gelis",
+   "satirlar": [
+    [
+     "P",
+     "Aa! Bu kocaman sarı makine ne?",
+     0.25
+    ],
+    [
+     "A",
+     "Bu bir ekskavatör!",
+     0.4
+    ]
+   ],
+   "yazi": [
+    [
+     "eks",
+     "EKSKAVATÖR",
+     "sari",
+     "satir:1"
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/motor.mp3",
+     0,
+     -3
+    ]
+   ]
+  },
+  {
+   "ad": "b04",
+   "kare": "i_eks_kaz",
+   "satirlar": [
+    [
+     "A",
+     "Ekskavatör, uzun kolunun ucundaki kepçeyle toprağı kazar.",
+     0.3
+    ]
+   ],
+   "yazi": [
+    [
+     "kazar",
+     "KAZAR",
+     "sari",
+     "kelime:0:6"
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/kazma.mp3",
+     0
+    ]
+   ]
+  },
+  {
+   "ad": "b05",
+   "kare": "i_eks_cukur",
+   "satirlar": [
+    [
+     "P",
+     "Kaz, kaz, kaz! Kocaman bir çukur oldu!",
+     0.3
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/kazma.mp3",
+     0,
+     -4
+    ]
+   ]
+  },
+  {
+   "ad": "b06",
+   "kare": "i_kam_gelis",
+   "satirlar": [
+    [
+     "P",
+     "Peki bu kırmızı araç ne iş yapar?",
+     0.25
+    ],
+    [
+     "A",
+     "Bu bir damperli kamyon!",
+     0.4
+    ]
+   ],
+   "yazi": [
+    [
+     "kam",
+     "DAMPERLİ KAMYON",
+     "kirmizi",
+     "satir:1"
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/motor.mp3",
+     0,
+     -3
+    ]
+   ]
+  },
+  {
+   "ad": "b07",
+   "kare": "i_kam_yukle",
+   "satirlar": [
+    [
+     "A",
+     "Ekskavatör toprağı kamyona yükler. Kamyon da toprağı taşır.",
+     0.3
+    ]
+   ],
+   "yazi": [
+    [
+     "tasir",
+     "TAŞIR",
+     "kirmizi",
+     "kelime:0:7"
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/kazma.mp3",
+     0
+    ]
+   ]
+  },
+  {
+   "ad": "b08",
+   "kare": "i_kam_bosalt",
+   "satirlar": [
+    [
+     "A",
+     "Sonra damperini kaldırır ve toprağı boşaltır.",
+     0.25
+    ],
+    [
+     "P",
+     "Haydi kamyon, taşı, taşı!",
+     0.3
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/kamyon.mp3",
+     0
+    ]
+   ]
+  },
+  {
+   "ad": "b09",
+   "kare": "i_doz_gelis",
+   "satirlar": [
+    [
+     "P",
+     "Bak, bak! Turuncu bir makine geliyor! Bu ne?",
+     0.25
+    ],
+    [
+     "A",
+     "Bu bir dozer!",
+     0.4
+    ]
+   ],
+   "yazi": [
+    [
+     "doz",
+     "DOZER",
+     "turuncu",
+     "satir:1"
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/dozer.mp3",
+     0,
+     -3
+    ]
+   ]
+  },
+  {
+   "ad": "b10",
+   "kare": "i_doz_it",
+   "satirlar": [
+    [
+     "A",
+     "Dozer, önündeki geniş bıçakla toprağı iter ve yeri düzler.",
+     0.3
+    ]
+   ],
+   "yazi": [
+    [
+     "duzler",
+     "DÜZLER",
+     "turuncu",
+     "kelime:0:8"
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/dozer.mp3",
+     0
+    ]
+   ]
+  },
+  {
+   "ad": "b11",
+   "kare": "i_doz_duz",
+   "satirlar": [
+    [
+     "P",
+     "Düzle, düzle, düzle! Her yer dümdüz oldu!",
+     0.3
+    ]
+   ]
+  },
+  {
+   "ad": "b12",
+   "kare": "i_mik_gelis",
+   "satirlar": [
+    [
+     "P",
+     "Aa! Bunun arkası dönüyor! Bu ne?",
+     0.25
+    ],
+    [
+     "A",
+     "Bu bir beton mikseri!",
+     0.4
+    ]
+   ],
+   "yazi": [
+    [
+     "mik",
+     "BETON MİKSERİ",
+     "mavi",
+     "satir:1"
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/mikser.mp3",
+     0,
+     -3
+    ]
+   ]
+  },
+  {
+   "ad": "b13",
+   "kare": "i_mik_dok",
+   "satirlar": [
+    [
+     "A",
+     "Beton mikseri betonu karıştırır ve çukura döker.",
+     0.3
+    ]
+   ],
+   "yazi": [
+    [
+     "doker",
+     "DÖKER",
+     "mavi",
+     "kelime:0:6"
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/mikser.mp3",
+     0
+    ]
+   ]
+  },
+  {
+   "ad": "b14",
+   "kare": "i_mik_zemin",
+   "satirlar": [
+    [
+     "P",
+     "Karıştır, karıştır, dök! Çukur betonla doldu!",
+     0.3
+    ]
+   ]
+  },
+  {
+   "ad": "b15",
+   "kare": "i_vinc_gelis",
+   "satirlar": [
+    [
+     "P",
+     "Vaay! Bunun kolu ne kadar uzun! Bu ne?",
+     0.25
+    ],
+    [
+     "A",
+     "Bu bir vinç!",
+     0.4
+    ]
+   ],
+   "yazi": [
+    [
+     "vinc",
+     "VİNÇ",
+     "yesil",
+     "satir:1"
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/vinc.mp3",
+     0,
+     -3
+    ]
+   ]
+  },
+  {
+   "ad": "b16",
+   "kare": "i_vinc_kaldir",
+   "satirlar": [
+    [
+     "A",
+     "Vinç, ağır şeyleri kancasıyla yukarı kaldırır. İşte kaydırak geliyor!",
+     0.3
+    ]
+   ],
+   "yazi": [
+    [
+     "kaldirir",
+     "KALDIRIR",
+     "yesil",
+     "kelime:0:5"
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/vinc.mp3",
+     0
+    ]
+   ]
+  },
+  {
+   "ad": "b17",
+   "kare": "i_vinc_yerles",
+   "satirlar": [
+    [
+     "P",
+     "Kaldır, kaldır, kaldır! Kaydırak yerine oturdu!",
+     0.3
+    ]
+   ]
+  },
+  {
+   "ad": "r1",
+   "kare": "i_eks_kaz",
+   "satirlar": [
+    [
+     "A",
+     "Ekskavatör kazdı!",
+     0.0
+    ]
+   ],
+   "yazi": [
+    [
+     "eks2",
+     "EKSKAVATÖR",
+     "sari",
+     "satir:0"
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/kazma.mp3",
+     0,
+     -3
+    ]
+   ]
+  },
+  {
+   "ad": "r2",
+   "kare": "i_kam_yukle",
+   "satirlar": [
+    [
+     "A",
+     "Kamyon taşıdı!",
+     0.0
+    ]
+   ],
+   "yazi": [
+    [
+     "kam2",
+     "KAMYON",
+     "kirmizi",
+     "satir:0"
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/kazma.mp3",
+     0,
+     -3
+    ]
+   ]
+  },
+  {
+   "ad": "r3",
+   "kare": "i_doz_it",
+   "satirlar": [
+    [
+     "A",
+     "Dozer düzledi!",
+     0.0
+    ]
+   ],
+   "yazi": [
+    [
+     "doz2",
+     "DOZER",
+     "turuncu",
+     "satir:0"
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/dozer.mp3",
+     0,
+     -3
+    ]
+   ]
+  },
+  {
+   "ad": "r4",
+   "kare": "i_mik_dok",
+   "satirlar": [
+    [
+     "A",
+     "Mikser beton döktü!",
+     0.0
+    ]
+   ],
+   "yazi": [
+    [
+     "mik2",
+     "BETON MİKSERİ",
+     "mavi",
+     "satir:0"
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/mikser.mp3",
+     0,
+     -3
+    ]
+   ]
+  },
+  {
+   "ad": "r5",
+   "kare": "i_vinc_kaldir",
+   "satirlar": [
+    [
+     "A",
+     "Ve vinç kaldırdı!",
+     0.0
+    ]
+   ],
+   "yazi": [
+    [
+     "vinc2",
+     "VİNÇ",
+     "yesil",
+     "satir:0"
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/vinc.mp3",
+     0,
+     -3
+    ]
+   ]
+  },
+  {
+   "ad": "b23",
+   "kare": "i_park",
+   "satirlar": [
+    [
+     "A",
+     "Ve oyun parkı hazır!",
+     0.25
+    ],
+    [
+     "P",
+     "Yaşasın! Teşekkürler iş makineleri!",
+     0.3
+    ]
+   ],
+   "efekt": [
+    [
+     "efekt/tada.mp3",
+     0,
+     3
+    ]
+   ]
+  },
+  {
+   "ad": "b24",
+   "kare": "i_hepsi",
+   "satirlar": [
+    [
+     "P",
+     "Sen en çok hangi iş makinesini sevdin?",
+     0.5
+    ],
+    [
+     "A",
+     "Pıtır yeni bir soruyla geri gelecek. Görüşmek üzere!",
+     0.4
+    ]
+   ]
+  }
+ ],
+ "tek_muzik": "muzik/santiye.mp3",
+ "baslik_y": 200
+}

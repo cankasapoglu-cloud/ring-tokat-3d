@@ -1,0 +1,107 @@
+{
+ "baslik_yazi": "Pıtır Soruyor: İş Makineleri Ne İş Yapar?",
+ "yazilar": {
+  "satir_eks": [
+   "EKSKAVATÖR",
+   "sari",
+   0,
+   120
+  ],
+  "satir_kazar": [
+   "KAZAR",
+   "sari",
+   0,
+   120
+  ],
+  "satir_kam": [
+   "DAMPERLİ KAMYON",
+   "kirmizi",
+   0,
+   120
+  ],
+  "satir_tasir": [
+   "TAŞIR",
+   "kirmizi",
+   0,
+   120
+  ],
+  "satir_doz": [
+   "DOZER",
+   "turuncu",
+   0,
+   120
+  ],
+  "satir_duzler": [
+   "DÜZLER",
+   "turuncu",
+   0,
+   120
+  ],
+  "satir_mik": [
+   "BETON MİKSERİ",
+   "mavi",
+   0,
+   120
+  ],
+  "satir_doker": [
+   "DÖKER",
+   "mavi",
+   0,
+   120
+  ],
+  "satir_vinc": [
+   "VİNÇ",
+   "yesil",
+   0,
+   120
+  ],
+  "satir_kaldirir": [
+   "KALDIRIR",
+   "yesil",
+   0,
+   120
+  ],
+  "satir_eks2": [
+   "EKSKAVATÖR",
+   "sari",
+   0,
+   120
+  ],
+  "satir_kam2": [
+   "KAMYON",
+   "kirmizi",
+   0,
+   120
+  ],
+  "satir_doz2": [
+   "DOZER",
+   "turuncu",
+   0,
+   120
+  ],
+  "satir_mik2": [
+   "BETON MİKSERİ",
+   "mavi",
+   0,
+   120
+  ],
+  "satir_vinc2": [
+   "VİNÇ",
+   "yesil",
+   0,
+   120
+  ],
+  "satir_baslik": [
+   "İş Makineleri / Ne İş Yapar?",
+   "renkli",
+   0,
+   140
+  ],
+  "kapanis": [
+   "İş Makineleri / Abone olun: DuDeK Stüdyo",
+   "renkli",
+   0,
+   130
+  ]
+ }
+}

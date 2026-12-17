@@ -1,0 +1,194 @@
+{
+ "not": "Pıtır Soruyor: İş Makineleri Ne İş Yapar? Önce i_baret (Pıtır'ın baret + yelek ana karesi), sonra *_gelis kareleri (makinelerin ana kareleri), sonra kalanlar.",
+ "kalite": "high",
+ "ref": [
+  "el-yikama/kare/01_giris.png"
+ ],
+ "stil": "The orange kitten is exactly the same character as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights.",
+ "sahneler": [
+  {
+   "ad": "i_baret",
+   "prompt": "Medium close-up of the orange kitten facing the camera with a big proud smile, both paws touching the brim of his yellow hard hat; he wears the orange safety vest. Right behind him runs the low yellow-and-black striped safety barrier, and beyond the barrier, softly blurred, lies a completely empty, flat dirt lot with a few orange traffic cones. There are no vehicles and no machines anywhere in this picture.",
+   "video": "The kitten taps the brim of his hard hat with both paws, nods proudly with a big smile, then swings one paw forward as if saying let's go. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "el-yikama/kare/01_giris.png"
+   ],
+   "stil": "The orange kitten is exactly the same character as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_santiye",
+   "prompt": "Wide establishing shot of an empty, flat dirt lot surrounded by the low yellow-and-black striped safety barrier and orange traffic cones. At the right edge of the lot stands a big wooden signboard showing a simple colorful picture of a playground (a red slide, a swing and a sandbox), without any writing. In the foreground at the left, the orange kitten stands behind the barrier in three-quarter view, looking at the empty lot with a happy, excited face, one paw raised. Morning sun.",
+   "video": "The kitten bounces lightly with excitement and looks across the empty lot; the clouds drift slowly and the leaves of the trees move gently. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_baret.png"
+   ],
+   "stil": "The orange kitten, his yellow hard hat and his orange safety vest look exactly as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_eks_gelis",
+   "prompt": "On the dirt lot, a bright yellow toy-like excavator with black rubber tracks, a rotating yellow cab, a long yellow two-part digging arm and a grey toothed bucket rolls in from the right with its arm raised high; the whole machine is fully visible. In the foreground at the far left, standing behind the low yellow-and-black safety barrier and safely far away from the machine, the orange kitten turns toward the excavator and points at it with one paw, mouth open in amazement, his face visible in three-quarter view. The excavator is much bigger than the kitten.",
+   "video": "The yellow excavator rolls slowly forward on its tracks and moves its arm a little; the kitten points at it and bounces with amazement. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_baret.png"
+   ],
+   "stil": "The orange kitten, his yellow hard hat and his orange safety vest look exactly as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_eks_kaz",
+   "prompt": "Close side view of the yellow excavator digging: its grey toothed bucket bites into the soft brown earth and scoops up a big load of soil, loose crumbs of earth falling from the bucket; a neat rectangular pit is forming in the ground.",
+   "video": "The excavator's bucket digs into the earth, scoops up soil, lifts it and swings it aside, then comes back down to dig again; crumbs of earth fall from the bucket. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_eks_gelis.png"
+   ],
+   "stil": "The machine looks exactly as the same machine in reference image 1 (same colors, same shape); use the reference only for the look of the machine. There are no animals and no people in this picture. Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_eks_cukur",
+   "prompt": "The yellow excavator stands still beside a big, neat, rectangular, shallow pit in the ground, with a tidy pile of brown soil next to the pit; its arm rests. In the foreground at the far left, standing behind the low yellow-and-black safety barrier and safely far away from the machine, the orange kitten jumps with joy with both paws up in the air, happy face toward the camera.",
+   "video": "The kitten jumps up and down with joy with both paws in the air; the excavator's arm moves gently up and down as if nodding. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_baret.png",
+    "ogretici-02/kare/i_eks_gelis.png"
+   ],
+   "stil": "The orange kitten, his yellow hard hat and his orange safety vest look exactly as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). The machine looks exactly as in reference image 2 (same colors, same shape). Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_kam_gelis",
+   "prompt": "On the dirt lot, a toy-like dump truck with a bright red cab, a big red tipping bed and six chunky black wheels drives in and stops next to a tidy pile of brown soil; the whole truck is fully visible in side view, its red bed empty. In the foreground at the far left, standing behind the low yellow-and-black safety barrier and safely far away from the machine, the orange kitten looks at the red truck with a curious face, head tilted, one paw on his chin.",
+   "video": "The red dump truck rolls slowly forward and stops; the kitten tilts his head and taps his chin curiously. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_baret.png"
+   ],
+   "stil": "The orange kitten, his yellow hard hat and his orange safety vest look exactly as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_kam_yukle",
+   "prompt": "Side view: the yellow excavator swings its arm over the red dump truck and pours a bucketful of brown soil into the truck's open red bed, which is already half full of soil. Both machines are fully visible.",
+   "video": "The excavator tips its bucket and brown soil pours into the truck's bed; then the arm swings back for more. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_eks_gelis.png",
+    "ogretici-02/kare/i_kam_gelis.png"
+   ],
+   "stil": "The machines look exactly as the same machines in the reference images (same colors, same shapes); use the references only for the look of the machines. There are no animals and no people in this picture. Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_kam_bosalt",
+   "prompt": "At the far side of the construction site, the red dump truck has raised its red tipping bed high; brown soil slides out of the back and forms a pile on the ground. Side view, the whole truck fully visible. In the foreground at the far left, standing behind the low yellow-and-black safety barrier and safely far away from the machine, the orange kitten waves both paws cheerfully, big smile.",
+   "video": "The truck's red bed tilts up and brown soil slides out onto the pile; the kitten waves both paws cheerfully. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_baret.png",
+    "ogretici-02/kare/i_kam_gelis.png"
+   ],
+   "stil": "The orange kitten, his yellow hard hat and his orange safety vest look exactly as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). The machine looks exactly as in reference image 2 (same colors, same shape). Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_doz_gelis",
+   "prompt": "On the bumpy dirt lot, a bright orange toy-like bulldozer with black tracks and a wide, curved, steel-grey blade at the front rolls in; the whole machine is fully visible in three-quarter front view, its wide blade clearly seen. In the foreground at the far left, standing behind the low yellow-and-black safety barrier and safely far away from the machine, the orange kitten points at the bulldozer with one paw, wide excited eyes, mouth open.",
+   "video": "The orange bulldozer rolls slowly forward on its tracks, raising and lowering its blade a little; the kitten points at it excitedly. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_baret.png"
+   ],
+   "stil": "The orange kitten, his yellow hard hat and his orange safety vest look exactly as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_doz_it",
+   "prompt": "Close side view of the orange bulldozer pushing a rolling heap of brown soil with its wide steel-grey blade; behind the bulldozer the ground is perfectly flat and smooth, in front of it the ground is still bumpy.",
+   "video": "The bulldozer drives steadily forward, pushing the rolling heap of soil with its blade and leaving flat smooth ground behind it. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_doz_gelis.png"
+   ],
+   "stil": "The machine looks exactly as the same machine in reference image 1 (same colors, same shape); use the reference only for the look of the machine. There are no animals and no people in this picture. Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_doz_duz",
+   "prompt": "The dirt lot is now perfectly flat and smooth like a table, with the neat rectangular shallow pit in the middle; the orange bulldozer stands at the right with its blade lowered. In the foreground at the far left, standing behind the low yellow-and-black safety barrier and safely far away from the machine, the orange kitten spreads both arms wide, amazed and happy, face toward the camera.",
+   "video": "The kitten spreads his arms, turns his head left and right admiring the flat ground, then hops happily; the bulldozer lowers its blade a little. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_baret.png",
+    "ogretici-02/kare/i_doz_gelis.png"
+   ],
+   "stil": "The orange kitten, his yellow hard hat and his orange safety vest look exactly as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). The machine looks exactly as in reference image 2 (same colors, same shape). Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_mik_gelis",
+   "prompt": "On the flat, smooth dirt lot, a toy-like concrete mixer truck with a bright blue cab, a big white rotating drum with two blue spiral stripes, and a grey chute at the back backs up toward a neat rectangular shallow pit; the whole truck is fully visible in side view. In the foreground at the far left, standing behind the low yellow-and-black safety barrier and safely far away from the machine, the orange kitten points at the big white drum with one paw, surprised face, mouth open.",
+   "video": "The mixer truck's white drum rotates steadily while the truck backs up slowly toward the pit; the kitten points at the turning drum, surprised. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_baret.png"
+   ],
+   "stil": "The orange kitten, his yellow hard hat and his orange safety vest look exactly as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_mik_dok",
+   "prompt": "Close view of the back of the concrete mixer truck: wet light-grey concrete flows down the grey chute into the neat rectangular pit, which is half filled with smooth grey concrete; above, the white drum with its blue spiral stripes.",
+   "video": "Wet grey concrete flows steadily down the chute into the pit and the concrete level slowly rises; the white drum rotates. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_mik_gelis.png"
+   ],
+   "stil": "The machine looks exactly as the same machine in reference image 1 (same colors, same shape); use the reference only for the look of the machine. There are no animals and no people in this picture. Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_mik_zemin",
+   "prompt": "The rectangular pit is now completely filled with smooth, flat, light-grey concrete, a clean platform level with the ground; the blue-and-white concrete mixer truck is driving away at the right. In the foreground at the far left, standing behind the low yellow-and-black safety barrier and safely far away from the machine, the orange kitten cheers with one paw raised high, big smile toward the camera.",
+   "video": "The kitten cheers with one paw raised and bounces; the mixer truck drives slowly away to the right with its drum rotating. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_baret.png",
+    "ogretici-02/kare/i_mik_gelis.png"
+   ],
+   "stil": "The orange kitten, his yellow hard hat and his orange safety vest look exactly as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). The machine looks exactly as in reference image 2 (same colors, same shape). Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_vinc_gelis",
+   "prompt": "On the flat lot beside a smooth light-grey concrete platform stands a bright green toy-like mobile crane truck with eight black wheels, a long green telescopic boom, a steel cable and a big yellow hook, its long green boom reaching high into the blue sky, the yellow hook hanging on the cable; low camera angle that shows how tall the crane is, the whole crane visible. In the foreground at the far left, standing behind the low yellow-and-black safety barrier and safely far away from the machine, the orange kitten looks up at the top of the boom with his head tilted far back, mouth open in wonder.",
+   "video": "The crane's long boom rises slowly a little higher and the hook sways gently; the kitten leans his head back to follow it, amazed. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_baret.png"
+   ],
+   "stil": "The orange kitten, his yellow hard hat and his orange safety vest look exactly as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_vinc_kaldir",
+   "prompt": "The green crane truck lifts the colorful children's playground slide in the air: the whole slide hangs level on straps from the big yellow hook, a little above the smooth light-grey concrete platform, which is still empty. The crane truck and the hanging slide are both fully visible.",
+   "video": "The crane slowly lowers the hanging slide straight down toward the grey concrete platform; the slide sways very slightly. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_vinc_gelis.png",
+    "ogretici-02/kare/i_vinc_yerles.png"
+   ],
+   "stil": "The green crane truck looks exactly as in reference image 1. The playground slide (red chute, blue posts, yellow railing and yellow ladder) looks exactly as the slide in reference image 2, but here it hangs in the air from the crane's hook; use the references only for the look of the crane and of the slide. There are no animals and no people in this picture. Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_vinc_yerles",
+   "prompt": "The colorful playground slide (red slide chute, yellow ladder, blue frame) now stands firmly on the smooth light-grey concrete platform; the crane's yellow hook is rising away above it, the green crane truck at the right. In the foreground at the far left, standing behind the low yellow-and-black safety barrier and safely far away from the machine, the orange kitten claps his paws together with a big happy smile.",
+   "video": "The yellow hook rises up and away; the kitten claps his paws and hops with joy. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_baret.png",
+    "ogretici-02/kare/i_vinc_gelis.png"
+   ],
+   "stil": "The orange kitten, his yellow hard hat and his orange safety vest look exactly as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). The machine looks exactly as in reference image 2 (same colors, same shape). Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_park",
+   "prompt": "The finished little playground in bright sunshine: the red slide with yellow ladder and blue frame on its platform, a swing set, a sandbox with a small bucket and spade, green grass and flowers around; there is no barrier and there are no machines. The orange kitten slides down the red slide with both paws up in the air, laughing.",
+   "video": "The kitten slides down the red slide with both paws up, laughing, and lands softly at the bottom; the flowers sway gently. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_baret.png",
+    "ogretici-02/kare/i_vinc_yerles.png"
+   ],
+   "stil": "The orange kitten, his yellow hard hat and his orange safety vest look exactly as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). The slide looks exactly as in reference image 2. Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  },
+  {
+   "ad": "i_hepsi",
+   "prompt": "Group picture on the flat ground in front of the finished playground: five machines stand side by side in one row, from left to right: the yellow excavator, the red dump truck, the orange bulldozer, the blue-and-white concrete mixer truck and the green crane truck, all facing the camera and all fully visible. In front of them, in the center, the orange kitten stands and waves at the camera with one paw and a big smile. Wide symmetrical shot.",
+   "video": "The kitten waves happily at the camera with one paw and bounces; the excavator lifts its arm a little, the dump truck tilts its bed a little and the crane's hook sways, as if the machines wave goodbye. Smooth, lively 3D cartoon animation. Static camera. No new characters or objects appear, no text.",
+   "ref": [
+    "ogretici-02/kare/i_baret.png",
+    "ogretici-02/kare/i_eks_gelis.png",
+    "ogretici-02/kare/i_kam_gelis.png",
+    "ogretici-02/kare/i_doz_gelis.png",
+    "ogretici-02/kare/i_mik_gelis.png",
+    "ogretici-02/kare/i_vinc_gelis.png"
+   ],
+   "stil": "The orange kitten, his yellow hard hat and his orange safety vest look exactly as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). The five machines look exactly as the machines in reference images 2 to 6 (same colors, same shapes). Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "kazma": {
+  "tarif": "A small friendly excavator digging soft soil: gentle hydraulic whirr, bucket scooping earth, loose dirt crumbling and falling. Soft, pleasant, cartoon-like. No voices, no music.",
+  "sn": 5
+ },
+ "kamyon": {
+  "tarif": "A dump truck with a soft engine idle raising its tipping bed with a hydraulic hum, then soil sliding out and landing in a pile. Soft, pleasant, cartoon-like. No voices, no music.",
+  "sn": 5
+ },
+ "dozer": {
+  "tarif": "A small bulldozer driving slowly: soft low engine rumble, tracks clanking gently, soil being pushed along the ground. Soft, pleasant, cartoon-like. No voices, no music.",
+  "sn": 5
+ },
+ "mikser": {
+  "tarif": "A concrete mixer drum rotating with a steady soft rumble while wet concrete pours down a chute with a thick sloshing sound. Soft, pleasant, cartoon-like. No voices, no music.",
+  "sn": 5
+ },
+ "vinc": {
+  "tarif": "A crane motor humming softly while its cable winds, with light gentle metallic creaks as a load is lifted. Soft, pleasant, cartoon-like. No voices, no music.",
+  "sn": 5
+ },
+ "motor": {
+  "tarif": "A friendly toy-like truck engine approaching slowly and stopping with a soft brake hiss. Soft, pleasant, cartoon-like. No voices, no music.",
+  "sn": 4
+ },
+ "tada": {
+  "tarif": "A short happy cartoon success sound: bright sparkling chime glissando and a cheerful ta-da. No voices.",
+  "sn": 2
+ }
+}

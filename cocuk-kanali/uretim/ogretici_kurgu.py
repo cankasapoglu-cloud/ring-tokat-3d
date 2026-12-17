@@ -2,7 +2,9 @@
 """Öğretici çizgi film kurgusu (anlatıma göre akan zaman çizelgesi). Kullanım: python3 ogretici_kurgu.py <bölüm klasörü> [--yazi] [--bolum=a-b]
 Girdiler: senaryo.json (bloklar: kare, satirlar [konuşan, metin, bekleme], yazi [anahtar, metin, renk, 'satir:i'|'kelime:i:k', x, y], bolum_basligi),
   ses/<blok>_<i>.mp3 + .json (sözcük zamanları), klip/<kare>.mp4 (+ <kare>__2.mp4 devam klibi), kare/<kare>.png, muzik/sakin.mp3, muzik/oyun.mp3
-senaryo.json "durgun_kareler": klip yerine kareden yavaş yakınlaşma kullanılacak kareler.
+senaryo.json "durgun_kareler": klip yerine kareden yavaş yakınlaşma kullanılacak kareler ("hepsi": bütün bloklar; klipsiz ön izleme için).
+İsteğe bağlı: "acilis_sure" / "kapanis_sure" (sn; varsayılan 4 / 6), "baslik_y" (açılış başlığının dikey ortası, varsayılan 540), "tek_muzik": bölümün tek fon müziği (klasöre göre yol; sakin/oyun ayrımı yapılmaz),
+  blokta "efekt": [[dosya (klasöre göre), blok içi başlangıç sn, dB (isteğe bağlı; 0 = konuşmanın yaklaşık 10 dB altı)], ...] ses efektleri (konuşmayı örtmeyecek düzeyde).
 Akış: açılış (başlık) -> her blok (bölüm başlığı varsa önce 3 sn başlık kartı) -> kapanış kartı.
   Blok görüntüsü: karenin klipleri art arda, blok süresine kesilir (kısa kalırsa son kare tutulur); ekran yazıları satırın/sözcüğün başladığı anda belirir, blok sonuna dek kalır.
   Ses: anlatım satırları sırayla; fon müziği konuşma sırasında kısılır (ducking), kartlarda yükselir; bölüme göre sakin/oyun müziği, geçişte çapraz geçiş.
@@ -11,7 +13,7 @@ import json, os, subprocess, sys, numpy as np
 from concurrent.futures import ThreadPoolExecutor
 D = os.path.abspath(sys.argv[1]); U = os.path.dirname(os.path.abspath(__file__)); AD = os.path.basename(D)
 S = json.load(open(os.path.join(D, "senaryo.json"), encoding="utf8")); B = S["bolumler"]
-FPS, SR = 30, 44100; ON, ARKA = 0.25, 0.55; KART, ACILIS, KAPANIS = 3.0, 4.0, 6.0
+FPS, SR = 30, 44100; ON, ARKA = 0.25, 0.55; KART, ACILIS, KAPANIS = 3.0, float(S.get("acilis_sure", 4.0)), float(S.get("kapanis_sure", 6.0))
 OYUN_BOLUM = set(S.get("oyun_muzigi_bolumleri", ["Deney Zamanı", "Kâğıttan Kar Tanesi", "Karda Oynarken", "Oyun Zamanı"]))
 GEC = os.path.join(D, "video", "parca"); os.makedirs(GEC, exist_ok=True)
 
@@ -71,7 +73,7 @@ def parca(i):
     z = Z[i]; cikti = os.path.join(GEC, f"{i:03d}.mp4"); d = z["sure"]
     if os.path.exists(cikti) and abs(sure(cikti) - d) < 0.05 and "--yeniden" not in sys.argv: return cikti
     gir, katman = [], []
-    if z["tur"] == "blok" and z["b"]["kare"] in S.get("durgun_kareler", []):     # klipte kamera çok kayıyorsa (sayma yazıları kaymasın) kareden yavaş yakınlaşma
+    if z["tur"] == "blok" and (S.get("durgun_kareler") == "hepsi" or "--durgun" in sys.argv or z["b"]["kare"] in S.get("durgun_kareler", [])):     # klipte kamera çok kayıyorsa (sayma yazıları kaymasın) kareden yavaş yakınlaşma
         g, fg = durgun(os.path.join(D, "kare", z["b"]["kare"] + ".png"), d); gir += g; n = 1
     if z["tur"] == "blok":
         if not gir:
@@ -102,7 +104,7 @@ def parca(i):
     else:
         png = {"acilis": os.path.join(D, "kare", S.get("acilis_kare", "o_kristal") + ".png"), "kapanis": os.path.join(D, "kare", S.get("kapanis_kare", "o_veda") + ".png")}.get(z["tur"]) or os.path.join(D, "kare", z["kare"] + ".png")
         g, fg = durgun(png, d, karart=z["tur"] != "acilis"); gir += g; n = 1
-        if z["tur"] == "acilis": katman.append((ypng("satir_baslik"), 0.0, d, 0, 540 - 190))
+        if z["tur"] == "acilis": katman.append((ypng("satir_baslik"), 0.0, d, 0, int(S.get("baslik_y", 540)) - 190))
         if z["tur"] == "kart": katman.append((ypng(z["anahtar"]), 0.25, d, 0, 540 - 190))
         if z["tur"] == "kapanis": katman.append((ypng("kapanis"), 0.4, d, 0, 540 - 190))
     son = "v0"
@@ -144,7 +146,7 @@ for z in Z:                                                         # kartlarda,
 yum = int(0.25 * SR); zarf = np.convolve(zarf, np.ones(yum) / yum, "same").astype(np.float32)
 M = {}
 for ad in ("sakin", "oyun"):
-    m = oku(os.path.join(D, "muzik", ad + ".mp3"), 2); m = m / (np.sqrt(np.mean(m ** 2)) + 1e-9) * db(-26); M[ad] = m
+    m = oku(os.path.join(D, S["tek_muzik"]) if S.get("tek_muzik") else os.path.join(D, "muzik", ad + ".mp3"), 2); m = m / (np.sqrt(np.mean(m ** 2)) + 1e-9) * db(-26); M[ad] = m
 muzik = np.zeros((N, 2), np.float32); bas_konum = {"sakin": 0, "oyun": 0}; XF = int(1.5 * SR)
 # müzik bölümleri: aynı müzikli ardışık parçalar birleşir; her parçanın çalma konumu kendi müziğinde kaldığı yerden sürer
 grup = []
@@ -159,7 +161,15 @@ for gi, (ad, a0, a1) in enumerate(grup):
     if gi < len(grup) - 1: egri[-2 * XF:] = np.minimum(egri[-2 * XF:], np.linspace(1, 0, 2 * XF))
     muzik[i0:i1] += parca_m * egri[:, None]
 son_i = int(TOPLAM * SR); kis = int(2.5 * SR); muzik[son_i - kis:son_i] *= np.linspace(1, 0, kis)[:, None]; muzik[son_i:] = 0
-karisim = anlat + muzik * zarf[:, None]
+efekt = np.zeros((N, 2), np.float32)                              # ses efektleri: her dosya -30 dB RMS'e getirilir (+ istenen dB), 0,15 sn giriş / 0,4 sn çıkış
+for z in Z:
+    for e in (z["b"].get("efekt", []) if z["tur"] == "blok" else []):
+        a = oku(os.path.join(D, e[0]), 2); a = a / (np.sqrt(np.mean(a ** 2)) + 1e-9) * db(-30 + (e[2] if len(e) > 2 else 0))
+        a = np.tanh(a / db(-12)) * db(-12)                             # ani tepeler konuşmayı delmesin (yumuşak sınır -12 dB)
+        a = a[:int(max(0.5, z["sure"] - e[1]) * SR)].copy(); g, c = min(len(a), int(0.15 * SR)), min(len(a), int(0.4 * SR))
+        a[:g] *= np.linspace(0, 1, g)[:, None]; a[-c:] *= np.linspace(1, 0, c)[:, None]
+        i = int((z["t0"] + e[1]) * SR); efekt[i:i + len(a)] += a[:max(0, N - i)]
+karisim = anlat + muzik * zarf[:, None] + efekt
 karisim = karisim[:son_i]
 wav = os.path.join(GEC, "karisim.f32"); karisim.astype(np.float32).tofile(wav)
 

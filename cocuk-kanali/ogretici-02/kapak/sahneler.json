@@ -1,0 +1,16 @@
+{
+ "not": "Kapak zemini (klip üretilmez).",
+ "kalite": "high",
+ "ref": [
+  "ogretici-02/kare/i_baret.png",
+  "ogretici-02/kare/i_eks_gelis.png",
+  "ogretici-02/kare/i_kam_gelis.png"
+ ],
+ "stil": "The orange kitten, his yellow hard hat and his orange safety vest look exactly as in reference image 1 (fluffy orange fur, cream belly, cream paws, cream tail tip, big round brown eyes, small pink nose; he wears a yellow hard hat and a small orange safety vest with two silver reflective stripes, and no other clothes). Bright sunny day at a clean, friendly, toy-like construction site: soft brown earth, a few orange traffic cones, a low yellow-and-black striped safety barrier, blue sky with a few small white clouds, green trees and small colorful houses far in the background. Every machine is a cute toy-like cartoon vehicle with rounded shapes, without a face and without eyes; nobody is visible inside the cabs (the windows are dark blue and reflect the sky). Nothing is scary: the mood is cheerful and safe. High-quality 3D CGI render in the style of modern 3D preschool cartoons, soft rounded toy-like shapes, smooth materials, vivid saturated colors, bright cheerful daylight, wide 16:9 composition, no text, no letters, no numbers, no logos, no watermark, no wreaths, no ribbons, no bows, no string lights, no fairy lights. The yellow excavator looks exactly as in reference image 2 and the red dump truck exactly as in reference image 3.",
+ "sahneler": [
+  {
+   "ad": "kapak",
+   "prompt": "YouTube thumbnail composition, very bold and simple: in the left foreground, very large (filling almost the full height of the picture), the orange kitten seen from the waist up, with huge amazed sparkling eyes and a wide open happy mouth, pointing with one paw toward the right. On the right, very large and close, the bright yellow excavator with its arm raised and its grey toothed bucket full of brown soil, a few crumbs of earth falling. Behind them, smaller, the red dump truck. The top third of the picture is clear blue sky with no objects, leaving free space."
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+[
+ [
+  "b01_0",
+  "A",
+  1.0,
+  false,
+  "Pıtır bugün şantiyede! Bu boş arsaya bir oyun parkı yapılacak.",
+  "Pıtır bugün şantiyede. Bu boş arsaya bir oyun parkı yapılacak."
+ ],
+ [
+  "b02_0",
+  "P",
+  1.0,
+  false,
+  "Sarı baretim başımda! Çitin arkasından izliyorum. Hadi iş makineleri, iş başına!",
+  "Sarı baretim başımda, çitin arkasından izliyorum. Hadi iş makineleri, iş başına."
+ ],
+ [
+  "b03_0",
+  "P",
+  0.833,
+  false,
+  "Aa! Bu kocaman sarı makine ne?",
+  "Aaa, bu kocaman sarı makine ne?"
+ ],
+ [
+  "b03_1",
+  "A",
+  1.0,
+  false,
+  "Bu bir ekskavatör!",
+  "Bu bir ekskavatör."
+ ],
+ [
+  "b04_0",
+  "A",
+  1.0,
+  false,
+  "Ekskavatör, uzun kolunun ucundaki kepçeyle toprağı kazar.",
+  "Ekskavatör, uzun kolunun ucundaki kepçeyle toprağı kazar."
+ ],
+ [
+  "b05_0",
+  "P",
+  1.0,
+  false,
+  "Kaz, kaz, kaz! Kocaman bir çukur oldu!",
+  "Kaz, kaz, kaz. Kocaman bir çukur oldu."
+ ],
+ [
+  "b06_0",
+  "P",
+  1.0,
+  false,
+  "Peki bu kırmızı araç ne iş yapar?",
+  "Peki bu kırmızı araç ne iş yapar?"
+ ],
+ [
+  "b06_1",
+  "A",
+  1.0,
+  false,
+  "Bu bir damperli kamyon!",
+  "Bu bir damperli kamyon."
+ ],
+ [
+  "b07_0",
+  "A",
+  1.0,
+  false,
+  "Ekskavatör toprağı kamyona yükler. Kamyon da toprağı taşır.",
+  "Ekskavatör toprağı kamyona yükler, kamyon da toprağı taşır."
+ ],
+ [
+  "b08_0",
+  "A",
+  1.0,
+  false,
+  "Sonra damperini kaldırır ve toprağı boşaltır.",
+  "Sonra damperini kaldırır ve toprağı boşaltır."
+ ],
+ [
+  "b08_1",
+  "P",
+  1.0,
+  false,
+  "Haydi kamyon, taşı, taşı!",
+  "Haydi kamyon, taşı, taşı!"
+ ],
+ [
+  "b09_0",
+  "P",
+  1.0,
+  false,
+  "Bak, bak! Turuncu bir makine geliyor! Bu ne?",
+  "Bak, bak! Turuncu bir makine geliyor. Bu ne?"
+ ],
+ [
+  "b09_1",
+  "A",
+  1.0,
+  false,
+  "Bu bir dozer!",
+  "Bu bir dozer."
+ ],
+ [
+  "b10_0",
+  "A",
+  1.0,
+  false,
+  "Dozer, önündeki geniş bıçakla toprağı iter ve yeri düzler.",
+  "Dozer, önündeki geniş bıçakla toprağı iter ve yeri düzler."
+ ],
+ [
+  "b11_0",
+  "P",
+  1.0,
+  false,
+  "Düzle, düzle, düzle! Her yer dümdüz oldu!",
+  "Düzle, düzle, düzle. Her yer dümdüz oldu."
+ ],
+ [
+  "b12_0",
+  "P",
+  0.833,
+  false,
+  "Aa! Bunun arkası dönüyor! Bu ne?",
+  "Aaa, bunun arkası dönüyor. Bu ne?"
+ ],
+ [
+  "b12_1",
+  "A",
+  1.0,
+  false,
+  "Bu bir beton mikseri!",
+  "Bu bir beton mikseri."
+ ],
+ [
+  "b13_0",
+  "A",
+  1.0,
+  false,
+  "Beton mikseri betonu karıştırır ve çukura döker.",
+  "Beton mikseri betonu karıştırır ve çukura döker."
+ ],
+ [
+  "b14_0",
+  "P",
+  1.0,
+  false,
+  "Karıştır, karıştır, dök! Çukur betonla doldu!",
+  "Karıştır, karıştır, dök. Çukur betonla doldu."
+ ],
+ [
+  "b15_0",
+  "P",
+  0.875,
+  false,
+  "Vaay! Bunun kolu ne kadar uzun! Bu ne?",
+  "Vay! Bunun kolu ne kadar uzun! Bu ne?"
+ ],
+ [
+  "b15_1",
+  "A",
+  1.0,
+  false,
+  "Bu bir vinç!",
+  "Bu bir vinç."
+ ],
+ [
+  "b16_0",
+  "A",
+  1.0,
+  false,
+  "Vinç, ağır şeyleri kancasıyla yukarı kaldırır. İşte kaydırak geliyor!",
+  "Vinç, ağır şeyleri kancasıyla yukarı kaldırır. İşte kaydırak geliyor."
+ ],
+ [
+  "b17_0",
+  "P",
+  1.0,
+  false,
+  "Kaldır, kaldır, kaldır! Kaydırak yerine oturdu!",
+  "Kaldır, kaldır, kaldır. Kaydırak yerine oturdu."
+ ],
+ [
+  "r1_0",
+  "A",
+  1.0,
+  false,
+  "Ekskavatör kazdı!",
+  "Ekskavatör kazdı."
+ ],
+ [
+  "r2_0",
+  "A",
+  1.0,
+  false,
+  "Kamyon taşıdı!",
+  "Kamyon taşıdı."
+ ],
+ [
+  "r3_0",
+  "A",
+  1.0,
+  false,
+  "Dozer düzledi!",
+  "Dozer düzledi."
+ ],
+ [
+  "r4_0",
+  "A",
+  1.0,
+  false,
+  "Mikser beton döktü!",
+  "Mikser beton döktü."
+ ],
+ [
+  "r5_0",
+  "A",
+  1.0,
+  false,
+  "Ve vinç kaldırdı!",
+  "Ve vinç kaldırdı."
+ ],
+ [
+  "b23_0",
+  "A",
+  0.5,
+  false,
+  "Ve oyun parkı hazır!",
+  "Veee oyun parkı hazııır."
+ ],
+ [
+  "b23_1",
+  "P",
+  1.0,
+  false,
+  "Yaşasın! Teşekkürler iş makineleri!",
+  "Yaşasın! Teşekkürler iş makineleri."
+ ],
+ [
+  "b24_0",
+  "P",
+  1.0,
+  false,
+  "Sen en çok hangi iş makinesini sevdin?",
+  "Sen en çok hangi iş makinesini sevdin?"
+ ],
+ [
+  "b24_1",
+  "A",
+  1.0,
+  false,
+  "Pıtır yeni bir soruyla geri gelecek. Görüşmek üzere!",
+  "Pıtır yeni bir soruyla geri gelecek. Görüşmek üzere."
+ ]
+]
