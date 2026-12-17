@@ -12,13 +12,15 @@
 ## Kredi
 
 - Klip başına 80 kredi. İş tarifindeki 60 / 1.500 sınırı, kanal sahibinin onayıyla yükseltildi (yeni toplam üst sınır 2.000).
-- Toplam 21 üretim, 1.680 kredi (19 klip + 2 yeniden üretim)
-- Başlangıç 10.500, kalan 8.820
+- Toplam 22 üretim, 1.760 kredi (19 klip + 3 yeniden üretim)
+- Başlangıç 10.500, kalan 8.740
 
 ## Yeniden üretilenler (birer kez)
 
 - **i_santiye:** ilk üretim bozuktu, ikincisi temiz.
 - **i_mik_zemin:** ilk üretimde kamyon 4,8. saniyeden sonra biçim değiştiriyordu, ikincisi temiz.
+- **i_doz_duz:** ilk üretimde Pıtır şeridin arkasından çıkıp çukura atlıyordu. Kanal sahibinin onayıyla, istem de değiştirilerek yeniden üretildi; ikincisinde çukura girmiyor.
+  Kullanılan istem: "The kitten stays in place behind the striped barrier with both feet on the ground; he spreads his arms, turns his head left and right admiring the flat ground, then claps his paws happily; the bulldozer lowers its blade a little." (sonuna ortak ek)
 
 ## Denetim
 
@@ -36,7 +38,7 @@ Her klipte dosya bütünlüğü, süre, ilk görüntünün kareyle benzerliği (
 | i_kam_bosalt | 0,960 | geçti | |
 | i_doz_gelis | 0,970 | geçti | |
 | i_doz_it | 0,961 | geçti, notlu | Egzozdan duman çıkıyor; sonda dozer kameraya yaklaşıp soldan kadraj dışına taşıyor |
-| i_doz_duz | 0,953 | geçti, notlu | **Aşağıdaki karara bakın** |
+| i_doz_duz | 0,954 | geçti, notlu | 2. üretim; Pıtır şeridin arkasında yürüyor, yaklaşık 4. sn'den sonra şeridin ucunu biraz geçip çukurun kenarına yakın durarak alkışlıyor. Dozer bıçağını çukura indiriyor, sonda toz kalkıyor |
 | i_mik_gelis | 0,962 | geçti, notlu | Kamyon dönüp Pıtır'a yaklaşıyor, oluk arkada kalıp görünmez oluyor |
 | i_mik_dok | 0,971 | geçti | Tamburun dönüşü belirgin değil |
 | i_mik_zemin | 0,970 | geçti | 2. üretim; kamyon kabini solda kalarak geri geri sağa çıkıyor, sonda ön kısmı hâlâ kadrajda |
@@ -48,4 +50,4 @@ Her klipte dosya bütünlüğü, süre, ilk görüntünün kareyle benzerliği (
 
 ## Karar bekleyen
 
-**i_doz_duz:** Pıtır güvenlik şeridinin arkasından çıkıp çukura atlıyor. Görüntü teknik olarak düzgün, ama çocuklara güvenlik anlatan bir bölümde yanlış örnek olabilir. Klibin baş kısmı kullanılabilir ya da klip yeniden üretilebilir (yeniden üretim hakkı kullanılmadı, 80 kredi).
+Yok.
