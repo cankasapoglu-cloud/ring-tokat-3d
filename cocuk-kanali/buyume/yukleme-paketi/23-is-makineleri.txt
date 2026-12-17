@@ -1,0 +1,39 @@
+YÜKLEME GÜNÜ: yükleme oturumu takvime göre belirler (kanal sahibinin sözüyle)
+VİDEO: 23-is-makineleri.mp4   (2 dk 13 sn)
+KAPAK: 23-is-makineleri-kapak.jpg
+
+BAŞLIK
+İş Makineleri Çizgi Film 🚜 Kepçe, Kamyon, Dozer, Vinç Ne İş Yapar? | Pıtır Soruyor
+
+AÇIKLAMA
+Pıtır bugün şantiyede! Boş arsaya oyun parkı yapılıyor ve iş makineleri sırayla iş başında: ekskavatör kepçesiyle kazıyor, damperli kamyon toprağı taşıyor, dozer yeri düzlüyor, beton mikseri beton döküyor, vinç kaydırağı kaldırıyor. Pıtır her makineyi görünce soruyor: "Bu ne?"
+2-5 yaş için, 2 dakika 13 saniyelik öğretici çizgi film (şarkı değil).
+Öğrenme hedefi: beş iş makinesinin adı ve işi (kazar, taşır, düzler, döker, kaldırır); renkler (sarı, kırmızı, turuncu, mavi, yeşil); şantiyede güvenlik: baret takılır, makineler çitin arkasından izlenir.
+
+💛 Anne babalar için: Çocuğunuz sevdiyse videoyu beğenip kanala abone olabilirsiniz. Abone olmak için: https://www.youtube.com/@DuDeKStudio?sub_confirmation=1
+
+BÖLÜMLER
+0:00 Pıtır şantiyede
+0:15 Ekskavatör
+0:31 Damperli kamyon
+0:50 Dozer
+1:07 Beton mikseri
+1:23 Vinç
+1:42 Kim ne yaptı?
+1:53 Oyun parkı hazır
+
+DuDeK Stüdyo: 3-7 yaş çocuklar için Türkçe şarkılar ve öğrenme videoları.
+Bu videodaki anlatım, müzik ve çizimler kanalımız için hazırlanmıştır; izinsiz kopyalanıp yeniden yayınlanamaz.
+#DuDeKStüdyo #PıtırSoruyor #işmakineleri
+
+ETİKETLER
+iş makineleri, iş makineleri çizgi film, kepçe, ekskavatör, damperli kamyon, dozer, beton mikseri, vinç, inşaat araçları, çocuklar için iş makineleri, okul öncesi eğitici video, Pıtır Soruyor, DuDeK Stüdyo
+
+OYNATMA LİSTESİ
+Pıtır Soruyor - Öğretici Çizgi Filmler
+
+AYARLAR
+- Kitle: Evet, çocuklara özel
+- Değiştirilmiş ya da yapay içerik sorusu: Evet
+- Önce "Özel" olarak yükle; baştan sona izlendikten sonra "Herkese açık" yap
+NOT: Kanalın ikinci öğretici bölümü (şarkı değil), ilk kısa (2 dakikalık) çizgi film. Anlatımın tam metni: ogretici-02/senaryo.json. Beş makine bölümünün her biri ayrıca Soru Shorts'u olarak kesilebilir.
